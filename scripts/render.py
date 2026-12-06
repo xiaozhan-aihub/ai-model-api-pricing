@@ -75,10 +75,14 @@ VENDORS = [
     ("kuaishou", "快手 可灵", "Kuaishou (Kling)", "kuaishou-kling", "可灵 Kling 视频与图像", "Kling video and image"),
     ("shengshu", "生数科技 Vidu", "ShengShu (Vidu)", "shengshu-vidu", "Vidu Q3 视频", "Vidu Q3 video"),
     ("suno", "Suno", "Suno", "suno-music", "Suno V6 AI 音乐", "Suno V6 music"),
+    # 百度的模型只按系列名写成 ERNIE：公开页不写「百度」「文心」「千帆」（见 BANNED）。
+    ("baidu", "ERNIE", "ERNIE", "ernie", "ERNIE 对话模型", "ERNIE chat models"),
+    ("tencent", "腾讯混元", "Tencent Hunyuan", "tencent-hunyuan", "混元 Hy 对话模型", "Hunyuan Hy chat models"),
     ("other", "小战AIhub 自有能力", "XiaoZhan AIhub platform services", "xiaozhan-platform", "xiaozhanAI、数字人、智能剪辑、语音合成、声音克隆", "xiaozhanAI, digital humans, smart clip editing, text-to-speech and voice cloning"),
 ]
 VENDOR = {v[0]: v for v in VENDORS}
-SITE_VENDOR_PAGES = {v[0] for v in VENDORS} - {"other"}
+# 官网厂商页的地址用厂商键（/vendors/baidu），会把 BANNED 里的词带进页面，所以 ERNIE 不链官网厂商页。
+SITE_VENDOR_PAGES = {v[0] for v in VENDORS} - {"other", "baidu"}
 
 # Models used in the code examples, first one present wins.
 REPS = {
