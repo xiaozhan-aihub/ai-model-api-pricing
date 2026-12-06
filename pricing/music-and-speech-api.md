@@ -1,10 +1,10 @@
 # AI 音乐生成与语音合成 API：Suno 音乐、语音合成、声音克隆（5 个模型）
 
-> Music generation and text-to-speech API: 5 models (Suno music, text-to-speech, voice cloning) through one API. Updated 2026-11-14.
+> Music generation and text-to-speech API: 5 models (Suno music, text-to-speech, voice cloning) through one API. Updated 2026-12-05.
 
 [小战AIhub](https://model.dflop.top) 上的 5 个音频模型：Suno V6 (最新)、Suno V6 Mini、Suno V6 Wild、声音克隆 · 创建音色、语音合成。和对话、生图模型共用同一把 `sk-gpushare-` 密钥。
 
-数据更新于 2026-11-14 · [全部类别](../README.md) · [`models.json`](../data/models.json)
+数据更新于 2026-12-05 · [全部类别](../README.md) · [`models.json`](../data/models.json)
 
 | 模型 | 调用 ID | 厂商 | 接口 | 计费 |
 |---|---|---|---|---|

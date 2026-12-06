@@ -1,12 +1,12 @@
 # OpenAI API 价格与调用：GPT 对话模型、GPT-Image 生图
 
-> OpenAI API pricing on XiaoZhan AIhub: 25 models (GPT chat models and GPT-Image). Updated 2026-11-14.
+> OpenAI API pricing on XiaoZhan AIhub: 33 models (GPT chat models and GPT-Image). Updated 2026-12-05.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 25 个（对话大模型 17 个，图像生成 8 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 33 个（对话大模型 21 个，图像生成 12 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-11-14 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/openai)
+数据更新于 2026-12-05 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/openai)
 
 ## 模型一览
 
@@ -29,14 +29,22 @@
 | [GPT-6.1 Sol](#gpt-6.1-sol) | `gpt-6.1-sol` | 对话大模型 | 输入 ¥4.044 / 输出 ¥20.22 每百万 token | 1.05M | 3 折 |
 | [GPT-6.1 Sol-bd](#gpt-6.1-sol-bd) | `gpt-6.1-sol-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
 | [GPT-6.1 Terra](#gpt-6.1-terra) | `gpt-6.1-terra` | 对话大模型 | 输入 ¥2.022 / 输出 ¥10.11 每百万 token | 1.05M | 3 折 |
+| [GPT-6.2 Astra](#gpt-6.2-astra) | `gpt-6.2-astra` | 对话大模型 | 输入 ¥16.18 / 输出 ¥80.88 每百万 token | 1.05M | 3 折 |
+| [GPT-6.2 Astra-bd](#gpt-6.2-astra-bd) | `gpt-6.2-astra-bd` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1.05M | — |
+| [GPT-6.2 Sol](#gpt-6.2-sol) | `gpt-6.2-sol` | 对话大模型 | 输入 ¥4.044 / 输出 ¥20.22 每百万 token | 1.05M | 3 折 |
+| [GPT-6.2 Sol-bd](#gpt-6.2-sol-bd) | `gpt-6.2-sol-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
 | [GPT-Image 2](#gpt-image-2) | `gpt-image-2` | 图像生成 | ¥0.3 / 张 | — | — |
+| [GPT-Image 2 4K](#gpt-image-2-4k) | `gpt-image-2-4k` | 图像生成 | ¥1 / 张 | — | — |
+| [GPT-Image 2 4K High](#gpt-image-2-4k-high) | `gpt-image-2-4k-high` | 图像生成 | ¥1 / 张 | — | — |
 | [GPT-Image 2-bd](#gpt-image-2-bd) | `gpt-image-2-bd` | 图像生成 | ¥1.138 / 张 | — | — |
 | [GPT-Image 2.5 Flare](#gpt-image-2.5-flare) | `gpt-image-2.5-flare` | 图像生成 | ¥0.3 / 张 | — | — |
+| [GPT-Image 2.5 Flare 4K](#gpt-image-2.5-flare-4k) | `gpt-image-2.5-flare-4k` | 图像生成 | ¥1 / 张 | — | — |
 | [GPT-Image 2.5 Flare-bd](#gpt-image-2.5-flare-bd) | `gpt-image-2.5-flare-bd` | 图像生成 | ¥1.138 / 张 | — | — |
 | [GPT-Image 2.5 Sunburst](#gpt-image-2.5-sunburst) | `gpt-image-2.5-sunburst` | 图像生成 | ¥0.3 / 张 | — | — |
+| [GPT-Image 2.5 Sunburst 4K](#gpt-image-2.5-sunburst-4k) | `gpt-image-2.5-sunburst-4k` | 图像生成 | ¥1 / 张 | — | — |
 | [GPT-Image 2.5 Sunburst-bd](#gpt-image-2.5-sunburst-bd) | `gpt-image-2.5-sunburst-bd` | 图像生成 | ¥1.138 / 张 | — | — |
-| [GPT-Image 2.6 Flare](#gpt-image-2.6-flare) | `gpt-image-2.6-flare` | 图像生成 | ¥1.422 / 张 | — | — |
-| [GPT-Image 2.6 Sunburst](#gpt-image-2.6-sunburst) | `gpt-image-2.6-sunburst` | 图像生成 | ¥1.422 / 张 | — | — |
+| [GPT-Image 2.6 Flare](#gpt-image-2.6-flare) | `gpt-image-2.6-flare` | 图像生成 | ¥0.3 / 张 | — | — |
+| [GPT-Image 2.6 Sunburst](#gpt-image-2.6-sunburst) | `gpt-image-2.6-sunburst` | 图像生成 | ¥0.3 / 张 | — | — |
 
 ## 各模型详情
 
@@ -53,7 +61,7 @@ Codex「帮我批准」(Approve for me)背后的审批复核模型 —— 内核
 | 输入 · 每百万 token | 24.26 积分 ≈ ¥0.4044 ≈ $0.06 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
 | 输出 · 每百万 token | 145.58 积分 ≈ ¥2.426 ≈ $0.36 | 485.28 积分 ≈ ¥8.088 ≈ $1.2 |
 | 缓存命中输入 · 每百万 token | 2.426 积分 ≈ ¥0.04044 ≈ $0.006 | 8.088 积分 ≈ ¥0.1348 ≈ $0.02 |
-| 出图 · 每张 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 现在是限时 3 折。
 
@@ -77,7 +85,7 @@ OpenAI GPT-5.6 系列前沿模型(Luna 档),1M 上下文。Reasoning effort 可�
 | 输入 · 每百万 token | 24.26 积分 ≈ ¥0.4044 ≈ $0.06 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
 | 输出 · 每百万 token | 145.58 积分 ≈ ¥2.426 ≈ $0.36 | 485.28 积分 ≈ ¥8.088 ≈ $1.2 |
 | 缓存命中输入 · 每百万 token | 2.426 积分 ≈ ¥0.04044 ≈ $0.006 | 8.088 积分 ≈ ¥0.1348 ≈ $0.02 |
-| 出图 · 每张 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 现在是限时 3 折。
 
@@ -122,7 +130,7 @@ OpenAI GPT-5.6 系列前沿模型(Sol 档),1M 上下文。Reasoning effort 可�
 | 输入 · 每百万 token | 606.6 积分 ≈ ¥10.11 ≈ $1.5 | 2022 积分 ≈ ¥33.7 ≈ $5 |
 | 输出 · 每百万 token | 3639.6 积分 ≈ ¥60.66 ≈ $9 | 12132 积分 ≈ ¥202.2 ≈ $30 |
 | 缓存命中输入 · 每百万 token | 60.66 积分 ≈ ¥1.011 ≈ $0.15 | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
-| 出图 · 每张 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 现在是限时 3 折。
 
@@ -167,7 +175,7 @@ OpenAI GPT-5.6 系列前沿模型(Terra 档),1M 上下文。Reasoning effort 可
 | 输入 · 每百万 token | 606.6 积分 ≈ ¥10.11 ≈ $1.5 | 2022 积分 ≈ ¥33.7 ≈ $5 |
 | 输出 · 每百万 token | 3639.6 积分 ≈ ¥60.66 ≈ $9 | 12132 积分 ≈ ¥202.2 ≈ $30 |
 | 缓存命中输入 · 每百万 token | 60.66 积分 ≈ ¥1.011 ≈ $0.15 | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
-| 出图 · 每张 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 现在是限时 3 折。
 
@@ -212,7 +220,7 @@ OpenAI GPT-6 系列旗舰,1.05M 上下文。Reasoning effort 可调,Web 搜索 /
 | 输入 · 每百万 token | 1213.2 积分 ≈ ¥20.22 ≈ $3 | 4044 积分 ≈ ¥67.4 ≈ $10 |
 | 输出 · 每百万 token | 6066 积分 ≈ ¥101.1 ≈ $15 | 20220 积分 ≈ ¥337 ≈ $50 |
 | 缓存命中输入 · 每百万 token | 121.32 积分 ≈ ¥2.022 ≈ $0.3 | 404.4 积分 ≈ ¥6.74 ≈ $1 |
-| 出图 · 每张 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 现在是限时 3 折。
 
@@ -236,7 +244,7 @@ OpenAI GPT-6 系列旗舰(Astra 档),1.05M 上下文。Reasoning effort 可调,W
 | 输入 · 每百万 token | 1213.2 积分 ≈ ¥20.22 ≈ $3 | 4044 积分 ≈ ¥67.4 ≈ $10 |
 | 输出 · 每百万 token | 6066 积分 ≈ ¥101.1 ≈ $15 | 20220 积分 ≈ ¥337 ≈ $50 |
 | 缓存命中输入 · 每百万 token | 121.32 积分 ≈ ¥2.022 ≈ $0.3 | 404.4 积分 ≈ ¥6.74 ≈ $1 |
-| 出图 · 每张 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 现在是限时 3 折。
 
@@ -281,7 +289,7 @@ OpenAI GPT-6 系列 Luna 档,全系最省、面向高并发的专注型任务,1.
 | 输入 · 每百万 token | 12.13 积分 ≈ ¥0.2022 ≈ $0.03 | 40.44 积分 ≈ ¥0.674 ≈ $0.1 |
 | 输出 · 每百万 token | 60.66 积分 ≈ ¥1.011 ≈ $0.15 | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
 | 缓存命中输入 · 每百万 token | 1.213 积分 ≈ ¥0.02022 ≈ $0.003 | 4.044 积分 ≈ ¥0.0674 ≈ $0.01 |
-| 出图 · 每张 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 现在是限时 3 折。
 
@@ -326,7 +334,7 @@ OpenAI GPT-6 系列 Sol 档,面向复杂编码与智能体工作流,1.05M 上下
 | 输入 · 每百万 token | 242.64 积分 ≈ ¥4.044 ≈ $0.6 | 808.8 积分 ≈ ¥13.48 ≈ $2 |
 | 输出 · 每百万 token | 1213.2 积分 ≈ ¥20.22 ≈ $3 | 4044 积分 ≈ ¥67.4 ≈ $10 |
 | 缓存命中输入 · 每百万 token | 24.26 积分 ≈ ¥0.4044 ≈ $0.06 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
-| 出图 · 每张 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 现在是限时 3 折。
 
@@ -371,7 +379,7 @@ OpenAI GPT-6.1 Sol,以低于 GPT-6 Astra 的价格提供接近 Astra 的复杂�
 | 输入 · 每百万 token | 242.64 积分 ≈ ¥4.044 ≈ $0.6 | 808.8 积分 ≈ ¥13.48 ≈ $2 |
 | 输出 · 每百万 token | 1213.2 积分 ≈ ¥20.22 ≈ $3 | 4044 积分 ≈ ¥67.4 ≈ $10 |
 | 缓存命中输入 · 每百万 token | 12.13 积分 ≈ ¥0.2022 ≈ $0.03 | 40.44 积分 ≈ ¥0.674 ≈ $0.1 |
-| 出图 · 每张 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 现在是限时 3 折。
 
@@ -416,7 +424,7 @@ OpenAI GPT-6.1 Terra,快速高效的新一代模型,擅长视觉推理、精确�
 | 输入 · 每百万 token | 121.32 积分 ≈ ¥2.022 ≈ $0.3 | 404.4 积分 ≈ ¥6.74 ≈ $1 |
 | 输出 · 每百万 token | 606.6 积分 ≈ ¥10.11 ≈ $1.5 | 2022 积分 ≈ ¥33.7 ≈ $5 |
 | 缓存命中输入 · 每百万 token | 6.066 积分 ≈ ¥0.1011 ≈ $0.015 | 20.22 积分 ≈ ¥0.337 ≈ $0.05 |
-| 出图 · 每张 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 现在是限时 3 折。
 
@@ -426,6 +434,96 @@ OpenAI GPT-6.1 Terra,快速高效的新一代模型,擅长视觉推理、精确�
 - 模型页：[model.dflop.top/models/gpt-6.1-terra](https://model.dflop.top/models/gpt-6.1-terra) · [English](https://model.dflop.top/en/models/gpt-6.1-terra) · [Markdown](https://model.dflop.top/models/gpt-6.1-terra.md)
 
 > OpenAI GPT-6.1 Terra, a fast and efficient new-generation model, strong at visual reasoning, precise computer use and clear, natural writing. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
+
+<a id="gpt-6.2-astra"></a>
+
+### GPT-6.2 Astra
+
+调用 ID `gpt-6.2-astra` · 对话大模型 · 上架 2026-11-17
+
+OpenAI GPT-6.2 Astra,GPT-6.2 系列中能力最强的一档,面向高难度推理与编码,1.05M 上下文。Reasoning effort 可调,Web 搜索 / 图像生成全套就绪;超长 prompt 另有分档价。
+
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 输入 · 每百万 token | 970.56 积分 ≈ ¥16.18 ≈ $2.4 | 3235.2 积分 ≈ ¥53.92 ≈ $8 |
+| 输出 · 每百万 token | 4852.8 积分 ≈ ¥80.88 ≈ $12 | 16176 积分 ≈ ¥269.6 ≈ $40 |
+| 缓存命中输入 · 每百万 token | 48.53 积分 ≈ ¥0.8088 ≈ $0.12 | 161.76 积分 ≈ ¥2.696 ≈ $0.4 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
+
+现在是限时 3 折。
+
+- 上下文 1.05M token，最大输出 128K token
+- 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式、出图
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 模型页：[model.dflop.top/models/gpt-6.2-astra](https://model.dflop.top/models/gpt-6.2-astra) · [English](https://model.dflop.top/en/models/gpt-6.2-astra) · [Markdown](https://model.dflop.top/models/gpt-6.2-astra.md)
+
+> OpenAI GPT-6.2 Astra, the most capable tier of GPT-6.2, built for demanding reasoning and coding. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
+
+<a id="gpt-6.2-astra-bd"></a>
+
+### GPT-6.2 Astra-bd
+
+调用 ID `gpt-6.2-astra-bd` · 对话大模型 · 上架 2026-11-24
+
+OpenAI GPT-6.2 Astra(bd 线路),GPT-6.2 系列中能力最强的一档,面向高难度推理与编码,1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 3235.2 积分 ≈ ¥53.92 ≈ $8 |
+| 输出 · 每百万 token | 16176 积分 ≈ ¥269.6 ≈ $40 |
+| 缓存命中输入 · 每百万 token | 161.76 积分 ≈ ¥2.696 ≈ $0.4 |
+
+- 上下文 1.05M token，最大输出 128K token
+- 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 模型页：[model.dflop.top/models/gpt-6.2-astra-bd](https://model.dflop.top/models/gpt-6.2-astra-bd) · [English](https://model.dflop.top/en/models/gpt-6.2-astra-bd) · [Markdown](https://model.dflop.top/models/gpt-6.2-astra-bd.md)
+
+> OpenAI GPT-6.2 Astra (bd line), the most capable GPT-6.2 tier, for hard reasoning and coding. 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts have their own price tier. OpenAI Chat and Responses protocols.
+
+<a id="gpt-6.2-sol"></a>
+
+### GPT-6.2 Sol
+
+调用 ID `gpt-6.2-sol` · 对话大模型 · 上架 2026-11-17
+
+OpenAI GPT-6.2 Sol,面向日常编码与智能体工作流的主力档,1.05M 上下文。Reasoning effort 可调,Web 搜索 / 图像生成全套就绪;超长 prompt 另有分档价。
+
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 输入 · 每百万 token | 242.64 积分 ≈ ¥4.044 ≈ $0.6 | 808.8 积分 ≈ ¥13.48 ≈ $2 |
+| 输出 · 每百万 token | 1213.2 积分 ≈ ¥20.22 ≈ $3 | 4044 积分 ≈ ¥67.4 ≈ $10 |
+| 缓存命中输入 · 每百万 token | 12.13 积分 ≈ ¥0.2022 ≈ $0.03 | 40.44 积分 ≈ ¥0.674 ≈ $0.1 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
+
+现在是限时 3 折。
+
+- 上下文 1.05M token，最大输出 128K token
+- 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式、出图
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 模型页：[model.dflop.top/models/gpt-6.2-sol](https://model.dflop.top/models/gpt-6.2-sol) · [English](https://model.dflop.top/en/models/gpt-6.2-sol) · [Markdown](https://model.dflop.top/models/gpt-6.2-sol.md)
+
+> OpenAI GPT-6.2 Sol, the everyday tier for coding and agent workflows. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
+
+<a id="gpt-6.2-sol-bd"></a>
+
+### GPT-6.2 Sol-bd
+
+调用 ID `gpt-6.2-sol-bd` · 对话大模型 · 上架 2026-11-24
+
+OpenAI GPT-6.2 Sol(bd 线路),面向日常编码与智能体工作流的主力档,1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 808.8 积分 ≈ ¥13.48 ≈ $2 |
+| 输出 · 每百万 token | 4044 积分 ≈ ¥67.4 ≈ $10 |
+| 缓存命中输入 · 每百万 token | 40.44 积分 ≈ ¥0.674 ≈ $0.1 |
+
+- 上下文 1.05M token，最大输出 128K token
+- 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 模型页：[model.dflop.top/models/gpt-6.2-sol-bd](https://model.dflop.top/models/gpt-6.2-sol-bd) · [English](https://model.dflop.top/en/models/gpt-6.2-sol-bd) · [Markdown](https://model.dflop.top/models/gpt-6.2-sol-bd.md)
+
+> OpenAI GPT-6.2 Sol (bd line), the everyday tier for coding and agent workflows. 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts have their own price tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-image-2"></a>
 
@@ -446,6 +544,44 @@ OpenAI GPT-Image 2 独立出图。文生图 / 参考图改图,任意比例与自
 - 模型页：[model.dflop.top/models/gpt-image-2](https://model.dflop.top/models/gpt-image-2) · [English](https://model.dflop.top/en/models/gpt-image-2) · [Markdown](https://model.dflop.top/models/gpt-image-2.md)
 
 > OpenAI GPT-Image 2 standalone image generation. Text-to-image and reference-image editing at any aspect ratio and custom sizes.
+
+<a id="gpt-image-2-4k"></a>
+
+### GPT-Image 2 4K
+
+调用 ID `gpt-image-2-4k` · 图像生成 · 上架 2026-12-01
+
+OpenAI GPT-Image 2 的 4K 版。文生图直出 4K(长边最大 3840),按张计费,每张固定价。
+
+| 计价项 | 价格 |
+|---|---|
+| 出图 · 每张 | 60 积分 ≈ ¥1 ≈ $0.1484 |
+
+- 尺寸：尺寸档 4K，默认 `3840x2160`
+- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 自动
+- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
+- 模型页：[model.dflop.top/models/gpt-image-2-4k](https://model.dflop.top/models/gpt-image-2-4k) · [English](https://model.dflop.top/en/models/gpt-image-2-4k) · [Markdown](https://model.dflop.top/models/gpt-image-2-4k.md)
+
+> OpenAI GPT-Image 2, 4K edition. Text-to-image straight at 4K (long side up to 3840), billed per image at a fixed price.
+
+<a id="gpt-image-2-4k-high"></a>
+
+### GPT-Image 2 4K High
+
+调用 ID `gpt-image-2-4k-high` · 图像生成 · 上架 2026-12-01
+
+OpenAI GPT-Image 2 的 4K 高画质版。文生图直出 4K(长边最大 3840),按张计费,每张固定价。
+
+| 计价项 | 价格 |
+|---|---|
+| 出图 · 每张 | 60 积分 ≈ ¥1 ≈ $0.1484 |
+
+- 尺寸：尺寸档 4K，默认 `3840x2160`
+- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 自动
+- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
+- 模型页：[model.dflop.top/models/gpt-image-2-4k-high](https://model.dflop.top/models/gpt-image-2-4k-high) · [English](https://model.dflop.top/en/models/gpt-image-2-4k-high) · [Markdown](https://model.dflop.top/models/gpt-image-2-4k-high.md)
+
+> OpenAI GPT-Image 2, 4K high-quality edition. Text-to-image straight at 4K (long side up to 3840), billed per image at a fixed price.
 
 <a id="gpt-image-2-bd"></a>
 
@@ -487,6 +623,25 @@ OpenAI GPT-Image 2.5 速度档。文生图 / 参考图改图 / 草图转成品,�
 
 > OpenAI GPT-Image 2.5, speed tier. Text-to-image, reference-image editing and sketch-to-finished-image, one image per request.
 
+<a id="gpt-image-2.5-flare-4k"></a>
+
+### GPT-Image 2.5 Flare 4K
+
+调用 ID `gpt-image-2.5-flare-4k` · 图像生成 · 上架 2026-12-01
+
+OpenAI GPT-Image 2.5 速度档的 4K 版。文生图直出 4K(长边最大 3840),按张计费,每张固定价。
+
+| 计价项 | 价格 |
+|---|---|
+| 出图 · 每张 | 60 积分 ≈ ¥1 ≈ $0.1484 |
+
+- 尺寸：尺寸档 4K，默认 `3840x2160`
+- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 自动
+- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
+- 模型页：[model.dflop.top/models/gpt-image-2.5-flare-4k](https://model.dflop.top/models/gpt-image-2.5-flare-4k) · [English](https://model.dflop.top/en/models/gpt-image-2.5-flare-4k) · [Markdown](https://model.dflop.top/models/gpt-image-2.5-flare-4k.md)
+
+> OpenAI GPT-Image 2.5 speed tier, 4K edition. Text-to-image straight at 4K (long side up to 3840), billed per image at a fixed price.
+
 <a id="gpt-image-2.5-flare-bd"></a>
 
 ### GPT-Image 2.5 Flare-bd
@@ -527,6 +682,25 @@ OpenAI GPT-Image 2.5 精修档。编辑精度与参考图主体保持更强,适�
 
 > OpenAI GPT-Image 2.5, refinement tier. Stronger editing precision and subject consistency with reference images; suited to sketch-to-finished-image and edits.
 
+<a id="gpt-image-2.5-sunburst-4k"></a>
+
+### GPT-Image 2.5 Sunburst 4K
+
+调用 ID `gpt-image-2.5-sunburst-4k` · 图像生成 · 上架 2026-12-01
+
+OpenAI GPT-Image 2.5 精修档的 4K 版。文生图直出 4K(长边最大 3840),按张计费,每张固定价。
+
+| 计价项 | 价格 |
+|---|---|
+| 出图 · 每张 | 60 积分 ≈ ¥1 ≈ $0.1484 |
+
+- 尺寸：尺寸档 4K，默认 `3840x2160`
+- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 自动
+- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
+- 模型页：[model.dflop.top/models/gpt-image-2.5-sunburst-4k](https://model.dflop.top/models/gpt-image-2.5-sunburst-4k) · [English](https://model.dflop.top/en/models/gpt-image-2.5-sunburst-4k) · [Markdown](https://model.dflop.top/models/gpt-image-2.5-sunburst-4k.md)
+
+> OpenAI GPT-Image 2.5 refinement tier, 4K edition. Text-to-image straight at 4K (long side up to 3840), billed per image at a fixed price.
+
 <a id="gpt-image-2.5-sunburst-bd"></a>
 
 ### GPT-Image 2.5 Sunburst-bd
@@ -557,7 +731,7 @@ OpenAI GPT-Image 2.6 速度档。文生图 / 参考图改图,还能生成 GIF �
 
 | 计价项 | 价格 |
 |---|---|
-| 出图 · 每张 | 85.33 积分 ≈ ¥1.422 ≈ $0.211 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 - 尺寸：尺寸档 1K / 2K / 4K，默认 `1024x1024`
 - 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 自动
@@ -577,7 +751,7 @@ OpenAI GPT-Image 2.6 精修档。细节与参考图主体保持更强,同样能�
 
 | 计价项 | 价格 |
 |---|---|
-| 出图 · 每张 | 85.33 积分 ≈ ¥1.422 ≈ $0.211 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 - 尺寸：尺寸档 1K / 2K / 4K，默认 `1024x1024`
 - 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 自动
@@ -623,7 +797,7 @@ print(result.data[0].url)  # 临时链接（约 24 小时），请转存
 
 ## English
 
-25 OpenAI models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (GPT chat models and GPT-Image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`).
+33 OpenAI models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (GPT chat models and GPT-Image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`).
 
 ---
 

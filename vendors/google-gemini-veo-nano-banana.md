@@ -1,23 +1,24 @@
 # Google API 价格与调用：Gemini 对话、Nano Banana 生图、Veo 视频
 
-> Google API pricing on XiaoZhan AIhub: 13 models (Gemini, Nano Banana image and Veo video). Updated 2026-11-14.
+> Google API pricing on XiaoZhan AIhub: 14 models (Gemini, Nano Banana image and Veo video). Updated 2026-12-05.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 Google 模型共 13 个（对话大模型 6 个，图像生成 4 个，视频生成 3 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 Google 模型共 14 个（对话大模型 7 个，图像生成 4 个，视频生成 3 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-11-14 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/google)
+数据更新于 2026-12-05 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/google)
 
 ## 模型一览
 
 | 模型 | 调用 ID | 类别 | 现价 | 上下文 | 折扣 |
 |---|---|---|---|---|---|
 | [Gemini 3.1 Pro](#gemini-3.1-pro-low) | `gemini-3.1-pro-low` | 对话大模型 | 输入 ¥6.74 / 输出 ¥40.44 每百万 token | 2M | 5 折 |
-| [Gemini 3.1 Pro Preview 1020](#gemini-3.1-pro-preview-1020) | `gemini-3.1-pro-preview-1020` | 对话大模型 | 输入 ¥6.74 / 输出 ¥40.44 每百万 token | 1M | 5 折 |
 | [Gemini 3.8 Flash](#gemini-3.8-flash) | `gemini-3.8-flash` | 对话大模型 | 输入 ¥2.527 / 输出 ¥12.64 每百万 token | 1M | 5 折 |
 | [Gemini 3.8 Flash-nx](#gemini-3.8-flash-nx) | `gemini-3.8-flash-nx` | 对话大模型 | 输入 ¥5.055 / 输出 ¥25.27 每百万 token | 1M | — |
 | [Gemini 4 Argon](#gemini-4-argon) | `gemini-4-argon` | 对话大模型 | 输入 ¥6.74 / 输出 ¥33.7 每百万 token | 1M | 5 折 |
-| [Gemini 4 Argon-nx](#gemini-4-argon-nx) | `gemini-4-argon-nx` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1M | — |
+| [Gemini 4 Carbon](#gemini-4-carbon) | `gemini-4-carbon` | 对话大模型 | 输入 ¥6.74 / 输出 ¥33.7 每百万 token | 1M | 5 折 |
+| [Gemini 4 Hydrogen](#gemini-4-hydrogen) | `gemini-4-hydrogen` | 对话大模型 | 输入 ¥5.055 / 输出 ¥25.27 每百万 token | 1M | 5 折 |
+| [Gemini 4 Neon](#gemini-4-neon) | `gemini-4-neon` | 对话大模型 | 输入 ¥10.11 / 输出 ¥50.55 每百万 token | 1M | 5 折 |
 | [Nano Banana](#nano-banana) | `nano-banana` | 图像生成 | ¥0.3 / 张 | — | — |
 | [Nano Banana 2](#nano-banana-2) | `nano-banana-2` | 图像生成 | ¥0.3 / 张 | — | — |
 | [Nano Banana 2.1](#nano-banana-2.1) | `nano-banana-2.1` | 图像生成 | ¥0.3 / 张 | — | — |
@@ -50,29 +51,6 @@ Google Gemini 3.1 Pro,2M 超长上下文,旗舰推理 + 多模态。以 OpenAI �
 - 模型页：[model.dflop.top/models/gemini-3.1-pro-low](https://model.dflop.top/models/gemini-3.1-pro-low) · [English](https://model.dflop.top/en/models/gemini-3.1-pro-low) · [Markdown](https://model.dflop.top/models/gemini-3.1-pro-low.md)
 
 > Google Gemini 3.1 Pro. 2M context, flagship reasoning and multimodal. Served over the OpenAI-compatible protocol.
-
-<a id="gemini-3.1-pro-preview-1020"></a>
-
-### Gemini 3.1 Pro Preview 1020
-
-调用 ID `gemini-3.1-pro-preview-1020` · 对话大模型 · 上架 2026-02-01
-
-Google Gemini 3.1 Pro Preview(1020 线路),1M 上下文,默认带思考,支持 Google 搜索,按 Google 官方价计费,输入超过 20 万 token 按长上下文档。OpenAI 兼容 + Gemini 原生双协议。
-
-| 计价项 | 现价（实际扣费） | 原价 |
-|---|---|---|
-| 输入 · 每百万 token | 404.4 积分 ≈ ¥6.74 ≈ $1 | 808.8 积分 ≈ ¥13.48 ≈ $2 |
-| 输出 · 每百万 token | 2426.4 积分 ≈ ¥40.44 ≈ $6 | 4852.8 积分 ≈ ¥80.88 ≈ $12 |
-| 缓存命中输入 · 每百万 token | 40.44 积分 ≈ ¥0.674 ≈ $0.1 | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
-
-现在是限时 5 折。
-
-- 上下文 1M token，最大输出 64K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.1-pro-preview-1020:generateContent`
-- 模型页：[model.dflop.top/models/gemini-3.1-pro-preview-1020](https://model.dflop.top/models/gemini-3.1-pro-preview-1020) · [English](https://model.dflop.top/en/models/gemini-3.1-pro-preview-1020) · [Markdown](https://model.dflop.top/models/gemini-3.1-pro-preview-1020.md)
-
-> Google Gemini 3.1 Pro Preview (1020 line). 1M context, thinking on by default, Google Search supported, billed at Google's list price; inputs over 200K tokens use the long-context tier. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-3.8-flash"></a>
 
@@ -141,26 +119,74 @@ Google Gemini 4 Argon,1M 上下文,Gemini 4 代旗舰推理模型,面向复杂�
 
 > Google Gemini 4 Argon. 1M context, the Gemini 4 flagship reasoning model for complex coding, agents, maths and science; thinking levels low, medium (default) and high. OpenAI-compatible and native Gemini protocols.
 
-<a id="gemini-4-argon-nx"></a>
+<a id="gemini-4-carbon"></a>
 
-### Gemini 4 Argon-nx
+### Gemini 4 Carbon
 
-调用 ID `gemini-4-argon-nx` · 对话大模型 · 上架 2026-10-13
+调用 ID `gemini-4-carbon` · 对话大模型 · 上架 2026-11-10
 
-Google Gemini 4 Argon(nx 线路),1M 上下文,Gemini 4 代旗舰推理模型,面向复杂编码、智能体、数学与科学任务,思考档位 low / medium(默认)/ high,按 Google 官方价计费。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 4 Carbon,1M 上下文,Gemini 4 代模型,支持函数调用、图片输入与 responseSchema 结构化输出,思考档位 low / high。OpenAI 兼容 + Gemini 原生双协议;不支持联网搜索。
 
-| 计价项 | 价格 |
-|---|---|
-| 输入 · 每百万 token | 808.8 积分 ≈ ¥13.48 ≈ $2 |
-| 输出 · 每百万 token | 4044 积分 ≈ ¥67.4 ≈ $10 |
-| 缓存命中输入 · 每百万 token | 40.44 积分 ≈ ¥0.674 ≈ $0.1 |
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 输入 · 每百万 token | 404.4 积分 ≈ ¥6.74 ≈ $1 | 808.8 积分 ≈ ¥13.48 ≈ $2 |
+| 输出 · 每百万 token | 2022 积分 ≈ ¥33.7 ≈ $5 | 4044 积分 ≈ ¥67.4 ≈ $10 |
+| 缓存命中输入 · 每百万 token | 20.22 积分 ≈ ¥0.337 ≈ $0.05 | 40.44 积分 ≈ ¥0.674 ≈ $0.1 |
+
+现在是限时 5 折。
 
 - 上下文 1M token，最大输出 64K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-4-argon-nx:generateContent`
-- 模型页：[model.dflop.top/models/gemini-4-argon-nx](https://model.dflop.top/models/gemini-4-argon-nx) · [English](https://model.dflop.top/en/models/gemini-4-argon-nx) · [Markdown](https://model.dflop.top/models/gemini-4-argon-nx.md)
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-4-carbon:generateContent`
+- 模型页：[model.dflop.top/models/gemini-4-carbon](https://model.dflop.top/models/gemini-4-carbon) · [English](https://model.dflop.top/en/models/gemini-4-carbon) · [Markdown](https://model.dflop.top/models/gemini-4-carbon.md)
 
-> Google Gemini 4 Argon (nx line). 1M context, the Gemini 4 flagship reasoning model for complex coding, agents, maths and science; thinking levels low, medium (default) and high; billed at Google's list price. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 4 Carbon. 1M context, a Gemini 4 model with function calling, image input and responseSchema structured output; thinking levels low and high. OpenAI-compatible and native Gemini protocols; no web search.
+
+<a id="gemini-4-hydrogen"></a>
+
+### Gemini 4 Hydrogen
+
+调用 ID `gemini-4-hydrogen` · 对话大模型
+
+Google Gemini 4 Hydrogen,1M 上下文,Gemini 4 代里单价最低的一档,支持函数调用、图片输入与 responseSchema 结构化输出,思考档位 low / high。OpenAI 兼容 + Gemini 原生双协议;不支持联网搜索。
+
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 输入 · 每百万 token | 303.3 积分 ≈ ¥5.055 ≈ $0.75 | 606.6 积分 ≈ ¥10.11 ≈ $1.5 |
+| 输出 · 每百万 token | 1516.5 积分 ≈ ¥25.27 ≈ $3.75 | 3033 积分 ≈ ¥50.55 ≈ $7.5 |
+| 缓存命中输入 · 每百万 token | 15.16 积分 ≈ ¥0.2527 ≈ $0.0375 | 30.33 积分 ≈ ¥0.5055 ≈ $0.075 |
+
+现在是限时 5 折。
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-4-hydrogen:generateContent`
+- 模型页：[model.dflop.top/models/gemini-4-hydrogen](https://model.dflop.top/models/gemini-4-hydrogen) · [English](https://model.dflop.top/en/models/gemini-4-hydrogen) · [Markdown](https://model.dflop.top/models/gemini-4-hydrogen.md)
+
+> Google Gemini 4 Hydrogen. 1M context, the lowest-priced Gemini 4 tier, with function calling, image input and responseSchema structured output; thinking levels low and high. OpenAI-compatible and native Gemini protocols; no web search.
+
+<a id="gemini-4-neon"></a>
+
+### Gemini 4 Neon
+
+调用 ID `gemini-4-neon` · 对话大模型
+
+Google Gemini 4 Neon,1M 上下文,Gemini 4 代模型,支持函数调用、图片输入与 responseSchema 结构化输出,思考档位 low / high。OpenAI 兼容 + Gemini 原生双协议;不支持联网搜索。
+
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 输入 · 每百万 token | 606.6 积分 ≈ ¥10.11 ≈ $1.5 | 1213.2 积分 ≈ ¥20.22 ≈ $3 |
+| 输出 · 每百万 token | 3033 积分 ≈ ¥50.55 ≈ $7.5 | 6066 积分 ≈ ¥101.1 ≈ $15 |
+| 缓存命中输入 · 每百万 token | 30.33 积分 ≈ ¥0.5055 ≈ $0.075 | 60.66 积分 ≈ ¥1.011 ≈ $0.15 |
+
+现在是限时 5 折。
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-4-neon:generateContent`
+- 模型页：[model.dflop.top/models/gemini-4-neon](https://model.dflop.top/models/gemini-4-neon) · [English](https://model.dflop.top/en/models/gemini-4-neon) · [Markdown](https://model.dflop.top/models/gemini-4-neon.md)
+
+> Google Gemini 4 Neon. 1M context, a Gemini 4 model with function calling, image input and responseSchema structured output; thinking levels low and high. OpenAI-compatible and native Gemini protocols; no web search.
 
 <a id="nano-banana"></a>
 
@@ -390,7 +416,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-13 Google models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Gemini, Nano Banana image and Veo video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
+14 Google models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Gemini, Nano Banana image and Veo video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 

@@ -1,12 +1,12 @@
-# AI 生图 API 价格对比：GPT-Image、Seedream、Nano Banana、可灵、Qwen Image、Grok Imagine（23 个模型）
+# AI 生图 API 价格对比：GPT-Image、Seedream、Nano Banana、可灵、Qwen Image、Grok Imagine（27 个模型）
 
-> Image generation API pricing comparison: 23 models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image, Grok Imagine) through one API. Updated 2026-11-14.
+> Image generation API pricing comparison: 27 models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image, Grok Imagine) through one API. Updated 2026-12-05.
 
-[小战AIhub](https://model.dflop.top) 上全部 23 个图像生成模型的 API 价格，按每张价格从低到高排列。文生图和图生图（参考图改图）都走 OpenAI Images 形状的接口 `POST /v1/images/generations`，按张计费。
+[小战AIhub](https://model.dflop.top) 上全部 27 个图像生成模型的 API 价格，按每张价格从低到高排列。文生图和图生图（参考图改图）都走 OpenAI Images 形状的接口 `POST /v1/images/generations`，按张计费。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-11-14 · [全部类别](../README.md) · [`models.json`](../data/models.json)
+数据更新于 2026-12-05 · [全部类别](../README.md) · [`models.json`](../data/models.json)
 
 ## 价格表（每张从低到高）
 
@@ -21,20 +21,24 @@
 | 7 | [GPT-Image 2](../vendors/openai.md#gpt-image-2) | `gpt-image-2` | OpenAI | ¥0.3 | $0.04451 | 1K / 2K / 4K | 1 | 16 | 比例写进提示词 |
 | 8 | [GPT-Image 2.5 Flare](../vendors/openai.md#gpt-image-2.5-flare) | `gpt-image-2.5-flare` | OpenAI | ¥0.3 | $0.04451 | 1K / 2K / 4K | 1 | 16 | 比例写进提示词 |
 | 9 | [GPT-Image 2.5 Sunburst](../vendors/openai.md#gpt-image-2.5-sunburst) | `gpt-image-2.5-sunburst` | OpenAI | ¥0.3 | $0.04451 | 1K / 2K / 4K | 1 | 16 | 比例写进提示词 |
-| 10 | [Grok Imagine (Image · Quality)](../vendors/xai-grok.md#grok-imagine-image-quality) | `grok-imagine-image-quality` | xAI Grok | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 50 | 最小约 1920² |
-| 11 | [Grok Imagine (Image)](../vendors/xai-grok.md#grok-imagine-image) | `grok-imagine-image` | xAI Grok | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 50 | 最小约 1920² |
-| 12 | [Nano Banana](../vendors/google-gemini-veo-nano-banana.md#nano-banana) | `nano-banana` | Google | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 3 | 最小约 1920² |
-| 13 | [Nano Banana 2](../vendors/google-gemini-veo-nano-banana.md#nano-banana-2) | `nano-banana-2` | Google | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 14 | 最小约 1920² |
-| 14 | [Nano Banana 2.1](../vendors/google-gemini-veo-nano-banana.md#nano-banana-2.1) | `nano-banana-2.1` | Google | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 14 | 最小约 1920² |
-| 15 | [Nano Banana Pro](../vendors/google-gemini-veo-nano-banana.md#nano-banana-pro) | `nano-banana-pro` | Google | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 14 | 最小约 1920² |
-| 16 | [可灵图像 3.0](../vendors/kuaishou-kling.md#tvod-kling-image-3.0) | `tvod-kling-image-3.0` | 快手 可灵 | ¥0.337 | $0.05 | 1K / 2K / 4K | 9 | 50 | 最小约 1920² |
-| 17 | [可灵图像 3.0 Omni](../vendors/kuaishou-kling.md#tvod-kling-image-3.0-omni) | `tvod-kling-image-3.0-omni` | 快手 可灵 | ¥0.4044 | $0.06 | 1K / 2K / 4K | 9 | 50 | 最小约 1920² |
-| 18 | [xiaozhanimage](../vendors/xiaozhan-platform.md#xiaozhanimage) | `xiaozhanimage` | 小战AIhub 自有能力 | ¥0.5 | $0.07418 | 1K / 2K / 4K | 1 | 9 | — |
-| 19 | [GPT-Image 2-bd](../vendors/openai.md#gpt-image-2-bd) | `gpt-image-2-bd` | OpenAI | ¥1.138 | $0.1688 | 1K / 2K / 4K | 1 | 16 | — |
-| 20 | [GPT-Image 2.5 Flare-bd](../vendors/openai.md#gpt-image-2.5-flare-bd) | `gpt-image-2.5-flare-bd` | OpenAI | ¥1.138 | $0.1688 | 1K / 2K / 4K | 1 | 16 | — |
-| 21 | [GPT-Image 2.5 Sunburst-bd](../vendors/openai.md#gpt-image-2.5-sunburst-bd) | `gpt-image-2.5-sunburst-bd` | OpenAI | ¥1.138 | $0.1688 | 1K / 2K / 4K | 1 | 16 | — |
-| 22 | [GPT-Image 2.6 Flare](../vendors/openai.md#gpt-image-2.6-flare) | `gpt-image-2.6-flare` | OpenAI | ¥1.422 | $0.211 | 1K / 2K / 4K | 1 | 9 | GIF 动图 |
-| 23 | [GPT-Image 2.6 Sunburst](../vendors/openai.md#gpt-image-2.6-sunburst) | `gpt-image-2.6-sunburst` | OpenAI | ¥1.422 | $0.211 | 1K / 2K / 4K | 1 | 9 | GIF 动图 |
+| 10 | [GPT-Image 2.6 Flare](../vendors/openai.md#gpt-image-2.6-flare) | `gpt-image-2.6-flare` | OpenAI | ¥0.3 | $0.04451 | 1K / 2K / 4K | 1 | 9 | GIF 动图 |
+| 11 | [GPT-Image 2.6 Sunburst](../vendors/openai.md#gpt-image-2.6-sunburst) | `gpt-image-2.6-sunburst` | OpenAI | ¥0.3 | $0.04451 | 1K / 2K / 4K | 1 | 9 | GIF 动图 |
+| 12 | [Grok Imagine (Image · Quality)](../vendors/xai-grok.md#grok-imagine-image-quality) | `grok-imagine-image-quality` | xAI Grok | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 50 | 最小约 1920² |
+| 13 | [Grok Imagine (Image)](../vendors/xai-grok.md#grok-imagine-image) | `grok-imagine-image` | xAI Grok | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 50 | 最小约 1920² |
+| 14 | [Nano Banana](../vendors/google-gemini-veo-nano-banana.md#nano-banana) | `nano-banana` | Google | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 3 | 最小约 1920² |
+| 15 | [Nano Banana 2](../vendors/google-gemini-veo-nano-banana.md#nano-banana-2) | `nano-banana-2` | Google | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 14 | 最小约 1920² |
+| 16 | [Nano Banana 2.1](../vendors/google-gemini-veo-nano-banana.md#nano-banana-2.1) | `nano-banana-2.1` | Google | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 14 | 最小约 1920² |
+| 17 | [Nano Banana Pro](../vendors/google-gemini-veo-nano-banana.md#nano-banana-pro) | `nano-banana-pro` | Google | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 14 | 最小约 1920² |
+| 18 | [可灵图像 3.0](../vendors/kuaishou-kling.md#tvod-kling-image-3.0) | `tvod-kling-image-3.0` | 快手 可灵 | ¥0.337 | $0.05 | 1K / 2K / 4K | 9 | 50 | 最小约 1920² |
+| 19 | [可灵图像 3.0 Omni](../vendors/kuaishou-kling.md#tvod-kling-image-3.0-omni) | `tvod-kling-image-3.0-omni` | 快手 可灵 | ¥0.4044 | $0.06 | 1K / 2K / 4K | 9 | 50 | 最小约 1920² |
+| 20 | [xiaozhanimage](../vendors/xiaozhan-platform.md#xiaozhanimage) | `xiaozhanimage` | 小战AIhub 自有能力 | ¥0.5 | $0.07418 | 1K / 2K / 4K | 1 | 9 | — |
+| 21 | [GPT-Image 2 4K](../vendors/openai.md#gpt-image-2-4k) | `gpt-image-2-4k` | OpenAI | ¥1 | $0.1484 | 4K | 1 | — | — |
+| 22 | [GPT-Image 2 4K High](../vendors/openai.md#gpt-image-2-4k-high) | `gpt-image-2-4k-high` | OpenAI | ¥1 | $0.1484 | 4K | 1 | — | — |
+| 23 | [GPT-Image 2.5 Flare 4K](../vendors/openai.md#gpt-image-2.5-flare-4k) | `gpt-image-2.5-flare-4k` | OpenAI | ¥1 | $0.1484 | 4K | 1 | — | — |
+| 24 | [GPT-Image 2.5 Sunburst 4K](../vendors/openai.md#gpt-image-2.5-sunburst-4k) | `gpt-image-2.5-sunburst-4k` | OpenAI | ¥1 | $0.1484 | 4K | 1 | — | — |
+| 25 | [GPT-Image 2-bd](../vendors/openai.md#gpt-image-2-bd) | `gpt-image-2-bd` | OpenAI | ¥1.138 | $0.1688 | 1K / 2K / 4K | 1 | 16 | — |
+| 26 | [GPT-Image 2.5 Flare-bd](../vendors/openai.md#gpt-image-2.5-flare-bd) | `gpt-image-2.5-flare-bd` | OpenAI | ¥1.138 | $0.1688 | 1K / 2K / 4K | 1 | 16 | — |
+| 27 | [GPT-Image 2.5 Sunburst-bd](../vendors/openai.md#gpt-image-2.5-sunburst-bd) | `gpt-image-2.5-sunburst-bd` | OpenAI | ¥1.138 | $0.1688 | 1K / 2K / 4K | 1 | 16 | — |
 
 部分模型按 token 计费（如 GPT-Image 2.6），表里是平台目录上的每张参考价，实际按尺寸和画质结算。
 
@@ -87,7 +91,7 @@ curl https://api.dflop.top/v1/images/generations \
 
 **哪个生图 API 最便宜？** 按每张价格，这份目录里最便宜的三个：[Qwen Image 3.0](../vendors/alibaba-qwen-wan.md#qwen-image-3.0)，¥0.18 / 张；[Seedream 4.0](../vendors/bytedance-seedance-seedream.md#doubao-seedream-4-0-250828)，¥0.18 / 张；[Seedream 5.0](../vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-260128)，¥0.198 / 张。
 
-**都能出 4K 吗？** 23 个里有 22 个支持 4K；不支持的是 [Seedream 5.0 Pro](../vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-pro-260628)。
+**都能出 4K 吗？** 27 个里有 26 个支持 4K；不支持的是 [Seedream 5.0 Pro](../vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-pro-260628)。
 
 **能生成 GIF 动图吗？** 能，[GPT-Image 2.6 Flare](../vendors/openai.md#gpt-image-2.6-flare)、[GPT-Image 2.6 Sunburst](../vendors/openai.md#gpt-image-2.6-sunburst) 支持，见上面的示例。
 
@@ -99,7 +103,7 @@ curl https://api.dflop.top/v1/images/generations \
 
 ## English
 
-Per-image API prices of all 23 image generation models on [XiaoZhan AIhub](https://model.dflop.top/en/models), cheapest first. Text-to-image and image editing use the OpenAI Images API shape (`POST https://api.dflop.top/v1/images/generations`, or `/v1/images/edits` for file uploads), billed per image. Cheapest: Qwen Image 3.0, Seedream 4.0 and Seedream 5.0. Animated GIF output: GPT-Image 2.6 Flare and GPT-Image 2.6 Sunburst.
+Per-image API prices of all 27 image generation models on [XiaoZhan AIhub](https://model.dflop.top/en/models), cheapest first. Text-to-image and image editing use the OpenAI Images API shape (`POST https://api.dflop.top/v1/images/generations`, or `/v1/images/edits` for file uploads), billed per image. Cheapest: Qwen Image 3.0, Seedream 4.0 and Seedream 5.0. Animated GIF output: GPT-Image 2.6 Flare and GPT-Image 2.6 Sunburst.
 
 ---
 

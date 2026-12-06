@@ -1,12 +1,12 @@
 # 快手 可灵 API 价格与调用：可灵 Kling 视频与图像
 
-> Kuaishou (Kling) API pricing on XiaoZhan AIhub: 7 models (Kling video and image). Updated 2026-11-14.
+> Kuaishou (Kling) API pricing on XiaoZhan AIhub: 7 models (Kling video and image). Updated 2026-12-05.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 快手 可灵 模型共 7 个（图像生成 2 个，视频生成 5 个），一把 `sk-gpushare-` 密钥全都能调：生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-11-14 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/kuaishou)
+数据更新于 2026-12-05 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/kuaishou)
 
 ## 模型一览
 
