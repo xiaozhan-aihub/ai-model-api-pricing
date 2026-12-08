@@ -1,12 +1,12 @@
 # xAI Grok API 价格与调用：Grok 对话、Grok Imagine 图像与视频
 
-> xAI (Grok) API pricing on XiaoZhan AIhub: 7 models (Grok chat and Grok Imagine image and video). Updated 2026-12-05.
+> xAI (Grok) API pricing on XiaoZhan AIhub: 7 models (Grok chat and Grok Imagine image and video). Updated 2026-12-08.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 xAI Grok 模型共 7 个（对话大模型 3 个，图像生成 2 个，视频生成 2 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-05 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/xai)
+数据更新于 2026-12-08 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/xai)
 
 ## 模型一览
 

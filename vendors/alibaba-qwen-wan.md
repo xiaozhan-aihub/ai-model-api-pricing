@@ -1,12 +1,12 @@
 # 阿里巴巴 通义 API 价格与调用：通义千问 Qwen、Qwen Image、通义万相 Wan 视频、快乐马视频
 
-> Alibaba (Qwen, Wan) API pricing on XiaoZhan AIhub: 9 models (Qwen, Qwen Image, Wan video and HappyHorse video). Updated 2026-12-05.
+> Alibaba (Qwen, Wan) API pricing on XiaoZhan AIhub: 12 models (Qwen, Qwen Image, Wan video and HappyHorse video). Updated 2026-12-08.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 阿里巴巴 通义 模型共 9 个（对话大模型 2 个，图像生成 2 个，视频生成 5 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 阿里巴巴 通义 模型共 12 个（对话大模型 3 个，图像生成 2 个，视频生成 7 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-05 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/alibaba)
+数据更新于 2026-12-08 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/alibaba)
 
 ## 模型一览
 
@@ -14,8 +14,11 @@
 |---|---|---|---|---|---|
 | [Qwen3.8-Max-cjx](#qwen3.8-max-cjx) | `qwen3.8-max-cjx` | 对话大模型 | 输入 ¥8.4 / 输出 ¥25.2 每百万 token | 1M | 7 折 |
 | [Qwen3.8-Omni-Flash](#qwen3.8-omni-flash) | `qwen3.8-omni-flash` | 对话大模型 | 输入 ¥0.8 / 输出 ¥2.7 每百万 token | 1M | — |
+| [Qwen4-Max-cjx](#qwen4-max-cjx) | `qwen4-max-cjx` | 对话大模型 | 输入 ¥10 / 输出 ¥30 每百万 token | 1M | — |
 | [Qwen Image 3.0](#qwen-image-3.0) | `qwen-image-3.0` | 图像生成 | ¥0.18 / 张 | — | — |
 | [Qwen Image 3.0 Pro](#qwen-image-3.0-pro) | `qwen-image-3.0-pro` | 图像生成 | ¥0.25 / 张 | — | — |
+| [HappyWan 视频生成](#happywan) | `happywan` | 视频生成 | ¥1.2 / 秒 | — | — |
+| [HappyWan 视频生成 Prime](#happywan-prime) | `happywan-prime` | 视频生成 | ¥1.8 / 秒 | — | — |
 | [万相 3.0 视频生成](#wan3.0-video) | `wan3.0-video` | 视频生成 | ¥1.08 / 秒 | — | 9 折 |
 | [万相 3.0 视频生成 Prime](#wan3.0-video-prime) | `wan3.0-video-prime` | 视频生成 | ¥1.62 / 秒 | — | 9 折 |
 | [快乐马 1.1 全能参考](#happyhorse-1.1-r2v) | `happyhorse-1.1-r2v` | 视频生成 | ¥1.2 / 秒 | — | — |
@@ -68,6 +71,27 @@
 
 > Alibaba Qwen3.8-Omni-Flash: the natively omni-modal Flash tier with 1M context. Takes text, images, audio and video directly at one flat price, with a thinking chain.
 
+<a id="qwen4-max-cjx"></a>
+
+### Qwen4-Max-cjx
+
+调用 ID `qwen4-max-cjx` · 对话大模型 · 上架 2026-11-16
+
+通义千问 Qwen4-Max(cjx 线路)—— 1M 上下文,默认思考,支持读图与工具调用,按阿里云百炼官方价计费。OpenAI Chat / Responses 双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 600 积分 ≈ ¥10 ≈ $1.484 |
+| 输出 · 每百万 token | 1800 积分 ≈ ¥30 ≈ $4.451 |
+| 缓存命中输入 · 每百万 token | 30 积分 ≈ ¥0.5 ≈ $0.07418 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 模型页：[model.dflop.top/models/qwen4-max-cjx](https://model.dflop.top/models/qwen4-max-cjx) · [English](https://model.dflop.top/en/models/qwen4-max-cjx) · [Markdown](https://model.dflop.top/models/qwen4-max-cjx.md)
+
+> Alibaba Qwen4-Max (cjx line). 1M context, thinking on by default, image input and tool calling, billed at Alibaba Cloud Model Studio's list price. OpenAI Chat and Responses protocols.
+
 <a id="qwen-image-3.0"></a>
 
 ### Qwen Image 3.0
@@ -107,6 +131,52 @@
 - 模型页：[model.dflop.top/models/qwen-image-3.0-pro](https://model.dflop.top/models/qwen-image-3.0-pro) · [English](https://model.dflop.top/en/models/qwen-image-3.0-pro) · [Markdown](https://model.dflop.top/models/qwen-image-3.0-pro.md)
 
 > Alibaba Qwen Image 3.0 Pro image generation (synchronous), stronger at complex layouts and text rendering. Text-to-image and image-to-image, up to 6 images per request, priced in two tiers (1K / 2K) by total output pixels.
+
+<a id="happywan"></a>
+
+### HappyWan 视频生成
+
+调用 ID `happywan` · 视频生成 · 上架 2026-12-07
+
+阿里通义 HappyWan 全能视频生成(异步任务),单次最长 45 秒,480P/720P/1080P,支持 16:9/9:16/1:1/4:3/3:4/21:9/adaptive。文生视频、首帧 / 首尾帧图生视频、多模态参考生视频(最多 70 个参考素材:50 张图、10 段视频、10 段音频),可选是否带声音(同价)。参考视频的秒数与成片同价计费。
+
+| 计价项 | 价格 |
+|---|---|
+| 视频 · 每秒 | 72 积分 ≈ ¥1.2 ≈ $0.178 |
+
+- 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
+- 分辨率：480p / 720p（默认） / 1080p
+- 时长：2–45 秒
+- 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9 / 自适应
+- 参考素材：图片最多 50 张、视频 10 段、音频 10 段
+- 可生成带声音的视频（可开关）
+- 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
+- 模型页：[model.dflop.top/models/happywan](https://model.dflop.top/models/happywan) · [English](https://model.dflop.top/en/models/happywan) · [Markdown](https://model.dflop.top/models/happywan.md)
+
+> Alibaba HappyWan all-in-one video generation (asynchronous task). Up to 45 seconds in one pass, 480P / 720P / 1080P, 16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9 / adaptive; text-to-video, first-frame and first/last-frame image-to-video, and multimodal reference-to-video (up to 70 references: 50 images, 10 videos, 10 audio clips), with or without sound at the same price. Reference video seconds are billed at the same rate as output seconds.
+
+<a id="happywan-prime"></a>
+
+### HappyWan 视频生成 Prime
+
+调用 ID `happywan-prime` · 视频生成 · 上架 2026-12-07
+
+HappyWan Prime 加速版(异步任务):与标准版同能力,出片明显更快。单次最长 45 秒,480P/720P/1080P,支持 16:9/9:16/1:1/4:3/3:4/21:9/adaptive;文生、首帧 / 首尾帧图生、多模态参考生视频(最多 70 个参考素材),可选是否带声音(同价)。参考视频按输入单价计费(成片单价的 0.6 倍)。
+
+| 计价项 | 价格 |
+|---|---|
+| 视频 · 每秒 | 108 积分 ≈ ¥1.8 ≈ $0.2671 |
+
+- 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
+- 分辨率：480p / 720p（默认） / 1080p
+- 时长：2–45 秒
+- 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9 / 自适应
+- 参考素材：图片最多 50 张、视频 10 段、音频 10 段
+- 可生成带声音的视频（可开关）
+- 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
+- 模型页：[model.dflop.top/models/happywan-prime](https://model.dflop.top/models/happywan-prime) · [English](https://model.dflop.top/en/models/happywan-prime) · [Markdown](https://model.dflop.top/models/happywan-prime.md)
+
+> Alibaba HappyWan Prime, the faster version of HappyWan (asynchronous task): the same capabilities with noticeably faster output. Up to 45 seconds in one pass, 480P / 720P / 1080P, 16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9 / adaptive; text-to-video, first-frame and first/last-frame image-to-video, and multimodal reference-to-video (up to 70 references: 50 images, 10 videos, 10 audio clips), with or without sound at the same price. Reference video seconds are billed at the input rate, 0.6 of the output rate.
 
 <a id="wan3.0-video"></a>
 
@@ -290,7 +360,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-9 Alibaba (Qwen, Wan) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Qwen, Qwen Image, Wan video and HappyHorse video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
+12 Alibaba (Qwen, Wan) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Qwen, Qwen Image, Wan video and HappyHorse video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 

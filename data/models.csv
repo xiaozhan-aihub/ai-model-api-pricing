@@ -30,6 +30,7 @@ gpt-image-2.5-sunburst,GPT-Image 2.5 Sunburst,openai,image,,0,,,,,,0.3,,,,,,Imag
 gpt-image-2.5-sunburst-4k,GPT-Image 2.5 Sunburst 4K,openai,image,,0,,,,,,1,,,,,,Image generation,2026-12-01,2026-12-05T10:40:15Z,https://model.dflop.top/models/gpt-image-2.5-sunburst-4k
 gpt-image-2.5-sunburst-bd,GPT-Image 2.5 Sunburst-bd,openai,image,,0,,,,,,1.137712,,,,,,Image generation,2026-10-26,2026-11-14T20:23:37Z,https://model.dflop.top/models/gpt-image-2.5-sunburst-bd
 gpt-image-2.6-flare,GPT-Image 2.6 Flare,openai,image,,0,,,,,,0.3,,,,,,Image generation,2026-11-04,2026-12-02T15:15:52Z,https://model.dflop.top/models/gpt-image-2.6-flare
+gpt-image-2.6-flare-bd4k,GPT-Image 2.6 Flare-bd4K,openai,image,,0,,,,,,1.848782,,,,,,Image generation,2026-12-08,2026-12-08T09:39:29Z,https://model.dflop.top/models/gpt-image-2.6-flare-bd4k
 gpt-image-2.6-sunburst,GPT-Image 2.6 Sunburst,openai,image,,0,,,,,,0.3,,,,,,Image generation,2026-11-04,2026-12-02T15:15:52Z,https://model.dflop.top/models/gpt-image-2.6-sunburst
 claude-fable-5,Claude Fable 5,anthropic,text,200000,64000,40.44,202.2,4.044,6,30,,,,67.4,337,0.6,Image input; Tool calling; Thinking mode; Web search; JSON mode,,2026-11-14T20:23:37Z,https://model.dflop.top/models/claude-fable-5
 claude-fable-5-1,Claude Fable 5.1,anthropic,text,1000000,64000,40.44,202.2,1.011,6,30,,,,67.4,337,0.6,Image input; Tool calling; Thinking mode; Web search; JSON mode,,2026-11-14T20:23:37Z,https://model.dflop.top/models/claude-fable-5-1
@@ -70,7 +71,6 @@ doubao-seedream-4-0-250828,Seedream 4.0,bytedance,image,,0,,,,,,0.18,,,,,,Image 
 doubao-seedream-4-5-251128,Seedream 4.5,bytedance,image,,0,,,,,,0.225,,,,,,Image generation,2025-11-28,2026-11-14T20:23:37Z,https://model.dflop.top/models/doubao-seedream-4-5-251128
 doubao-seedream-5-0-260128,Seedream 5.0,bytedance,image,,0,,,,,,0.198,,,,,,Image generation,2026-01-28,2026-11-14T20:23:37Z,https://model.dflop.top/models/doubao-seedream-5-0-260128
 doubao-seedream-5-0-pro-260628,Seedream 5.0 Pro,bytedance,image,,0,,,,,,0.27,,,,,,Image generation,2026-06-28,2026-11-14T20:23:37Z,https://model.dflop.top/models/doubao-seedream-5-0-pro-260628
-deepseek-v4-flash,DeepSeek V4 Flash,deepseek,text,1000000,128000,1.4,5.6,0.028,0.207715,0.830861,,,,2,8,0.7,Tool calling; Thinking mode; JSON mode; Prefix completion,2026-03-01,2026-11-14T20:23:37Z,https://model.dflop.top/models/deepseek-v4-flash
 deepseek-v4-pro,DeepSeek V4 Pro,deepseek,text,128000,128000,6.3,18.9,0.21,0.934718,2.804154,,,,9,27,0.7,Tool calling; Thinking mode; JSON mode; Prefix completion,2026-03-01,2026-11-14T20:23:37Z,https://model.dflop.top/models/deepseek-v4-pro
 deepseek-v4.1-flash,DeepSeek V4.1 Flash,deepseek,text,1000000,128000,1.4,5.6,0.028,0.207715,0.830861,,,,2,8,0.7,Image input; Tool calling; Thinking mode; JSON mode; Prefix completion; Open weights,2026-09-10,2026-11-14T20:23:37Z,https://model.dflop.top/models/deepseek-v4.1-flash
 deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash-1017,deepseek,text,1000000,128000,2,8,0.04,0.296736,1.186944,,,,,,,Image input; Tool calling; Thinking mode; JSON mode; Open weights,2026-10-17,2026-11-17T11:34:04Z,https://model.dflop.top/models/deepseek-v4.1-flash-1017
@@ -83,8 +83,10 @@ gemini-4-hydrogen,Gemini 4 Hydrogen,google,text,1000000,65536,5.055,25.275,0.252
 gemini-4-neon,Gemini 4 Neon,google,text,1000000,65536,10.11,50.55,0.5055,1.5,7.5,,,,20.22,101.1,0.5,Image input; Tool calling; Thinking mode; JSON mode,,2026-12-02T14:45:52Z,https://model.dflop.top/models/gemini-4-neon
 nano-banana,Nano Banana,google,image,,0,,,,,,0.3,,,,,,Image generation,2026-06-26,2026-11-14T20:23:37Z,https://model.dflop.top/models/nano-banana
 nano-banana-2,Nano Banana 2,google,image,,0,,,,,,0.3,,,,,,Image generation,2025-11-01,2026-11-14T20:23:37Z,https://model.dflop.top/models/nano-banana-2
+nano-banana-2-bd4k,Nano Banana 2-bd4K,google,image,,0,,,,,,1.35,,,,,,Image generation,2026-12-08,2026-12-08T09:39:29Z,https://model.dflop.top/models/nano-banana-2-bd4k
 nano-banana-2.1,Nano Banana 2.1,google,image,,0,,,,,,0.3,,,,,,Image generation,2026-10-06,2026-11-14T20:23:37Z,https://model.dflop.top/models/nano-banana-2.1
 nano-banana-pro,Nano Banana Pro,google,image,,0,,,,,,0.3,,,,,,Image generation,2026-06-26,2026-11-14T20:23:37Z,https://model.dflop.top/models/nano-banana-pro
+nano-banana-pro-bd4k,Nano Banana Pro-bd4K,google,image,,0,,,,,,2.15,,,,,,Image generation,2026-12-08,2026-12-08T09:39:29Z,https://model.dflop.top/models/nano-banana-pro-bd4k
 tvod-veo-3.1,Veo 3.1,google,video,,0,,,,,,,0.674,,,,,,2026-06-26,2026-11-14T20:23:37Z,https://model.dflop.top/models/tvod-veo-3.1
 tvod-veo-3.1-fast,Veo 3.1 Fast,google,video,,0,,,,,,,0.8088,,,,,,2026-06-26,2026-11-14T20:23:37Z,https://model.dflop.top/models/tvod-veo-3.1-fast
 tvod-veo-3.1-lite,Veo 3.1 Lite,google,video,,0,,,,,,,0.5392,,,,,,2026-06-26,2026-11-14T20:23:37Z,https://model.dflop.top/models/tvod-veo-3.1-lite
@@ -113,6 +115,7 @@ clip-compose,智能剪辑,other,video,,0,,,,,,,,1.5,,,,,2026-09-25,2026-11-14T20
 codex-auto-review,Codex Auto Review,openai,text,272000,128000,0.4044,2.4264,0.04044,0.06,0.36,0.3,,,1.348,8.088,0.3,Image input; Tool calling; Thinking mode; Web search; JSON mode; Image generation,2026-09-09,2026-11-20T06:10:01Z,https://model.dflop.top/models/codex-auto-review
 dh-avatar,数字人视频,other,video,,0,,,,,,,0.06,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/dh-avatar
 dh-avatar-create,创建数字人形象,other,video,,0,,,,,,,,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/dh-avatar-create
+image-upscale-4k,图片超分 4K,other,image,,0,,,,,,0.2,,,,,,,2026-12-08,2026-12-08T05:45:51Z,https://model.dflop.top/models/image-upscale-4k
 seedance2.0-yd,Seedance 2.0 YD,bytedance,video,,0,,,,,,,1.98288,,,,0.8,,2026-10-10,2026-11-14T20:23:37Z,https://model.dflop.top/models/seedance2.0-yd
 voice-clone-pro,声音克隆 · 创建音色,other,audio,,0,,,,,,,,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/voice-clone-pro
 voice-tts-pro,语音合成,other,audio,,0,,,,,,,,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/voice-tts-pro
@@ -121,10 +124,13 @@ xiaozhanimage,xiaozhanimage,other,image,,0,,,,,,0.5,,,,,,Image generation,2026-1
 happyhorse-1.1-i2v,快乐马 1.1 图生视频,alibaba,video,,0,,,,,,,1.2,,,,,,2026-08-25,2026-11-14T20:23:37Z,https://model.dflop.top/models/happyhorse-1.1-i2v
 happyhorse-1.1-r2v,快乐马 1.1 全能参考,alibaba,video,,0,,,,,,,1.2,,,,,,2026-08-25,2026-11-14T20:23:37Z,https://model.dflop.top/models/happyhorse-1.1-r2v
 happyhorse-1.1-t2v,快乐马 1.1 文生视频,alibaba,video,,0,,,,,,,1.2,,,,,,2026-08-25,2026-11-14T20:23:37Z,https://model.dflop.top/models/happyhorse-1.1-t2v
+happywan,HappyWan 视频生成,alibaba,video,,0,,,,,,,1.2,,,,,,2026-12-07,2026-12-08T04:10:08Z,https://model.dflop.top/models/happywan
+happywan-prime,HappyWan 视频生成 Prime,alibaba,video,,0,,,,,,,1.8,,,,,,2026-12-07,2026-12-08T04:10:08Z,https://model.dflop.top/models/happywan-prime
 qwen-image-3.0,Qwen Image 3.0,alibaba,image,,0,,,,,,0.18,,,,,,Image generation,2026-09-04,2026-11-14T20:23:37Z,https://model.dflop.top/models/qwen-image-3.0
 qwen-image-3.0-pro,Qwen Image 3.0 Pro,alibaba,image,,0,,,,,,0.25,,,,,,Image generation,2026-09-04,2026-11-14T20:23:37Z,https://model.dflop.top/models/qwen-image-3.0-pro
 qwen3.8-max-cjx,Qwen3.8-Max-cjx,alibaba,text,1000000,131072,8.4,25.2,1.05,1.246291,3.738872,,,,12,36,0.7,Image input; Tool calling; Thinking mode; JSON mode,2026-08-03,2026-11-14T20:23:37Z,https://model.dflop.top/models/qwen3.8-max-cjx
 qwen3.8-omni-flash,Qwen3.8-Omni-Flash,alibaba,text,1000000,32768,0.8,2.7,0.1,0.118694,0.400593,,,,,,,Image input; Tool calling; Thinking mode; JSON mode; Prefix completion,2026-09-09,2026-11-14T20:23:37Z,https://model.dflop.top/models/qwen3.8-omni-flash
+qwen4-max-cjx,Qwen4-Max-cjx,alibaba,text,1000000,131072,10,30,0.5,1.48368,4.451039,,,,,,,Image input; Tool calling; Thinking mode; JSON mode,2026-11-16,2026-12-08T10:59:06Z,https://model.dflop.top/models/qwen4-max-cjx
 wan3.0-video,万相 3.0 视频生成,alibaba,video,,0,,,,,,,1.08,,,,0.9,,2026-09-04,2026-11-14T20:23:37Z,https://model.dflop.top/models/wan3.0-video
 wan3.0-video-prime,万相 3.0 视频生成 Prime,alibaba,video,,0,,,,,,,1.62,,,,0.9,,2026-09-04,2026-11-14T20:23:37Z,https://model.dflop.top/models/wan3.0-video-prime
 tvod-vidu-video-q3,Vidu Q3,shengshu,video,,0,,,,,,,0.37744,,,,0.8,,2026-06-26,2026-11-14T20:23:37Z,https://model.dflop.top/models/tvod-vidu-video-q3

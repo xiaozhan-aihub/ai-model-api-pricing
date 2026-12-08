@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-05T10:40:15Z",
+  "updated_at": "2026-12-08T10:59:06Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 149,
+  "count": 155,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -1336,6 +1336,30 @@
           "credits": 18,
           "cny": 0.3,
           "usd": 0.04451
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gpt-image-2.6-flare-bd4k",
+      "name": "GPT-Image 2.6 Flare-bd4K",
+      "vendor": "openai",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image generation"
+      ],
+      "released_at": "2026-12-08",
+      "updated_at": "2026-12-08T09:39:29Z",
+      "url": "https://model.dflop.top/models/gpt-image-2.6-flare-bd4k",
+      "price": {
+        "per_image": {
+          "credits": 110.92692,
+          "cny": 1.848782,
+          "usd": 0.2743
         }
       },
       "list_price": null,
@@ -2917,59 +2941,6 @@
       "promotion_factor": null
     },
     {
-      "id": "deepseek-v4-flash",
-      "name": "DeepSeek V4 Flash",
-      "vendor": "deepseek",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 128000,
-      "capabilities": [
-        "Tool calling",
-        "Thinking mode",
-        "JSON mode",
-        "Prefix completion"
-      ],
-      "released_at": "2026-03-01",
-      "updated_at": "2026-11-14T20:23:37Z",
-      "url": "https://model.dflop.top/models/deepseek-v4-flash",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 84,
-          "cny": 1.4,
-          "usd": 0.207715
-        },
-        "output_per_1m_tokens": {
-          "credits": 336,
-          "cny": 5.6,
-          "usd": 0.830861
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 1.68,
-          "cny": 0.028,
-          "usd": 0.004154
-        }
-      },
-      "list_price": {
-        "input_per_1m_tokens": {
-          "credits": 120,
-          "cny": 2,
-          "usd": 0.296736
-        },
-        "output_per_1m_tokens": {
-          "credits": 480,
-          "cny": 8,
-          "usd": 1.186944
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 2.4,
-          "cny": 0.04,
-          "usd": 0.005935
-        }
-      },
-      "promotion_factor": 0.7
-    },
-    {
       "id": "deepseek-v4-pro",
       "name": "DeepSeek V4 Pro",
       "vendor": "deepseek",
@@ -3520,6 +3491,30 @@
       "promotion_factor": null
     },
     {
+      "id": "nano-banana-2-bd4k",
+      "name": "Nano Banana 2-bd4K",
+      "vendor": "google",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image generation"
+      ],
+      "released_at": "2026-12-08",
+      "updated_at": "2026-12-08T09:39:29Z",
+      "url": "https://model.dflop.top/models/nano-banana-2-bd4k",
+      "price": {
+        "per_image": {
+          "credits": 81,
+          "cny": 1.35,
+          "usd": 0.200297
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "nano-banana-2.1",
       "name": "Nano Banana 2.1",
       "vendor": "google",
@@ -3562,6 +3557,30 @@
           "credits": 18,
           "cny": 0.3,
           "usd": 0.04451
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "nano-banana-pro-bd4k",
+      "name": "Nano Banana Pro-bd4K",
+      "vendor": "google",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image generation"
+      ],
+      "released_at": "2026-12-08",
+      "updated_at": "2026-12-08T09:39:29Z",
+      "url": "https://model.dflop.top/models/nano-banana-pro-bd4k",
+      "price": {
+        "per_image": {
+          "credits": 129,
+          "cny": 2.15,
+          "usd": 0.318991
         }
       },
       "list_price": null,
@@ -4389,6 +4408,28 @@
       "promotion_factor": null
     },
     {
+      "id": "image-upscale-4k",
+      "name": "图片超分 4K",
+      "vendor": "other",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-12-08",
+      "updated_at": "2026-12-08T05:45:51Z",
+      "url": "https://model.dflop.top/models/image-upscale-4k",
+      "price": {
+        "per_image": {
+          "credits": 12,
+          "cny": 0.2,
+          "usd": 0.029674
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "seedance2.0-yd",
       "name": "Seedance 2.0 YD",
       "vendor": "bytedance",
@@ -4583,6 +4624,50 @@
       "promotion_factor": null
     },
     {
+      "id": "happywan",
+      "name": "HappyWan 视频生成",
+      "vendor": "alibaba",
+      "category": "video",
+      "category_label": "视频生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-12-07",
+      "updated_at": "2026-12-08T04:10:08Z",
+      "url": "https://model.dflop.top/models/happywan",
+      "price": {
+        "per_video_second": {
+          "credits": 72,
+          "cny": 1.2,
+          "usd": 0.178042
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "happywan-prime",
+      "name": "HappyWan 视频生成 Prime",
+      "vendor": "alibaba",
+      "category": "video",
+      "category_label": "视频生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-12-07",
+      "updated_at": "2026-12-08T04:10:08Z",
+      "url": "https://model.dflop.top/models/happywan-prime",
+      "price": {
+        "per_video_second": {
+          "credits": 108,
+          "cny": 1.8,
+          "usd": 0.267062
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "qwen-image-3.0",
       "name": "Qwen Image 3.0",
       "vendor": "alibaba",
@@ -4716,6 +4801,43 @@
           "credits": 6,
           "cny": 0.1,
           "usd": 0.014837
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "qwen4-max-cjx",
+      "name": "Qwen4-Max-cjx",
+      "vendor": "alibaba",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 131072,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": "2026-11-16",
+      "updated_at": "2026-12-08T10:59:06Z",
+      "url": "https://model.dflop.top/models/qwen4-max-cjx",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 600,
+          "cny": 10,
+          "usd": 1.48368
+        },
+        "output_per_1m_tokens": {
+          "credits": 1800,
+          "cny": 30,
+          "usd": 4.451039
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 30,
+          "cny": 0.5,
+          "usd": 0.074184
         }
       },
       "list_price": null,

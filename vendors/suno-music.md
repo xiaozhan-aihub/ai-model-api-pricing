@@ -1,12 +1,12 @@
 # Suno API 价格与调用：Suno V6 AI 音乐
 
-> Suno API pricing on XiaoZhan AIhub: 3 models (Suno V6 music). Updated 2026-12-05.
+> Suno API pricing on XiaoZhan AIhub: 3 models (Suno V6 music). Updated 2026-12-08.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 Suno 模型共 3 个（音乐与语音 3 个），一把 `sk-gpushare-` 密钥全都能调：音乐和语音各有专门的接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-05 · [全部厂商](../README.md) · [AI 音乐生成与语音合成 API](../pricing/music-and-speech-api.md) · [官网厂商页](https://model.dflop.top/vendors/suno)
+数据更新于 2026-12-08 · [全部厂商](../README.md) · [AI 音乐生成与语音合成 API](../pricing/music-and-speech-api.md) · [官网厂商页](https://model.dflop.top/vendors/suno)
 
 ## 模型一览
 
