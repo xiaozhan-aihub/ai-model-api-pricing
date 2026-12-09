@@ -1,12 +1,12 @@
 # AI 视频生成 API 价格对比：Seedance、Veo、可灵 Kling、Vidu、海螺 Hailuo、通义万相 Wan、Grok Imagine（42 个模型）
 
-> Video generation API pricing comparison: 42 models (Seedance, Veo, Kling, Vidu, Hailuo, Wan, Grok Imagine) through one API. Updated 2026-12-08.
+> Video generation API pricing comparison: 42 models (Seedance, Veo, Kling, Vidu, Hailuo, Wan, Grok Imagine) through one API. Updated 2026-12-09.
 
 [小战AIhub](https://model.dflop.top) 上全部 42 个视频生成模型的 API 价格和参数，按每秒价格从低到高排列。文生视频、图生视频、首尾帧和参考生视频都走同一个异步接口 `POST /v1/videos/generations`：提交任务，再轮询结果。
 
 价格是平台模型目录上的每秒标价（含限时折扣）。多数视频模型按分辨率分档，Seedance 系列按 token 计费，实际扣费以模型页和[计费说明](https://model.dflop.top/docs/reference/media-apis)为准。平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-08 · [全部类别](../README.md) · [`models.json`](../data/models.json)
+数据更新于 2026-12-09 · [全部类别](../README.md) · [`models.json`](../data/models.json)
 
 ## 价格表（每秒从低到高）
 

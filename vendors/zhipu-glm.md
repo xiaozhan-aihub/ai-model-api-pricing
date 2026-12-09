@@ -1,12 +1,12 @@
 # 智谱 GLM API 价格与调用：GLM-5.3 系列
 
-> Zhipu AI (GLM) API pricing on XiaoZhan AIhub: 4 models (the GLM-5.3 series). Updated 2026-12-08.
+> Zhipu AI (GLM) API pricing on XiaoZhan AIhub: 4 models (the GLM-5.3 series). Updated 2026-12-09.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 智谱 GLM 模型共 4 个（对话大模型 4 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-08 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/zhipu)
+数据更新于 2026-12-09 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/zhipu)
 
 ## 模型一览
 

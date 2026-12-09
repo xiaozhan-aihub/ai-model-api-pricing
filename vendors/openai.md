@@ -1,12 +1,12 @@
 # OpenAI API 价格与调用：GPT 对话模型、GPT-Image 生图
 
-> OpenAI API pricing on XiaoZhan AIhub: 34 models (GPT chat models and GPT-Image). Updated 2026-12-08.
+> OpenAI API pricing on XiaoZhan AIhub: 30 models (GPT chat models and GPT-Image). Updated 2026-12-09.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 34 个（对话大模型 21 个，图像生成 13 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 30 个（对话大模型 21 个，图像生成 9 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-08 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/openai)
+数据更新于 2026-12-09 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/openai)
 
 ## 模型一览
 
@@ -34,14 +34,10 @@
 | [GPT-6.2 Sol](#gpt-6.2-sol) | `gpt-6.2-sol` | 对话大模型 | 输入 ¥4.044 / 输出 ¥20.22 每百万 token | 1.05M | 3 折 |
 | [GPT-6.2 Sol-bd](#gpt-6.2-sol-bd) | `gpt-6.2-sol-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
 | [GPT-Image 2](#gpt-image-2) | `gpt-image-2` | 图像生成 | ¥0.3 / 张 | — | — |
-| [GPT-Image 2 4K](#gpt-image-2-4k) | `gpt-image-2-4k` | 图像生成 | ¥1 / 张 | — | — |
-| [GPT-Image 2 4K High](#gpt-image-2-4k-high) | `gpt-image-2-4k-high` | 图像生成 | ¥1 / 张 | — | — |
 | [GPT-Image 2-bd](#gpt-image-2-bd) | `gpt-image-2-bd` | 图像生成 | ¥1.138 / 张 | — | — |
 | [GPT-Image 2.5 Flare](#gpt-image-2.5-flare) | `gpt-image-2.5-flare` | 图像生成 | ¥0.3 / 张 | — | — |
-| [GPT-Image 2.5 Flare 4K](#gpt-image-2.5-flare-4k) | `gpt-image-2.5-flare-4k` | 图像生成 | ¥1 / 张 | — | — |
 | [GPT-Image 2.5 Flare-bd](#gpt-image-2.5-flare-bd) | `gpt-image-2.5-flare-bd` | 图像生成 | ¥1.138 / 张 | — | — |
 | [GPT-Image 2.5 Sunburst](#gpt-image-2.5-sunburst) | `gpt-image-2.5-sunburst` | 图像生成 | ¥0.3 / 张 | — | — |
-| [GPT-Image 2.5 Sunburst 4K](#gpt-image-2.5-sunburst-4k) | `gpt-image-2.5-sunburst-4k` | 图像生成 | ¥1 / 张 | — | — |
 | [GPT-Image 2.5 Sunburst-bd](#gpt-image-2.5-sunburst-bd) | `gpt-image-2.5-sunburst-bd` | 图像生成 | ¥1.138 / 张 | — | — |
 | [GPT-Image 2.6 Flare](#gpt-image-2.6-flare) | `gpt-image-2.6-flare` | 图像生成 | ¥0.3 / 张 | — | — |
 | [GPT-Image 2.6 Flare-bd4K](#gpt-image-2.6-flare-bd4k) | `gpt-image-2.6-flare-bd4k` | 图像生成 | ¥1.849 / 张 | — | — |
@@ -546,44 +542,6 @@ OpenAI GPT-Image 2 独立出图。文生图 / 参考图改图,任意比例与自
 
 > OpenAI GPT-Image 2 standalone image generation. Text-to-image and reference-image editing at any aspect ratio and custom sizes.
 
-<a id="gpt-image-2-4k"></a>
-
-### GPT-Image 2 4K
-
-调用 ID `gpt-image-2-4k` · 图像生成 · 上架 2026-12-01
-
-OpenAI GPT-Image 2 的 4K 版。文生图直出 4K(长边最大 3840),按张计费,每张固定价。
-
-| 计价项 | 价格 |
-|---|---|
-| 出图 · 每张 | 60 积分 ≈ ¥1 ≈ $0.1484 |
-
-- 尺寸：尺寸档 4K，默认 `3840x2160`
-- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 自动
-- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
-- 模型页：[model.dflop.top/models/gpt-image-2-4k](https://model.dflop.top/models/gpt-image-2-4k) · [English](https://model.dflop.top/en/models/gpt-image-2-4k) · [Markdown](https://model.dflop.top/models/gpt-image-2-4k.md)
-
-> OpenAI GPT-Image 2, 4K edition. Text-to-image straight at 4K (long side up to 3840), billed per image at a fixed price.
-
-<a id="gpt-image-2-4k-high"></a>
-
-### GPT-Image 2 4K High
-
-调用 ID `gpt-image-2-4k-high` · 图像生成 · 上架 2026-12-01
-
-OpenAI GPT-Image 2 的 4K 高画质版。文生图直出 4K(长边最大 3840),按张计费,每张固定价。
-
-| 计价项 | 价格 |
-|---|---|
-| 出图 · 每张 | 60 积分 ≈ ¥1 ≈ $0.1484 |
-
-- 尺寸：尺寸档 4K，默认 `3840x2160`
-- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 自动
-- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
-- 模型页：[model.dflop.top/models/gpt-image-2-4k-high](https://model.dflop.top/models/gpt-image-2-4k-high) · [English](https://model.dflop.top/en/models/gpt-image-2-4k-high) · [Markdown](https://model.dflop.top/models/gpt-image-2-4k-high.md)
-
-> OpenAI GPT-Image 2, 4K high-quality edition. Text-to-image straight at 4K (long side up to 3840), billed per image at a fixed price.
-
 <a id="gpt-image-2-bd"></a>
 
 ### GPT-Image 2-bd
@@ -624,25 +582,6 @@ OpenAI GPT-Image 2.5 速度档。文生图 / 参考图改图 / 草图转成品,�
 
 > OpenAI GPT-Image 2.5, speed tier. Text-to-image, reference-image editing and sketch-to-finished-image, one image per request.
 
-<a id="gpt-image-2.5-flare-4k"></a>
-
-### GPT-Image 2.5 Flare 4K
-
-调用 ID `gpt-image-2.5-flare-4k` · 图像生成 · 上架 2026-12-01
-
-OpenAI GPT-Image 2.5 速度档的 4K 版。文生图直出 4K(长边最大 3840),按张计费,每张固定价。
-
-| 计价项 | 价格 |
-|---|---|
-| 出图 · 每张 | 60 积分 ≈ ¥1 ≈ $0.1484 |
-
-- 尺寸：尺寸档 4K，默认 `3840x2160`
-- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 自动
-- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
-- 模型页：[model.dflop.top/models/gpt-image-2.5-flare-4k](https://model.dflop.top/models/gpt-image-2.5-flare-4k) · [English](https://model.dflop.top/en/models/gpt-image-2.5-flare-4k) · [Markdown](https://model.dflop.top/models/gpt-image-2.5-flare-4k.md)
-
-> OpenAI GPT-Image 2.5 speed tier, 4K edition. Text-to-image straight at 4K (long side up to 3840), billed per image at a fixed price.
-
 <a id="gpt-image-2.5-flare-bd"></a>
 
 ### GPT-Image 2.5 Flare-bd
@@ -682,25 +621,6 @@ OpenAI GPT-Image 2.5 精修档。编辑精度与参考图主体保持更强,适�
 - 模型页：[model.dflop.top/models/gpt-image-2.5-sunburst](https://model.dflop.top/models/gpt-image-2.5-sunburst) · [English](https://model.dflop.top/en/models/gpt-image-2.5-sunburst) · [Markdown](https://model.dflop.top/models/gpt-image-2.5-sunburst.md)
 
 > OpenAI GPT-Image 2.5, refinement tier. Stronger editing precision and subject consistency with reference images; suited to sketch-to-finished-image and edits.
-
-<a id="gpt-image-2.5-sunburst-4k"></a>
-
-### GPT-Image 2.5 Sunburst 4K
-
-调用 ID `gpt-image-2.5-sunburst-4k` · 图像生成 · 上架 2026-12-01
-
-OpenAI GPT-Image 2.5 精修档的 4K 版。文生图直出 4K(长边最大 3840),按张计费,每张固定价。
-
-| 计价项 | 价格 |
-|---|---|
-| 出图 · 每张 | 60 积分 ≈ ¥1 ≈ $0.1484 |
-
-- 尺寸：尺寸档 4K，默认 `3840x2160`
-- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 自动
-- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
-- 模型页：[model.dflop.top/models/gpt-image-2.5-sunburst-4k](https://model.dflop.top/models/gpt-image-2.5-sunburst-4k) · [English](https://model.dflop.top/en/models/gpt-image-2.5-sunburst-4k) · [Markdown](https://model.dflop.top/models/gpt-image-2.5-sunburst-4k.md)
-
-> OpenAI GPT-Image 2.5 refinement tier, 4K edition. Text-to-image straight at 4K (long side up to 3840), billed per image at a fixed price.
 
 <a id="gpt-image-2.5-sunburst-bd"></a>
 
@@ -816,7 +736,7 @@ print(result.data[0].url)  # 临时链接（约 24 小时），请转存
 
 ## English
 
-34 OpenAI models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (GPT chat models and GPT-Image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`).
+30 OpenAI models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (GPT chat models and GPT-Image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`).
 
 ---
 
