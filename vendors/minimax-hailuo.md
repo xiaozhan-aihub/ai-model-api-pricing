@@ -1,12 +1,12 @@
 # MiniMax 海螺 API 价格与调用：MiniMax 对话、海螺 H3 视频
 
-> MiniMax (Hailuo) API pricing on XiaoZhan AIhub: 9 models (MiniMax chat and Hailuo H3 video). Updated 2026-12-09.
+> MiniMax (Hailuo) API pricing on XiaoZhan AIhub: 9 models (MiniMax chat and Hailuo H3 video). Updated 2026-12-10.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 MiniMax 海螺 模型共 9 个（对话大模型 2 个，视频生成 7 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-09 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/minimax)
+数据更新于 2026-12-10 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/minimax)
 
 ## 模型一览
 

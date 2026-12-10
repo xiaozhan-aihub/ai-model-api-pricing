@@ -122,7 +122,9 @@ happyhorse-1.1-i2v,快乐马 1.1 图生视频,alibaba,video,,0,,,,,,,1.2,,,,,,20
 happyhorse-1.1-r2v,快乐马 1.1 全能参考,alibaba,video,,0,,,,,,,1.2,,,,,,2026-08-25,2026-11-14T20:23:37Z,https://model.dflop.top/models/happyhorse-1.1-r2v
 happyhorse-1.1-t2v,快乐马 1.1 文生视频,alibaba,video,,0,,,,,,,1.2,,,,,,2026-08-25,2026-11-14T20:23:37Z,https://model.dflop.top/models/happyhorse-1.1-t2v
 happywan,HappyWan 视频生成,alibaba,video,,0,,,,,,,1.2,,,,,,2026-12-07,2026-12-08T04:10:08Z,https://model.dflop.top/models/happywan
+happywan-lite,HappyWan 视频生成 Lite,alibaba,video,,0,,,,,,,1.2,,,,,,2026-12-09,2026-12-10T05:44:14Z,https://model.dflop.top/models/happywan-lite
 happywan-prime,HappyWan 视频生成 Prime,alibaba,video,,0,,,,,,,1.8,,,,,,2026-12-07,2026-12-08T04:10:08Z,https://model.dflop.top/models/happywan-prime
+happywan-prime-lite,HappyWan 视频生成 Prime Lite,alibaba,video,,0,,,,,,,1.8,,,,,,2026-12-09,2026-12-10T05:44:14Z,https://model.dflop.top/models/happywan-prime-lite
 qwen-image-3.0,Qwen Image 3.0,alibaba,image,,0,,,,,,0.18,,,,,,Image generation,2026-09-04,2026-11-14T20:23:37Z,https://model.dflop.top/models/qwen-image-3.0
 qwen-image-3.0-pro,Qwen Image 3.0 Pro,alibaba,image,,0,,,,,,0.25,,,,,,Image generation,2026-09-04,2026-11-14T20:23:37Z,https://model.dflop.top/models/qwen-image-3.0-pro
 qwen3.8-max-cjx,Qwen3.8-Max-cjx,alibaba,text,1000000,131072,8.4,25.2,1.05,1.246291,3.738872,,,,12,36,0.7,Image input; Tool calling; Thinking mode; JSON mode,2026-08-03,2026-12-08T21:59:26Z,https://model.dflop.top/models/qwen3.8-max-cjx

@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-09T05:20:26Z",
+  "updated_at": "2026-12-10T05:44:14Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 152,
+  "count": 154,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -4587,6 +4587,28 @@
       "promotion_factor": null
     },
     {
+      "id": "happywan-lite",
+      "name": "HappyWan 视频生成 Lite",
+      "vendor": "alibaba",
+      "category": "video",
+      "category_label": "视频生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-12-09",
+      "updated_at": "2026-12-10T05:44:14Z",
+      "url": "https://model.dflop.top/models/happywan-lite",
+      "price": {
+        "per_video_second": {
+          "credits": 72,
+          "cny": 1.2,
+          "usd": 0.178042
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "happywan-prime",
       "name": "HappyWan 视频生成 Prime",
       "vendor": "alibaba",
@@ -4598,6 +4620,28 @@
       "released_at": "2026-12-07",
       "updated_at": "2026-12-08T04:10:08Z",
       "url": "https://model.dflop.top/models/happywan-prime",
+      "price": {
+        "per_video_second": {
+          "credits": 108,
+          "cny": 1.8,
+          "usd": 0.267062
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "happywan-prime-lite",
+      "name": "HappyWan 视频生成 Prime Lite",
+      "vendor": "alibaba",
+      "category": "video",
+      "category_label": "视频生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-12-09",
+      "updated_at": "2026-12-10T05:44:14Z",
+      "url": "https://model.dflop.top/models/happywan-prime-lite",
       "price": {
         "per_video_second": {
           "credits": 108,

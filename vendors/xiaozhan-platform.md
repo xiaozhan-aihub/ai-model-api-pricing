@@ -1,12 +1,12 @@
 # 小战AIhub自有模型与能力：xiaozhanAI、数字人、智能剪辑、语音合成、声音克隆
 
-> XiaoZhan AIhub platform services API pricing on XiaoZhan AIhub: 8 models (xiaozhanAI, digital humans, smart clip editing, text-to-speech and voice cloning). Updated 2026-12-09.
+> XiaoZhan AIhub platform services API pricing on XiaoZhan AIhub: 8 models (xiaozhanAI, digital humans, smart clip editing, text-to-speech and voice cloning). Updated 2026-12-10.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 小战AIhub 自有能力 模型共 8 个（对话大模型 1 个，图像生成 2 个，视频生成 3 个，音乐与语音 2 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果，音乐和语音各有专门的接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-09 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [AI 音乐生成与语音合成 API](../pricing/music-and-speech-api.md)
+数据更新于 2026-12-10 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [AI 音乐生成与语音合成 API](../pricing/music-and-speech-api.md)
 
 ## 模型一览
 
