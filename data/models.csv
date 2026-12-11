@@ -62,6 +62,8 @@ doubao-seedance-2.0-lite,Seedance 2.0 Lite,bytedance,video,,0,,,,,,,0.79488,,,,0
 doubao-seedance-2.0-mini,Seedance 2.0 Mini,bytedance,video,,0,,,,,,,0.44712,,,,0.9,,2026-06-16,2026-11-14T20:23:37Z,https://model.dflop.top/models/doubao-seedance-2.0-mini
 doubao-seedance-2.0-mini-lite,Seedance 2.0 Mini Lite,bytedance,video,,0,,,,,,,0.39744,,,,0.8,,2026-08-12,2026-11-14T20:23:37Z,https://model.dflop.top/models/doubao-seedance-2.0-mini-lite
 doubao-seedance-2.5,Seedance 2.5,bytedance,video,,0,,,,,,,3.36798,,,,0.9,,2026-06-28,2026-11-14T20:23:37Z,https://model.dflop.top/models/doubao-seedance-2.5
+doubao-seedance-2.5-flash,Seedance 2.5 Flash,bytedance,video,,0,,,,,,,0.9936,,,,,,2026-11-15,2026-12-11T12:15:22Z,https://model.dflop.top/models/doubao-seedance-2.5-flash
+doubao-seedance-2.5-flash-lite,Seedance 2.5 Flash Lite,bytedance,video,,0,,,,,,,0.9936,,,,,,2026-11-15,2026-12-11T12:15:22Z,https://model.dflop.top/models/doubao-seedance-2.5-flash-lite
 doubao-seedance-2.5-lite,Seedance 2.5 Lite,bytedance,video,,0,,,,,,,1.2096,,,,0.8,,2026-08-12,2026-11-14T20:23:37Z,https://model.dflop.top/models/doubao-seedance-2.5-lite
 doubao-seedream-4-0-250828,Seedream 4.0,bytedance,image,,0,,,,,,0.18,,,,,,Image generation,2025-08-28,2026-11-14T20:23:37Z,https://model.dflop.top/models/doubao-seedream-4-0-250828
 doubao-seedream-4-5-251128,Seedream 4.5,bytedance,image,,0,,,,,,0.225,,,,,,Image generation,2025-11-28,2026-11-14T20:23:37Z,https://model.dflop.top/models/doubao-seedream-4-5-251128
@@ -93,6 +95,10 @@ tvod-kling-video-3.0-omni,可灵 3.0 Omni,kuaishou,video,,0,,,,,,,0.5392,,,,,,20
 tvod-kling-video-4.0,可灵 4.0,kuaishou,video,,0,,,,,,,1.14,,,,0.95,,2026-10-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/tvod-kling-video-4.0
 tvod-kling-video-4.0-omni,可灵 4.0 Omni,kuaishou,video,,0,,,,,,,1.14,,,,0.95,,2026-10-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/tvod-kling-video-4.0-omni
 tvod-kling-video-o1,可灵 O1,kuaishou,video,,0,,,,,,,0.337,,,,,,2026-06-26,2026-11-14T20:23:37Z,https://model.dflop.top/models/tvod-kling-video-o1
+midjourney-niji-7,Niji 7,midjourney,image,,0,,,,,,0.125,,,,,,Image generation,2026-12-11,2026-12-11T10:39:40Z,https://model.dflop.top/models/midjourney-niji-7
+midjourney-v7,Midjourney V7,midjourney,image,,0,,,,,,0.125,,,,,,Image generation,2026-12-11,2026-12-11T10:39:40Z,https://model.dflop.top/models/midjourney-v7
+midjourney-v8,Midjourney V8,midjourney,image,,0,,,,,,0.125,,,,,,Image generation,2026-12-11,2026-12-11T10:39:40Z,https://model.dflop.top/models/midjourney-v8
+midjourney-v8.1,Midjourney V8.1,midjourney,image,,0,,,,,,0.125,,,,,,Image generation,2026-12-11,2026-12-11T10:39:40Z,https://model.dflop.top/models/midjourney-v8.1
 MiniMax-M2.7,MiniMax M2.7,minimax,text,200000,196608,2.022,10.11,0.4044,0.3,1.5,,,,,,,Tool calling; JSON mode,2026-03-15,2026-12-08T21:59:26Z,https://model.dflop.top/models/MiniMax-M2.7
 MiniMax-M4,MiniMax M4,minimax,text,1000000,131072,5,20,0.3,0.74184,2.967359,,,,,,,Image input; Tool calling; Thinking mode; JSON mode,2026-12-03,2026-12-09T05:20:26Z,https://model.dflop.top/models/MiniMax-M4
 minimax-h3,海螺 H3,minimax,video,,0,,,,,,,0.8,,,,,,2026-09-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/minimax-h3
@@ -112,15 +118,14 @@ clip-compose,智能剪辑,other,video,,0,,,,,,,,1.5,,,,,2026-09-25,2026-11-14T20
 codex-auto-review,Codex Auto Review,openai,text,272000,128000,0.4044,2.4264,0.04044,0.06,0.36,0.3,,,1.348,8.088,0.3,Image input; Tool calling; Thinking mode; Web search; JSON mode; Image generation,2026-09-09,2026-12-08T21:59:26Z,https://model.dflop.top/models/codex-auto-review
 dh-avatar,数字人视频,other,video,,0,,,,,,,0.06,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/dh-avatar
 dh-avatar-create,创建数字人形象,other,video,,0,,,,,,,,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/dh-avatar-create
-image-upscale-4k,图片超分 4K,other,image,,0,,,,,,0.2,,,,,,,2026-12-08,2026-12-08T05:45:51Z,https://model.dflop.top/models/image-upscale-4k
-seedance2.0-yd,Seedance 2.0 YD,bytedance,video,,0,,,,,,,1.98288,,,,0.8,,2026-10-10,2026-11-14T20:23:37Z,https://model.dflop.top/models/seedance2.0-yd
+image-upscale-4k,图片超分,other,image,,0,,,,,,0.2,,,,,,,2026-12-08,2026-12-10T18:53:08Z,https://model.dflop.top/models/image-upscale-4k
+meeting-captions,实时字幕,other,audio,,0,,,,,,,,,,,,,2026-12-11,2026-12-11T17:35:08Z,https://model.dflop.top/models/meeting-captions
+meeting-minutes,录音纪要,other,audio,,0,,,,,,,,,,,,,2026-12-11,2026-12-11T17:35:08Z,https://model.dflop.top/models/meeting-minutes
+meeting-transcribe,录音转写,other,audio,,0,,,,,,,,,,,,,2026-12-11,2026-12-11T17:35:08Z,https://model.dflop.top/models/meeting-transcribe
 voice-clone-pro,声音克隆 · 创建音色,other,audio,,0,,,,,,,,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/voice-clone-pro
 voice-tts-pro,语音合成,other,audio,,0,,,,,,,,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/voice-tts-pro
 xiaozhanAI,xiaozhanAI,other,text,1050000,128000,2.022,10.11,0.2022,0.3,1.5,2.84428,,,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode; Image generation,2026-10-11,2026-12-08T21:59:26Z,https://model.dflop.top/models/xiaozhanAI
 xiaozhanimage,xiaozhanimage,other,image,,0,,,,,,0.5,,,,,,Image generation,2026-10-12,2026-11-14T20:23:37Z,https://model.dflop.top/models/xiaozhanimage
-happyhorse-1.1-i2v,快乐马 1.1 图生视频,alibaba,video,,0,,,,,,,1.2,,,,,,2026-08-25,2026-11-14T20:23:37Z,https://model.dflop.top/models/happyhorse-1.1-i2v
-happyhorse-1.1-r2v,快乐马 1.1 全能参考,alibaba,video,,0,,,,,,,1.2,,,,,,2026-08-25,2026-11-14T20:23:37Z,https://model.dflop.top/models/happyhorse-1.1-r2v
-happyhorse-1.1-t2v,快乐马 1.1 文生视频,alibaba,video,,0,,,,,,,1.2,,,,,,2026-08-25,2026-11-14T20:23:37Z,https://model.dflop.top/models/happyhorse-1.1-t2v
 happywan,HappyWan 视频生成,alibaba,video,,0,,,,,,,1.2,,,,,,2026-12-07,2026-12-08T04:10:08Z,https://model.dflop.top/models/happywan
 happywan-lite,HappyWan 视频生成 Lite,alibaba,video,,0,,,,,,,1.2,,,,,,2026-12-09,2026-12-10T05:44:14Z,https://model.dflop.top/models/happywan-lite
 happywan-prime,HappyWan 视频生成 Prime,alibaba,video,,0,,,,,,,1.8,,,,,,2026-12-07,2026-12-08T04:10:08Z,https://model.dflop.top/models/happywan-prime

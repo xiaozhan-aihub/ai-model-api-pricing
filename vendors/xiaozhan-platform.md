@@ -1,12 +1,12 @@
 # 小战AIhub自有模型与能力：xiaozhanAI、数字人、智能剪辑、语音合成、声音克隆
 
-> XiaoZhan AIhub platform services API pricing on XiaoZhan AIhub: 8 models (xiaozhanAI, digital humans, smart clip editing, text-to-speech and voice cloning). Updated 2026-12-10.
+> XiaoZhan AIhub platform services API pricing on XiaoZhan AIhub: 11 models (xiaozhanAI, digital humans, smart clip editing, text-to-speech and voice cloning). Updated 2026-12-11.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 小战AIhub 自有能力 模型共 8 个（对话大模型 1 个，图像生成 2 个，视频生成 3 个，音乐与语音 2 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果，音乐和语音各有专门的接口。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 小战AIhub 自有能力 模型共 11 个（对话大模型 1 个，图像生成 2 个，视频生成 3 个，音乐与语音 5 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果，音乐和语音各有专门的接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-10 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [AI 音乐生成与语音合成 API](../pricing/music-and-speech-api.md)
+数据更新于 2026-12-11 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [AI 音乐生成与语音合成 API](../pricing/music-and-speech-api.md)
 
 ## 模型一览
 
@@ -14,11 +14,14 @@
 |---|---|---|---|---|---|
 | [xiaozhanAI](#xiaozhanAI) | `xiaozhanAI` | 对话大模型 | 输入 ¥2.022 / 输出 ¥10.11 每百万 token | 1.05M | — |
 | [xiaozhanimage](#xiaozhanimage) | `xiaozhanimage` | 图像生成 | ¥0.5 / 张 | — | — |
-| [图片超分 4K](#image-upscale-4k) | `image-upscale-4k` | 图像生成 | ¥0.2 / 张 | — | — |
+| [图片超分](#image-upscale-4k) | `image-upscale-4k` | 图像生成 | ¥0.2 / 张 | — | — |
 | [创建数字人形象](#dh-avatar-create) | `dh-avatar-create` | 视频生成 | 价格见模型页 | — | — |
 | [数字人视频](#dh-avatar) | `dh-avatar` | 视频生成 | ¥0.06 / 秒 | — | — |
 | [智能剪辑](#clip-compose) | `clip-compose` | 视频生成 | ¥1.5 / 次 | — | — |
 | [声音克隆 · 创建音色](#voice-clone-pro) | `voice-clone-pro` | 音乐与语音 | 按次计费 | — | — |
+| [实时字幕](#meeting-captions) | `meeting-captions` | 音乐与语音 | 价格见模型页 | — | — |
+| [录音纪要](#meeting-minutes) | `meeting-minutes` | 音乐与语音 | 价格见模型页 | — | — |
+| [录音转写](#meeting-transcribe) | `meeting-transcribe` | 音乐与语音 | 价格见模型页 | — | — |
 | [语音合成](#voice-tts-pro) | `voice-tts-pro` | 音乐与语音 | 按字符计费 | — | — |
 
 ## 各模型详情
@@ -67,17 +70,17 @@ xiaozhanimage 图片模型,OpenAI 官方 API 直连。文生图 / 参考图改�
 
 <a id="image-upscale-4k"></a>
 
-### 图片超分 4K
+### 图片超分
 
 调用 ID `image-upscale-4k` · 图像生成 · 上架 2026-12-08
 
-把一张已有的图片放大到 4K(长边 4096,比例不变),补细节、去噪,不改画面内容。传一张图(`image`),不需要提示词,按张计费。
+把一张已有的图片放大到 2K、4K 或 8K(比例不变),补细节、去噪,不改画面内容。传一张图(`image`),不需要提示词;`size` 是放大后的尺寸框(默认 4096x4096,每边最大 10240),`enhance_mode: "fidelity"` 只把已有细节变清楚、不添加新纹理。按张计费,各尺寸同价。
 
 | 计价项 | 价格 |
 |---|---|
 | 出图 · 每张 | 12 积分 ≈ ¥0.2 ≈ $0.02967 |
 
-- 尺寸：尺寸档 4K，默认 `4096x4096`
+- 尺寸：尺寸档 2K / 4K / 8K，默认 `4096x4096`
 - 比例：自动
 - 图生图最多 1 张参考图
 - 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
@@ -150,6 +153,42 @@ xiaozhanimage 图片模型,OpenAI 官方 API 直连。文生图 / 参考图改�
 - 模型页：[model.dflop.top/models/voice-clone-pro](https://model.dflop.top/models/voice-clone-pro) · [English](https://model.dflop.top/en/models/voice-clone-pro) · [Markdown](https://model.dflop.top/models/voice-clone-pro.md)
 
 > Voice cloning: upload or record your own (or an authorised) voice to clone a reusable voice of your own for speech synthesis and avatar voice-overs.
+
+<a id="meeting-captions"></a>
+
+### 实时字幕
+
+调用 ID `meeting-captions` · 音乐与语音 · 上架 2026-12-11
+
+录音时的实时字幕:边录边出字(WebSocket,Opus 或 PCM),录音接口 /v1/meeting/* 的可选分量,按音频 token 计费。会后的逐字稿另由「录音转写」生成。
+
+计费：价格见模型页。
+
+- 模型页：[model.dflop.top/models/meeting-captions](https://model.dflop.top/models/meeting-captions) · [English](https://model.dflop.top/en/models/meeting-captions) · [Markdown](https://model.dflop.top/models/meeting-captions.md)
+
+<a id="meeting-minutes"></a>
+
+### 录音纪要
+
+调用 ID `meeting-minutes` · 音乐与语音 · 上架 2026-12-11
+
+录音纪要与问答:按场景模板(经营分析会、客户洽谈、招聘面试等 18 种,或智能识别)把转写整理成纪要、待办、章节和思维导图,可换模板重新生成,也可以就这场录音提问。录音接口 /v1/meeting/* 的模型分量,按 token 计费。
+
+计费：价格见模型页。
+
+- 模型页：[model.dflop.top/models/meeting-minutes](https://model.dflop.top/models/meeting-minutes) · [English](https://model.dflop.top/en/models/meeting-minutes) · [Markdown](https://model.dflop.top/models/meeting-minutes.md)
+
+<a id="meeting-transcribe"></a>
+
+### 录音转写
+
+调用 ID `meeting-transcribe` · 音乐与语音 · 上架 2026-12-11
+
+录音转写 + 说话人分离:上传或实时分片录音(最长 6 小时),转成带发言人和时间戳的逐字稿。与「录音纪要」「实时字幕」同属录音接口 POST /v1/meeting/recordings,按音频 token 计费。
+
+计费：价格见模型页。
+
+- 模型页：[model.dflop.top/models/meeting-transcribe](https://model.dflop.top/models/meeting-transcribe) · [English](https://model.dflop.top/en/models/meeting-transcribe) · [Markdown](https://model.dflop.top/models/meeting-transcribe.md)
 
 <a id="voice-tts-pro"></a>
 
@@ -244,7 +283,7 @@ speech.write_to_file("hello.mp3")  # voice 可换成 GET /v1/audio/voices 里的
 
 ## English
 
-8 XiaoZhan AIhub platform services models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (xiaozhanAI, digital humans, smart clip editing, text-to-speech and voice cloning). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`); music and speech through `/v1/music/generations` and `/v1/audio/speech`.
+11 XiaoZhan AIhub platform services models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (xiaozhanAI, digital humans, smart clip editing, text-to-speech and voice cloning). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`); music and speech through `/v1/music/generations` and `/v1/audio/speech`.
 
 ---
 

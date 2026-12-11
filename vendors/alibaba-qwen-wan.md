@@ -1,12 +1,12 @@
 # 阿里巴巴 通义 API 价格与调用：通义千问 Qwen、Qwen Image、通义万相 Wan 视频、快乐马视频
 
-> Alibaba (Qwen, Wan) API pricing on XiaoZhan AIhub: 14 models (Qwen, Qwen Image, Wan video and HappyHorse video). Updated 2026-12-10.
+> Alibaba (Qwen, Wan) API pricing on XiaoZhan AIhub: 11 models (Qwen, Qwen Image, Wan video and HappyHorse video). Updated 2026-12-11.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 阿里巴巴 通义 模型共 14 个（对话大模型 3 个，图像生成 2 个，视频生成 9 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 阿里巴巴 通义 模型共 11 个（对话大模型 3 个，图像生成 2 个，视频生成 6 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-10 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/alibaba)
+数据更新于 2026-12-11 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/alibaba)
 
 ## 模型一览
 
@@ -23,9 +23,6 @@
 | [HappyWan 视频生成 Prime Lite](#happywan-prime-lite) | `happywan-prime-lite` | 视频生成 | ¥1.8 / 秒 | — | — |
 | [万相 3.0 视频生成](#wan3.0-video) | `wan3.0-video` | 视频生成 | ¥1.08 / 秒 | — | 9 折 |
 | [万相 3.0 视频生成 Prime](#wan3.0-video-prime) | `wan3.0-video-prime` | 视频生成 | ¥1.62 / 秒 | — | 9 折 |
-| [快乐马 1.1 全能参考](#happyhorse-1.1-r2v) | `happyhorse-1.1-r2v` | 视频生成 | ¥1.2 / 秒 | — | — |
-| [快乐马 1.1 图生视频](#happyhorse-1.1-i2v) | `happyhorse-1.1-i2v` | 视频生成 | ¥1.2 / 秒 | — | — |
-| [快乐马 1.1 文生视频](#happyhorse-1.1-t2v) | `happyhorse-1.1-t2v` | 视频生成 | ¥1.2 / 秒 | — | — |
 
 ## 各模型详情
 
@@ -274,72 +271,6 @@ HappyWan Prime 轻量档(异步任务):与 Prime 同能力,高性价比出片。
 
 > Alibaba Wan 3.0 video generation, Prime accelerated version (asynchronous task): the same capabilities as the standard version with noticeably faster output. 2-30 seconds, 480P / 720P / 1080P, 30 fps, 16:9 / 9:16 / 1:1 / 4:3 / 3:4 / adaptive.
 
-<a id="happyhorse-1.1-r2v"></a>
-
-### 快乐马 1.1 全能参考
-
-调用 ID `happyhorse-1.1-r2v` · 视频生成 · 上架 2026-08-25
-
-通义万相系 快乐马 1.1 多图参考生视频(异步任务),1~9 张参考图,提示词以 character1/2/3 指代,3-15 秒,720P/1080P。
-
-| 计价项 | 价格 |
-|---|---|
-| 视频 · 每秒 | 72 积分 ≈ ¥1.2 ≈ $0.178 |
-
-- 生成方式：图生视频、参考图/视频生视频
-- 需要传参考图（首帧或参考图）
-- 分辨率：720p（默认） / 1080p
-- 时长：3–15 秒
-- 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9
-- 参考素材：图片最多 9 张
-- 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
-- 模型页：[model.dflop.top/models/happyhorse-1.1-r2v](https://model.dflop.top/models/happyhorse-1.1-r2v) · [English](https://model.dflop.top/en/models/happyhorse-1.1-r2v) · [Markdown](https://model.dflop.top/models/happyhorse-1.1-r2v.md)
-
-> Happy Horse 1.1 (Wan family) multi-reference image-to-video (asynchronous task): 1-9 reference images, referred to as character1/2/3 in the prompt, 3-15 seconds, 720P / 1080P.
-
-<a id="happyhorse-1.1-i2v"></a>
-
-### 快乐马 1.1 图生视频
-
-调用 ID `happyhorse-1.1-i2v` · 视频生成 · 上架 2026-08-25
-
-通义万相系 快乐马 1.1 首帧图生视频(异步任务),3-15 秒,720P/1080P。
-
-| 计价项 | 价格 |
-|---|---|
-| 视频 · 每秒 | 72 积分 ≈ ¥1.2 ≈ $0.178 |
-
-- 生成方式：图生视频
-- 需要传参考图（首帧或参考图）
-- 分辨率：720p（默认） / 1080p
-- 时长：3–15 秒
-- 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9
-- 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
-- 模型页：[model.dflop.top/models/happyhorse-1.1-i2v](https://model.dflop.top/models/happyhorse-1.1-i2v) · [English](https://model.dflop.top/en/models/happyhorse-1.1-i2v) · [Markdown](https://model.dflop.top/models/happyhorse-1.1-i2v.md)
-
-> Happy Horse 1.1 (Wan family) first-frame image-to-video (asynchronous task): 3-15 seconds, 720P / 1080P.
-
-<a id="happyhorse-1.1-t2v"></a>
-
-### 快乐马 1.1 文生视频
-
-调用 ID `happyhorse-1.1-t2v` · 视频生成 · 上架 2026-08-25
-
-通义万相系 快乐马 1.1 文生视频(异步任务),3-15 秒,720P/1080P,支持 16:9/9:16/1:1/4:3/3:4/4:5/5:4/21:9/9:21。带首帧图时自动升级为图生视频(同价)。相比 1.0 动态更连贯、主体更稳、质感更真。
-
-| 计价项 | 价格 |
-|---|---|
-| 视频 · 每秒 | 72 积分 ≈ ¥1.2 ≈ $0.178 |
-
-- 生成方式：文生视频、图生视频
-- 分辨率：720p（默认） / 1080p
-- 时长：3–15 秒
-- 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9
-- 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
-- 模型页：[model.dflop.top/models/happyhorse-1.1-t2v](https://model.dflop.top/models/happyhorse-1.1-t2v) · [English](https://model.dflop.top/en/models/happyhorse-1.1-t2v) · [Markdown](https://model.dflop.top/models/happyhorse-1.1-t2v.md)
-
-> Happy Horse 1.1 (Wan family) text-to-video (asynchronous task): 3-15 seconds, 720P / 1080P, 16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 4:5 / 5:4 / 21:9 / 9:21. With a first-frame image it becomes image-to-video automatically (same price). Smoother motion, steadier subjects and more realistic texture than 1.0.
-
 ## 调用示例
 
 先在 [小战AIhub](https://model.dflop.top) 控制台创建 API Key（`sk-gpushare-` 开头），然后 `export PLATFORM_API_KEY=sk-gpushare-...`。更多示例：[api-examples](https://github.com/xiaozhan-aihub/api-examples)。
@@ -408,7 +339,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-14 Alibaba (Qwen, Wan) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Qwen, Qwen Image, Wan video and HappyHorse video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
+11 Alibaba (Qwen, Wan) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Qwen, Qwen Image, Wan video and HappyHorse video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 

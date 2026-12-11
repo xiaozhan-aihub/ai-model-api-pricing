@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-10T05:44:14Z",
+  "updated_at": "2026-12-11T17:35:08Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 154,
+  "count": 159,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -2721,6 +2721,50 @@
       "promotion_factor": 0.9
     },
     {
+      "id": "doubao-seedance-2.5-flash",
+      "name": "Seedance 2.5 Flash",
+      "vendor": "bytedance",
+      "category": "video",
+      "category_label": "视频生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-11-15",
+      "updated_at": "2026-12-11T12:15:22Z",
+      "url": "https://model.dflop.top/models/doubao-seedance-2.5-flash",
+      "price": {
+        "per_video_second": {
+          "credits": 59.616,
+          "cny": 0.9936,
+          "usd": 0.147418
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "doubao-seedance-2.5-flash-lite",
+      "name": "Seedance 2.5 Flash Lite",
+      "vendor": "bytedance",
+      "category": "video",
+      "category_label": "视频生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-11-15",
+      "updated_at": "2026-12-11T12:15:22Z",
+      "url": "https://model.dflop.top/models/doubao-seedance-2.5-flash-lite",
+      "price": {
+        "per_video_second": {
+          "credits": 59.616,
+          "cny": 0.9936,
+          "usd": 0.147418
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "doubao-seedance-2.5-lite",
       "name": "Seedance 2.5 Lite",
       "vendor": "bytedance",
@@ -3727,6 +3771,102 @@
       "promotion_factor": null
     },
     {
+      "id": "midjourney-niji-7",
+      "name": "Niji 7",
+      "vendor": "midjourney",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image generation"
+      ],
+      "released_at": "2026-12-11",
+      "updated_at": "2026-12-11T10:39:40Z",
+      "url": "https://model.dflop.top/models/midjourney-niji-7",
+      "price": {
+        "per_image": {
+          "credits": 7.5,
+          "cny": 0.125,
+          "usd": 0.018546
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "midjourney-v7",
+      "name": "Midjourney V7",
+      "vendor": "midjourney",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image generation"
+      ],
+      "released_at": "2026-12-11",
+      "updated_at": "2026-12-11T10:39:40Z",
+      "url": "https://model.dflop.top/models/midjourney-v7",
+      "price": {
+        "per_image": {
+          "credits": 7.5,
+          "cny": 0.125,
+          "usd": 0.018546
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "midjourney-v8",
+      "name": "Midjourney V8",
+      "vendor": "midjourney",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image generation"
+      ],
+      "released_at": "2026-12-11",
+      "updated_at": "2026-12-11T10:39:40Z",
+      "url": "https://model.dflop.top/models/midjourney-v8",
+      "price": {
+        "per_image": {
+          "credits": 7.5,
+          "cny": 0.125,
+          "usd": 0.018546
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "midjourney-v8.1",
+      "name": "Midjourney V8.1",
+      "vendor": "midjourney",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image generation"
+      ],
+      "released_at": "2026-12-11",
+      "updated_at": "2026-12-11T10:39:40Z",
+      "url": "https://model.dflop.top/models/midjourney-v8.1",
+      "price": {
+        "per_image": {
+          "credits": 7.5,
+          "cny": 0.125,
+          "usd": 0.018546
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "MiniMax-M2.7",
       "name": "MiniMax M2.7",
       "vendor": "minimax",
@@ -4350,7 +4490,7 @@
     },
     {
       "id": "image-upscale-4k",
-      "name": "图片超分 4K",
+      "name": "图片超分",
       "vendor": "other",
       "category": "image",
       "category_label": "图像生成",
@@ -4358,7 +4498,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-12-08",
-      "updated_at": "2026-12-08T05:45:51Z",
+      "updated_at": "2026-12-10T18:53:08Z",
       "url": "https://model.dflop.top/models/image-upscale-4k",
       "price": {
         "per_image": {
@@ -4371,32 +4511,52 @@
       "promotion_factor": null
     },
     {
-      "id": "seedance2.0-yd",
-      "name": "Seedance 2.0 YD",
-      "vendor": "bytedance",
-      "category": "video",
-      "category_label": "视频生成",
+      "id": "meeting-captions",
+      "name": "实时字幕",
+      "vendor": "other",
+      "category": "audio",
+      "category_label": "语音 / 音乐",
       "context_window": null,
       "max_output_tokens": 0,
       "capabilities": [],
-      "released_at": "2026-10-10",
-      "updated_at": "2026-11-14T20:23:37Z",
-      "url": "https://model.dflop.top/models/seedance2.0-yd",
-      "price": {
-        "per_video_second": {
-          "credits": 118.9728,
-          "cny": 1.98288,
-          "usd": 0.294196
-        }
-      },
-      "list_price": {
-        "per_video_second": {
-          "credits": 148.716,
-          "cny": 2.4786,
-          "usd": 0.367745
-        }
-      },
-      "promotion_factor": 0.8
+      "released_at": "2026-12-11",
+      "updated_at": "2026-12-11T17:35:08Z",
+      "url": "https://model.dflop.top/models/meeting-captions",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "meeting-minutes",
+      "name": "录音纪要",
+      "vendor": "other",
+      "category": "audio",
+      "category_label": "语音 / 音乐",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-12-11",
+      "updated_at": "2026-12-11T17:35:08Z",
+      "url": "https://model.dflop.top/models/meeting-minutes",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "meeting-transcribe",
+      "name": "录音转写",
+      "vendor": "other",
+      "category": "audio",
+      "category_label": "语音 / 音乐",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-12-11",
+      "updated_at": "2026-12-11T17:35:08Z",
+      "url": "https://model.dflop.top/models/meeting-transcribe",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
     },
     {
       "id": "voice-clone-pro",
@@ -4493,72 +4653,6 @@
           "credits": 30,
           "cny": 0.5,
           "usd": 0.074184
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "happyhorse-1.1-i2v",
-      "name": "快乐马 1.1 图生视频",
-      "vendor": "alibaba",
-      "category": "video",
-      "category_label": "视频生成",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [],
-      "released_at": "2026-08-25",
-      "updated_at": "2026-11-14T20:23:37Z",
-      "url": "https://model.dflop.top/models/happyhorse-1.1-i2v",
-      "price": {
-        "per_video_second": {
-          "credits": 72,
-          "cny": 1.2,
-          "usd": 0.178042
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "happyhorse-1.1-r2v",
-      "name": "快乐马 1.1 全能参考",
-      "vendor": "alibaba",
-      "category": "video",
-      "category_label": "视频生成",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [],
-      "released_at": "2026-08-25",
-      "updated_at": "2026-11-14T20:23:37Z",
-      "url": "https://model.dflop.top/models/happyhorse-1.1-r2v",
-      "price": {
-        "per_video_second": {
-          "credits": 72,
-          "cny": 1.2,
-          "usd": 0.178042
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "happyhorse-1.1-t2v",
-      "name": "快乐马 1.1 文生视频",
-      "vendor": "alibaba",
-      "category": "video",
-      "category_label": "视频生成",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [],
-      "released_at": "2026-08-25",
-      "updated_at": "2026-11-14T20:23:37Z",
-      "url": "https://model.dflop.top/models/happyhorse-1.1-t2v",
-      "price": {
-        "per_video_second": {
-          "credits": 72,
-          "cny": 1.2,
-          "usd": 0.178042
         }
       },
       "list_price": null,

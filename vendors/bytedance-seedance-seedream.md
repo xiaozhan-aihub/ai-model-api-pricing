@@ -1,12 +1,12 @@
 # 字节跳动 豆包 API 价格与调用：Seedance 视频、Seedream 生图
 
-> ByteDance (Doubao) API pricing on XiaoZhan AIhub: 13 models (Seedance video and Seedream image). Updated 2026-12-10.
+> ByteDance (Doubao) API pricing on XiaoZhan AIhub: 14 models (Seedance video and Seedream image). Updated 2026-12-11.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 字节跳动 豆包 模型共 13 个（图像生成 4 个，视频生成 9 个），一把 `sk-gpushare-` 密钥全都能调：生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 字节跳动 豆包 模型共 14 个（图像生成 4 个，视频生成 10 个），一把 `sk-gpushare-` 密钥全都能调：生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-10 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/bytedance)
+数据更新于 2026-12-11 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/bytedance)
 
 ## 模型一览
 
@@ -22,8 +22,9 @@
 | [Seedance 2.0 Lite](#doubao-seedance-2.0-lite) | `doubao-seedance-2.0-lite` | 视频生成 | ¥0.7949 / 秒 | — | 8 折 |
 | [Seedance 2.0 Mini](#doubao-seedance-2.0-mini) | `doubao-seedance-2.0-mini` | 视频生成 | ¥0.4471 / 秒 | — | 9 折 |
 | [Seedance 2.0 Mini Lite](#doubao-seedance-2.0-mini-lite) | `doubao-seedance-2.0-mini-lite` | 视频生成 | ¥0.3974 / 秒 | — | 8 折 |
-| [Seedance 2.0 YD](#seedance2.0-yd) | `seedance2.0-yd` | 视频生成 | ¥1.983 / 秒 | — | 8 折 |
 | [Seedance 2.5](#doubao-seedance-2.5) | `doubao-seedance-2.5` | 视频生成 | ¥3.368 / 秒 | — | 9 折 |
+| [Seedance 2.5 Flash](#doubao-seedance-2.5-flash) | `doubao-seedance-2.5-flash` | 视频生成 | ¥0.9936 / 秒 | — | — |
+| [Seedance 2.5 Flash Lite](#doubao-seedance-2.5-flash-lite) | `doubao-seedance-2.5-flash-lite` | 视频生成 | ¥0.9936 / 秒 | — | — |
 | [Seedance 2.5 Lite](#doubao-seedance-2.5-lite) | `doubao-seedance-2.5-lite` | 视频生成 | ¥1.21 / 秒 | — | 8 折 |
 
 ## 各模型详情
@@ -258,31 +259,6 @@
 
 > ByteDance Seedance 2.0 Mini lite tier, the lowest cost for light scenarios (asynchronous task). Text-to-video, image-to-video and multimodal reference; 720p, 4-15 seconds, 24 fps.
 
-<a id="seedance2.0-yd"></a>
-
-### Seedance 2.0 YD
-
-调用 ID `seedance2.0-yd` · 视频生成 · 上架 2026-10-10
-
-字节跳动 Seedance 2.0 独立通道(异步任务)。支持文生视频与多模态参考(参考图 ≤9 张,可加参考音频 ≤3 段,role 分别为 reference_image / reference_audio);不支持首帧 / 首尾帧与参考视频。须写文字提示词,并指定 resolution(480p / 720p / 1080p)、具体 ratio(16:9 / 4:3 / 1:1 / 3:4 / 9:16 / 21:9,不支持 adaptive)与整数 duration(4-15 秒),24fps。
-
-| 计价项 | 现价（实际扣费） | 原价 |
-|---|---|---|
-| 视频 · 每秒 | 118.97 积分 ≈ ¥1.983 ≈ $0.2942 | 148.72 积分 ≈ ¥2.479 ≈ $0.3677 |
-
-现在是限时 8 折。
-
-- 生成方式：文生视频、参考图/视频生视频
-- 分辨率：480p / 720p（默认） / 1080p
-- 时长：4–15 秒
-- 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9
-- 参考素材：图片最多 9 张、音频 3 段
-- 可生成带声音的视频（可开关）
-- 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
-- 模型页：[model.dflop.top/models/seedance2.0-yd](https://model.dflop.top/models/seedance2.0-yd) · [English](https://model.dflop.top/en/models/seedance2.0-yd) · [Markdown](https://model.dflop.top/models/seedance2.0-yd.md)
-
-> ByteDance Seedance 2.0 on a separate channel (asynchronous task). Text-to-video and multimodal reference (up to 9 reference images and up to 3 reference audio clips, with roles reference_image / reference_audio); no first frame, first-and-last frame or reference video. A text prompt is required, along with resolution (480p / 720p / 1080p), a specific ratio (16:9 / 4:3 / 1:1 / 3:4 / 9:16 / 21:9; adaptive is not supported) and an integer duration (4-15 seconds), 24 fps.
-
 <a id="doubao-seedance-2.5"></a>
 
 ### Seedance 2.5
@@ -307,6 +283,52 @@
 - 模型页：[model.dflop.top/models/doubao-seedance-2.5](https://model.dflop.top/models/doubao-seedance-2.5) · [English](https://model.dflop.top/en/models/doubao-seedance-2.5) · [Markdown](https://model.dflop.top/models/doubao-seedance-2.5.md)
 
 > ByteDance Seedance 2.5, the new video generation flagship (asynchronous task). Text-to-video, image-to-video with a first frame or first and last frames, and multimodal or combined reference with images (up to 30), video and audio; can generate video with sound. 480p / 720p / 1080p, 4-30 seconds, 24 fps, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16.
+
+<a id="doubao-seedance-2.5-flash"></a>
+
+### Seedance 2.5 Flash
+
+调用 ID `doubao-seedance-2.5-flash` · 视频生成 · 上架 2026-11-15
+
+字节跳动 Seedance 2.5 Flash,保留旗舰创作能力的提速档(异步任务)。支持文生视频、图生视频首帧/首尾帧,以及图片(≤10 张)/视频/音频的多模态参考与组合参考;可生成有声视频。480p/720p,4-30 秒,24fps,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16。
+
+| 计价项 | 价格 |
+|---|---|
+| 视频 · 每秒 | 59.62 积分 ≈ ¥0.9936 ≈ $0.1474 |
+
+- 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
+- 分辨率：480p / 720p（默认）
+- 时长：4–30 秒
+- 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9 / 自适应
+- 参考素材：图片最多 10 张、视频 5 段、音频 5 段
+- 可生成带声音的视频（可开关）
+- 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
+- 模型页：[model.dflop.top/models/doubao-seedance-2.5-flash](https://model.dflop.top/models/doubao-seedance-2.5-flash) · [English](https://model.dflop.top/en/models/doubao-seedance-2.5-flash) · [Markdown](https://model.dflop.top/models/doubao-seedance-2.5-flash.md)
+
+> ByteDance Seedance 2.5 Flash, the faster tier that keeps the flagship's creative features (asynchronous task). Text-to-video, image-to-video with a first frame or first and last frames, and multimodal or combined reference with images (up to 10), video and audio; can generate video with sound. 480p / 720p, 4-30 seconds, 24 fps, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16.
+
+<a id="doubao-seedance-2.5-flash-lite"></a>
+
+### Seedance 2.5 Flash Lite
+
+调用 ID `doubao-seedance-2.5-flash-lite` · 视频生成 · 上架 2026-11-15
+
+字节跳动 Seedance 2.5 Flash 轻量档,快速高性价比出片(异步任务)。支持文生视频、图生视频首帧/首尾帧,以及图片(≤10 张)/视频/音频的多模态参考与组合参考;可生成有声视频。720p,4-30 秒,24fps,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16。
+
+| 计价项 | 价格 |
+|---|---|
+| 视频 · 每秒 | 59.62 积分 ≈ ¥0.9936 ≈ $0.1474 |
+
+- 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
+- 分辨率：720p（默认）
+- 时长：4–30 秒
+- 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9 / 自适应
+- 参考素材：图片最多 10 张、视频 5 段、音频 5 段
+- 可生成带声音的视频（可开关）
+- 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
+- 模型页：[model.dflop.top/models/doubao-seedance-2.5-flash-lite](https://model.dflop.top/models/doubao-seedance-2.5-flash-lite) · [English](https://model.dflop.top/en/models/doubao-seedance-2.5-flash-lite) · [Markdown](https://model.dflop.top/models/doubao-seedance-2.5-flash-lite.md)
+
+> ByteDance Seedance 2.5 Flash lite tier, fast high-value output (asynchronous task). Text-to-video, image-to-video with a first frame or first and last frames, and multimodal or combined reference with images (up to 10), video and audio; can generate video with sound. 720p, 4-30 seconds, 24 fps, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16.
 
 <a id="doubao-seedance-2.5-lite"></a>
 
@@ -386,7 +408,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-13 ByteDance (Doubao) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Seedance video and Seedream image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
+14 ByteDance (Doubao) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Seedance video and Seedream image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 

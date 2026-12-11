@@ -1,12 +1,12 @@
-# AI 视频生成 API 价格对比：Seedance、Veo、可灵 Kling、Vidu、海螺 Hailuo、通义万相 Wan、Grok Imagine（44 个模型）
+# AI 视频生成 API 价格对比：Seedance、Veo、可灵 Kling、Vidu、海螺 Hailuo、通义万相 Wan、Grok Imagine（42 个模型）
 
-> Video generation API pricing comparison: 44 models (Seedance, Veo, Kling, Vidu, Hailuo, Wan, Grok Imagine) through one API. Updated 2026-12-10.
+> Video generation API pricing comparison: 42 models (Seedance, Veo, Kling, Vidu, Hailuo, Wan, Grok Imagine) through one API. Updated 2026-12-11.
 
-[小战AIhub](https://model.dflop.top) 上全部 44 个视频生成模型的 API 价格和参数，按每秒价格从低到高排列。文生视频、图生视频、首尾帧和参考生视频都走同一个异步接口 `POST /v1/videos/generations`：提交任务，再轮询结果。
+[小战AIhub](https://model.dflop.top) 上全部 42 个视频生成模型的 API 价格和参数，按每秒价格从低到高排列。文生视频、图生视频、首尾帧和参考生视频都走同一个异步接口 `POST /v1/videos/generations`：提交任务，再轮询结果。
 
 价格是平台模型目录上的每秒标价（含限时折扣）。多数视频模型按分辨率分档，Seedance 系列按 token 计费，实际扣费以模型页和[计费说明](https://model.dflop.top/docs/reference/media-apis)为准。平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-10 · [全部类别](../README.md) · [`models.json`](../data/models.json)
+数据更新于 2026-12-11 · [全部类别](../README.md) · [`models.json`](../data/models.json)
 
 ## 价格表（每秒从低到高）
 
@@ -38,24 +38,22 @@
 | 24 | [Seedance 2.0 Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-lite) | `doubao-seedance-2.0-lite` | 字节跳动 豆包 | ¥0.7949 / 秒 | $0.1179 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p | 4–15 秒 | 可选 |
 | 25 | [海螺 H3](../vendors/minimax-hailuo.md#minimax-h3) | `minimax-h3` | MiniMax 海螺 | ¥0.8 / 秒 | $0.1187 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 768p / 2k | 4–15 秒 | — |
 | 26 | [Veo 3.1 Fast](../vendors/google-gemini-veo-nano-banana.md#tvod-veo-3.1-fast) | `tvod-veo-3.1-fast` | Google | ¥0.8088 / 秒 | $0.12 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p | 8 秒 | — |
-| 27 | [万相 3.0 视频生成](../vendors/alibaba-qwen-wan.md#wan3.0-video) | `wan3.0-video` | 阿里巴巴 通义 | ¥1.08 / 秒 | $0.1602 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p | 2–30 秒 | — |
-| 28 | [可灵 4.0](../vendors/kuaishou-kling.md#tvod-kling-video-4.0) | `tvod-kling-video-4.0` | 快手 可灵 | ¥1.14 / 秒 | $0.1691 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p / 2k / 4k | 3–30 秒 | — |
-| 29 | [可灵 4.0 Omni](../vendors/kuaishou-kling.md#tvod-kling-video-4.0-omni) | `tvod-kling-video-4.0-omni` | 快手 可灵 | ¥1.14 / 秒 | $0.1691 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p / 2k / 4k | 3–30 秒 | — |
-| 30 | [HappyWan 视频生成](../vendors/alibaba-qwen-wan.md#happywan) | `happywan` | 阿里巴巴 通义 | ¥1.2 / 秒 | $0.178 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p | 2–45 秒 | 可选 |
-| 31 | [HappyWan 视频生成 Lite](../vendors/alibaba-qwen-wan.md#happywan-lite) | `happywan-lite` | 阿里巴巴 通义 | ¥1.2 / 秒 | $0.178 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p | 2–45 秒 | 可选 |
-| 32 | [快乐马 1.1 全能参考](../vendors/alibaba-qwen-wan.md#happyhorse-1.1-r2v) | `happyhorse-1.1-r2v` | 阿里巴巴 通义 | ¥1.2 / 秒 | $0.178 / 秒 | 图生视频、参考图/视频生视频 | 720p / 1080p | 3–15 秒 | — |
-| 33 | [快乐马 1.1 图生视频](../vendors/alibaba-qwen-wan.md#happyhorse-1.1-i2v) | `happyhorse-1.1-i2v` | 阿里巴巴 通义 | ¥1.2 / 秒 | $0.178 / 秒 | 图生视频 | 720p / 1080p | 3–15 秒 | — |
-| 34 | [快乐马 1.1 文生视频](../vendors/alibaba-qwen-wan.md#happyhorse-1.1-t2v) | `happyhorse-1.1-t2v` | 阿里巴巴 通义 | ¥1.2 / 秒 | $0.178 / 秒 | 文生视频、图生视频 | 720p / 1080p | 3–15 秒 | — |
-| 35 | [Seedance 2.5 Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-lite) | `doubao-seedance-2.5-lite` | 字节跳动 豆包 | ¥1.21 / 秒 | $0.1795 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p | 4–30 秒 | 可选 |
-| 36 | [万相 3.0 视频生成 Prime](../vendors/alibaba-qwen-wan.md#wan3.0-video-prime) | `wan3.0-video-prime` | 阿里巴巴 通义 | ¥1.62 / 秒 | $0.2404 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p | 2–30 秒 | — |
-| 37 | [HappyWan 视频生成 Prime](../vendors/alibaba-qwen-wan.md#happywan-prime) | `happywan-prime` | 阿里巴巴 通义 | ¥1.8 / 秒 | $0.2671 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p | 2–45 秒 | 可选 |
-| 38 | [HappyWan 视频生成 Prime Lite](../vendors/alibaba-qwen-wan.md#happywan-prime-lite) | `happywan-prime-lite` | 阿里巴巴 通义 | ¥1.8 / 秒 | $0.2671 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p | 2–45 秒 | 可选 |
-| 39 | [Seedance 2.0 YD](../vendors/bytedance-seedance-seedream.md#seedance2.0-yd) | `seedance2.0-yd` | 字节跳动 豆包 | ¥1.983 / 秒 | $0.2942 / 秒 | 文生视频、参考图/视频生视频 | 480p / 720p / 1080p | 4–15 秒 | 可选 |
-| 40 | [Seedance 2.0](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0) | `doubao-seedance-2.0` | 字节跳动 豆包 | ¥2.231 / 秒 | $0.331 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p / 4k | 4–15 秒 | 可选 |
-| 41 | [Seedance 2.5](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5) | `doubao-seedance-2.5` | 字节跳动 豆包 | ¥3.368 / 秒 | $0.4997 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p | 4–30 秒 | 可选 |
-| 42 | [创建数字人形象](../vendors/xiaozhan-platform.md#dh-avatar-create) | `dh-avatar-create` | 小战AIhub 自有能力 | 见模型页 | — | — | — | — | — |
-| 43 | [数字人视频](../vendors/xiaozhan-platform.md#dh-avatar) | `dh-avatar` | 小战AIhub 自有能力 | ¥0.06 / 秒 | $0.008902 / 秒 | 数字人口播 | — | — | 有 |
-| 44 | [智能剪辑](../vendors/xiaozhan-platform.md#clip-compose) | `clip-compose` | 小战AIhub 自有能力 | ¥1.5 / 次 | $0.2226 / 次 | 智能剪辑 | — | — | 有 |
+| 27 | [Seedance 2.5 Flash](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-flash) | `doubao-seedance-2.5-flash` | 字节跳动 豆包 | ¥0.9936 / 秒 | $0.1474 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p | 4–30 秒 | 可选 |
+| 28 | [Seedance 2.5 Flash Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-flash-lite) | `doubao-seedance-2.5-flash-lite` | 字节跳动 豆包 | ¥0.9936 / 秒 | $0.1474 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p | 4–30 秒 | 可选 |
+| 29 | [万相 3.0 视频生成](../vendors/alibaba-qwen-wan.md#wan3.0-video) | `wan3.0-video` | 阿里巴巴 通义 | ¥1.08 / 秒 | $0.1602 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p | 2–30 秒 | — |
+| 30 | [可灵 4.0](../vendors/kuaishou-kling.md#tvod-kling-video-4.0) | `tvod-kling-video-4.0` | 快手 可灵 | ¥1.14 / 秒 | $0.1691 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p / 2k / 4k | 3–30 秒 | — |
+| 31 | [可灵 4.0 Omni](../vendors/kuaishou-kling.md#tvod-kling-video-4.0-omni) | `tvod-kling-video-4.0-omni` | 快手 可灵 | ¥1.14 / 秒 | $0.1691 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p / 2k / 4k | 3–30 秒 | — |
+| 32 | [HappyWan 视频生成](../vendors/alibaba-qwen-wan.md#happywan) | `happywan` | 阿里巴巴 通义 | ¥1.2 / 秒 | $0.178 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p | 2–45 秒 | 可选 |
+| 33 | [HappyWan 视频生成 Lite](../vendors/alibaba-qwen-wan.md#happywan-lite) | `happywan-lite` | 阿里巴巴 通义 | ¥1.2 / 秒 | $0.178 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p | 2–45 秒 | 可选 |
+| 34 | [Seedance 2.5 Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-lite) | `doubao-seedance-2.5-lite` | 字节跳动 豆包 | ¥1.21 / 秒 | $0.1795 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p | 4–30 秒 | 可选 |
+| 35 | [万相 3.0 视频生成 Prime](../vendors/alibaba-qwen-wan.md#wan3.0-video-prime) | `wan3.0-video-prime` | 阿里巴巴 通义 | ¥1.62 / 秒 | $0.2404 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p | 2–30 秒 | — |
+| 36 | [HappyWan 视频生成 Prime](../vendors/alibaba-qwen-wan.md#happywan-prime) | `happywan-prime` | 阿里巴巴 通义 | ¥1.8 / 秒 | $0.2671 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p | 2–45 秒 | 可选 |
+| 37 | [HappyWan 视频生成 Prime Lite](../vendors/alibaba-qwen-wan.md#happywan-prime-lite) | `happywan-prime-lite` | 阿里巴巴 通义 | ¥1.8 / 秒 | $0.2671 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 720p / 1080p | 2–45 秒 | 可选 |
+| 38 | [Seedance 2.0](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0) | `doubao-seedance-2.0` | 字节跳动 豆包 | ¥2.231 / 秒 | $0.331 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p / 4k | 4–15 秒 | 可选 |
+| 39 | [Seedance 2.5](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5) | `doubao-seedance-2.5` | 字节跳动 豆包 | ¥3.368 / 秒 | $0.4997 / 秒 | 文生视频、图生视频、首尾帧、参考图/视频生视频 | 480p / 720p / 1080p | 4–30 秒 | 可选 |
+| 40 | [创建数字人形象](../vendors/xiaozhan-platform.md#dh-avatar-create) | `dh-avatar-create` | 小战AIhub 自有能力 | 见模型页 | — | — | — | — | — |
+| 41 | [数字人视频](../vendors/xiaozhan-platform.md#dh-avatar) | `dh-avatar` | 小战AIhub 自有能力 | ¥0.06 / 秒 | $0.008902 / 秒 | 数字人口播 | — | — | 有 |
+| 42 | [智能剪辑](../vendors/xiaozhan-platform.md#clip-compose) | `clip-compose` | 小战AIhub 自有能力 | ¥1.5 / 次 | $0.2226 / 次 | 智能剪辑 | — | — | 有 |
 
 数字人和智能剪辑排在最后，它们是成片工具，不是通用视频模型。
 
@@ -126,13 +124,13 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 **哪些模型能出 4K？** [Seedance 2.0](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0)、[Veo 3.1](../vendors/google-gemini-veo-nano-banana.md#tvod-veo-3.1)、[Vidu Q3](../vendors/shengshu-vidu.md#tvod-vidu-video-q3)、[Vidu Q3 Pro](../vendors/shengshu-vidu.md#tvod-vidu-video-q3-pro)、[Vidu Q3 广告版](../vendors/shengshu-vidu.md#tvod-vidu-video-q3-ad)、[Vidu Q3 短剧版](../vendors/shengshu-vidu.md#tvod-vidu-video-q3-drama)、[可灵 3.0](../vendors/kuaishou-kling.md#tvod-kling-video-3.0)、[可灵 3.0 Omni](../vendors/kuaishou-kling.md#tvod-kling-video-3.0-omni)、[可灵 4.0](../vendors/kuaishou-kling.md#tvod-kling-video-4.0)、[可灵 4.0 Omni](../vendors/kuaishou-kling.md#tvod-kling-video-4.0-omni)。
 
-**能生成带声音的视频吗？** 能，[HappyWan 视频生成](../vendors/alibaba-qwen-wan.md#happywan)、[HappyWan 视频生成 Lite](../vendors/alibaba-qwen-wan.md#happywan-lite)、[HappyWan 视频生成 Prime](../vendors/alibaba-qwen-wan.md#happywan-prime)、[HappyWan 视频生成 Prime Lite](../vendors/alibaba-qwen-wan.md#happywan-prime-lite)、[Seedance 2.0](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0)、[Seedance 2.0 Fast](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-fast)、[Seedance 2.0 Fast Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-fast-lite)、[Seedance 2.0 Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-lite)、[Seedance 2.0 Mini](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-mini)、[Seedance 2.0 Mini Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-mini-lite)、[Seedance 2.0 YD](../vendors/bytedance-seedance-seedream.md#seedance2.0-yd)、[Seedance 2.5](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5)、[Seedance 2.5 Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-lite)、[海螺 H3 tx](../vendors/minimax-hailuo.md#minimax-h3-tx)、[海螺 H3 提速版 tx](../vendors/minimax-hailuo.md#minimax-h3-fast-tx)、[海螺 H3 提速版带IR tx](../vendors/minimax-hailuo.md#minimax-h3-fast-ir-tx)、[海螺 H3 满血版 tx](../vendors/minimax-hailuo.md#minimax-h3-medium-tx)、[海螺 H3 满血版带IR tx](../vendors/minimax-hailuo.md#minimax-h3-medium-ir-tx) 可以选择生成声音。
+**能生成带声音的视频吗？** 能，[HappyWan 视频生成](../vendors/alibaba-qwen-wan.md#happywan)、[HappyWan 视频生成 Lite](../vendors/alibaba-qwen-wan.md#happywan-lite)、[HappyWan 视频生成 Prime](../vendors/alibaba-qwen-wan.md#happywan-prime)、[HappyWan 视频生成 Prime Lite](../vendors/alibaba-qwen-wan.md#happywan-prime-lite)、[Seedance 2.0](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0)、[Seedance 2.0 Fast](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-fast)、[Seedance 2.0 Fast Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-fast-lite)、[Seedance 2.0 Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-lite)、[Seedance 2.0 Mini](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-mini)、[Seedance 2.0 Mini Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-mini-lite)、[Seedance 2.5](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5)、[Seedance 2.5 Flash](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-flash)、[Seedance 2.5 Flash Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-flash-lite)、[Seedance 2.5 Lite](../vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-lite)、[海螺 H3 tx](../vendors/minimax-hailuo.md#minimax-h3-tx)、[海螺 H3 提速版 tx](../vendors/minimax-hailuo.md#minimax-h3-fast-tx)、[海螺 H3 提速版带IR tx](../vendors/minimax-hailuo.md#minimax-h3-fast-ir-tx)、[海螺 H3 满血版 tx](../vendors/minimax-hailuo.md#minimax-h3-medium-tx)、[海螺 H3 满血版带IR tx](../vendors/minimax-hailuo.md#minimax-h3-medium-ir-tx) 可以选择生成声音。
 
 **生成要多久？结果能保存多久？** 一般 1–5 分钟；成片的 `video_url` 7 天有效，请下载转存。
 
 ## English
 
-Prices and parameters of all 44 video generation models on [XiaoZhan AIhub](https://model.dflop.top/en/models): Seedance, Veo, Kling, Vidu, Hailuo, Wan, Grok Imagine and more. Text-to-video, image-to-video, first-and-last-frame and reference-to-video all use one asynchronous endpoint, `POST https://api.dflop.top/v1/videos/generations`, then poll `GET /v1/videos/generations/{id}`. Prices are the catalogue's per-second list (promotions included); most models are tiered by resolution. Cheapest per second: Grok Imagine Video, Grok Imagine Video 1.5 and 可灵 O1.
+Prices and parameters of all 42 video generation models on [XiaoZhan AIhub](https://model.dflop.top/en/models): Seedance, Veo, Kling, Vidu, Hailuo, Wan, Grok Imagine and more. Text-to-video, image-to-video, first-and-last-frame and reference-to-video all use one asynchronous endpoint, `POST https://api.dflop.top/v1/videos/generations`, then poll `GET /v1/videos/generations/{id}`. Prices are the catalogue's per-second list (promotions included); most models are tiered by resolution. Cheapest per second: Grok Imagine Video, Grok Imagine Video 1.5 and 可灵 O1.
 
 ---
 
