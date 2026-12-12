@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-11T17:35:08Z",
+  "updated_at": "2026-12-12T04:50:34Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 159,
+  "count": 157,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -1096,6 +1096,50 @@
           "credits": 40.44,
           "cny": 0.674,
           "usd": 0.1
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "vendor": "openai",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1050000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode",
+        "Image generation"
+      ],
+      "released_at": "2026-12-11",
+      "updated_at": "2026-12-12T04:50:34Z",
+      "url": "https://model.dflop.top/models/gpt-6.3-astra",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 3235.2,
+          "cny": 53.92,
+          "usd": 8
+        },
+        "output_per_1m_tokens": {
+          "credits": 16176,
+          "cny": 269.6,
+          "usd": 40
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 161.76,
+          "cny": 2.696,
+          "usd": 0.4
+        },
+        "per_image": {
+          "credits": 18,
+          "cny": 0.3,
+          "usd": 0.04451
         }
       },
       "list_price": null,
@@ -4507,54 +4551,6 @@
           "usd": 0.029674
         }
       },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "meeting-captions",
-      "name": "实时字幕",
-      "vendor": "other",
-      "category": "audio",
-      "category_label": "语音 / 音乐",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [],
-      "released_at": "2026-12-11",
-      "updated_at": "2026-12-11T17:35:08Z",
-      "url": "https://model.dflop.top/models/meeting-captions",
-      "price": {},
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "meeting-minutes",
-      "name": "录音纪要",
-      "vendor": "other",
-      "category": "audio",
-      "category_label": "语音 / 音乐",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [],
-      "released_at": "2026-12-11",
-      "updated_at": "2026-12-11T17:35:08Z",
-      "url": "https://model.dflop.top/models/meeting-minutes",
-      "price": {},
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "meeting-transcribe",
-      "name": "录音转写",
-      "vendor": "other",
-      "category": "audio",
-      "category_label": "语音 / 音乐",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [],
-      "released_at": "2026-12-11",
-      "updated_at": "2026-12-11T17:35:08Z",
-      "url": "https://model.dflop.top/models/meeting-transcribe",
-      "price": {},
       "list_price": null,
       "promotion_factor": null
     },

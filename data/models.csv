@@ -20,6 +20,7 @@ gpt-6.2-astra,GPT-6.2 Astra,openai,text,1050000,128000,16.176,80.88,0.8088,2.4,1
 gpt-6.2-astra-bd,GPT-6.2 Astra-bd,openai,text,1050000,128000,53.92,269.6,2.696,8,40,,,,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode,2026-11-24,2026-12-08T21:59:26Z,https://model.dflop.top/models/gpt-6.2-astra-bd
 gpt-6.2-sol,GPT-6.2 Sol,openai,text,1050000,128000,4.044,20.22,0.2022,0.6,3,0.3,,,13.48,67.4,0.3,Image input; Tool calling; Thinking mode; Web search; JSON mode; Image generation,2026-11-17,2026-12-08T21:59:26Z,https://model.dflop.top/models/gpt-6.2-sol
 gpt-6.2-sol-bd,GPT-6.2 Sol-bd,openai,text,1050000,128000,13.48,67.4,0.674,2,10,,,,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode,2026-11-24,2026-12-08T21:59:26Z,https://model.dflop.top/models/gpt-6.2-sol-bd
+gpt-6.3-astra,GPT-6.3 Astra,openai,text,1050000,128000,53.92,269.6,2.696,8,40,0.3,,,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode; Image generation,2026-12-11,2026-12-12T04:50:34Z,https://model.dflop.top/models/gpt-6.3-astra
 gpt-image-2-bd,GPT-Image 2-bd,openai,image,,0,,,,,,1.137712,,,,,,Image generation,2026-10-26,2026-11-14T20:23:37Z,https://model.dflop.top/models/gpt-image-2-bd
 gpt-image-2.5-flare,GPT-Image 2.5 Flare,openai,image,,0,,,,,,0.3,,,,,,Image generation,2026-09-08,2026-11-14T20:23:37Z,https://model.dflop.top/models/gpt-image-2.5-flare
 gpt-image-2.5-flare-bd,GPT-Image 2.5 Flare-bd,openai,image,,0,,,,,,1.137712,,,,,,Image generation,2026-10-26,2026-11-14T20:23:37Z,https://model.dflop.top/models/gpt-image-2.5-flare-bd
@@ -119,9 +120,6 @@ codex-auto-review,Codex Auto Review,openai,text,272000,128000,0.4044,2.4264,0.04
 dh-avatar,数字人视频,other,video,,0,,,,,,,0.06,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/dh-avatar
 dh-avatar-create,创建数字人形象,other,video,,0,,,,,,,,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/dh-avatar-create
 image-upscale-4k,图片超分,other,image,,0,,,,,,0.2,,,,,,,2026-12-08,2026-12-10T18:53:08Z,https://model.dflop.top/models/image-upscale-4k
-meeting-captions,实时字幕,other,audio,,0,,,,,,,,,,,,,2026-12-11,2026-12-11T17:35:08Z,https://model.dflop.top/models/meeting-captions
-meeting-minutes,录音纪要,other,audio,,0,,,,,,,,,,,,,2026-12-11,2026-12-11T17:35:08Z,https://model.dflop.top/models/meeting-minutes
-meeting-transcribe,录音转写,other,audio,,0,,,,,,,,,,,,,2026-12-11,2026-12-11T17:35:08Z,https://model.dflop.top/models/meeting-transcribe
 voice-clone-pro,声音克隆 · 创建音色,other,audio,,0,,,,,,,,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/voice-clone-pro
 voice-tts-pro,语音合成,other,audio,,0,,,,,,,,,,,,,2026-07-24,2026-11-14T20:23:37Z,https://model.dflop.top/models/voice-tts-pro
 xiaozhanAI,xiaozhanAI,other,text,1050000,128000,2.022,10.11,0.2022,0.3,1.5,2.84428,,,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode; Image generation,2026-10-11,2026-12-08T21:59:26Z,https://model.dflop.top/models/xiaozhanAI

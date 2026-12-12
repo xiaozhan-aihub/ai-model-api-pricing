@@ -1,12 +1,12 @@
 # OpenAI API 价格与调用：GPT 对话模型、GPT-Image 生图
 
-> OpenAI API pricing on XiaoZhan AIhub: 30 models (GPT chat models and GPT-Image). Updated 2026-12-11.
+> OpenAI API pricing on XiaoZhan AIhub: 31 models (GPT chat models and GPT-Image). Updated 2026-12-12.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 30 个（对话大模型 21 个，图像生成 9 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 31 个（对话大模型 22 个，图像生成 9 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-11 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/openai)
+数据更新于 2026-12-12 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/openai)
 
 ## 模型一览
 
@@ -33,6 +33,7 @@
 | [GPT-6.2 Astra-bd](#gpt-6.2-astra-bd) | `gpt-6.2-astra-bd` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1.05M | — |
 | [GPT-6.2 Sol](#gpt-6.2-sol) | `gpt-6.2-sol` | 对话大模型 | 输入 ¥4.044 / 输出 ¥20.22 每百万 token | 1.05M | 3 折 |
 | [GPT-6.2 Sol-bd](#gpt-6.2-sol-bd) | `gpt-6.2-sol-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
+| [GPT-6.3 Astra](#gpt-6.3-astra) | `gpt-6.3-astra` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1.05M | — |
 | [GPT-Image 2](#gpt-image-2) | `gpt-image-2` | 图像生成 | ¥0.3 / 张 | — | — |
 | [GPT-Image 2-bd](#gpt-image-2-bd) | `gpt-image-2-bd` | 图像生成 | ¥1.138 / 张 | — | — |
 | [GPT-Image 2.5 Flare](#gpt-image-2.5-flare) | `gpt-image-2.5-flare` | 图像生成 | ¥0.3 / 张 | — | — |
@@ -522,6 +523,28 @@ OpenAI GPT-6.2 Sol(bd 线路),面向日常编码与智能体工作流的主力�
 
 > OpenAI GPT-6.2 Sol (bd line), the everyday tier for coding and agent workflows. 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts have their own price tier. OpenAI Chat and Responses protocols.
 
+<a id="gpt-6.3-astra"></a>
+
+### GPT-6.3 Astra
+
+调用 ID `gpt-6.3-astra` · 对话大模型 · 上架 2026-12-11
+
+OpenAI GPT-6.3 Astra,OpenAI 当前旗舰,面向最难的推理、编码与专业工作,1.05M 上下文。Reasoning effort 可调,Web 搜索 / 图像生成全套就绪;超长 prompt 另有分档价。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 3235.2 积分 ≈ ¥53.92 ≈ $8 |
+| 输出 · 每百万 token | 16176 积分 ≈ ¥269.6 ≈ $40 |
+| 缓存命中输入 · 每百万 token | 161.76 积分 ≈ ¥2.696 ≈ $0.4 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
+
+- 上下文 1.05M token，最大输出 128K token
+- 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式、出图
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 模型页：[model.dflop.top/models/gpt-6.3-astra](https://model.dflop.top/models/gpt-6.3-astra) · [English](https://model.dflop.top/en/models/gpt-6.3-astra) · [Markdown](https://model.dflop.top/models/gpt-6.3-astra.md)
+
+> OpenAI GPT-6.3 Astra, OpenAI's current flagship for the hardest reasoning, coding and professional work. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
+
 <a id="gpt-image-2"></a>
 
 ### GPT-Image 2
@@ -736,7 +759,7 @@ print(result.data[0].url)  # 临时链接（约 24 小时），请转存
 
 ## English
 
-30 OpenAI models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (GPT chat models and GPT-Image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`).
+31 OpenAI models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (GPT chat models and GPT-Image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`).
 
 ---
 
