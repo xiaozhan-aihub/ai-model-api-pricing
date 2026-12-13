@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-12T04:50:34Z",
+  "updated_at": "2026-12-13T14:14:54Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 157,
+  "count": 158,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -1122,6 +1122,28 @@
       "url": "https://model.dflop.top/models/gpt-6.3-astra",
       "price": {
         "input_per_1m_tokens": {
+          "credits": 970.56,
+          "cny": 16.176,
+          "usd": 2.4
+        },
+        "output_per_1m_tokens": {
+          "credits": 4852.8,
+          "cny": 80.88,
+          "usd": 12
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 48.528,
+          "cny": 0.8088,
+          "usd": 0.12
+        },
+        "per_image": {
+          "credits": 18,
+          "cny": 0.3,
+          "usd": 0.04451
+        }
+      },
+      "list_price": {
+        "input_per_1m_tokens": {
           "credits": 3235.2,
           "cny": 53.92,
           "usd": 8
@@ -1142,8 +1164,7 @@
           "usd": 0.04451
         }
       },
-      "list_price": null,
-      "promotion_factor": null
+      "promotion_factor": 0.3
     },
     {
       "id": "gpt-image-2-bd",
@@ -3520,6 +3541,30 @@
       "released_at": "2026-10-06",
       "updated_at": "2026-11-14T20:23:37Z",
       "url": "https://model.dflop.top/models/nano-banana-2.1",
+      "price": {
+        "per_image": {
+          "credits": 18,
+          "cny": 0.3,
+          "usd": 0.04451
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "nano-banana-3",
+      "name": "Nano Banana 3",
+      "vendor": "google",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image generation"
+      ],
+      "released_at": "2026-12-08",
+      "updated_at": "2026-12-13T14:14:54Z",
+      "url": "https://model.dflop.top/models/nano-banana-3",
       "price": {
         "per_image": {
           "credits": 18,

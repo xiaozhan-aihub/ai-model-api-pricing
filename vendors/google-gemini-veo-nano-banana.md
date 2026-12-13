@@ -1,12 +1,12 @@
 # Google API 价格与调用：Gemini 对话、Nano Banana 生图、Veo 视频
 
-> Google API pricing on XiaoZhan AIhub: 16 models (Gemini, Nano Banana image and Veo video). Updated 2026-12-12.
+> Google API pricing on XiaoZhan AIhub: 17 models (Gemini, Nano Banana image and Veo video). Updated 2026-12-13.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 Google 模型共 16 个（对话大模型 7 个，图像生成 6 个，视频生成 3 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 Google 模型共 17 个（对话大模型 7 个，图像生成 7 个，视频生成 3 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-12 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/google)
+数据更新于 2026-12-13 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/google)
 
 ## 模型一览
 
@@ -23,6 +23,7 @@
 | [Nano Banana 2](#nano-banana-2) | `nano-banana-2` | 图像生成 | ¥0.3 / 张 | — | — |
 | [Nano Banana 2-bd4K](#nano-banana-2-bd4k) | `nano-banana-2-bd4k` | 图像生成 | ¥1.35 / 张 | — | — |
 | [Nano Banana 2.1](#nano-banana-2.1) | `nano-banana-2.1` | 图像生成 | ¥0.3 / 张 | — | — |
+| [Nano Banana 3](#nano-banana-3) | `nano-banana-3` | 图像生成 | ¥0.3 / 张 | — | — |
 | [Nano Banana Pro](#nano-banana-pro) | `nano-banana-pro` | 图像生成 | ¥0.3 / 张 | — | — |
 | [Nano Banana Pro-bd4K](#nano-banana-pro-bd4k) | `nano-banana-pro-bd4k` | 图像生成 | ¥2.15 / 张 | — | — |
 | [Veo 3.1](#tvod-veo-3.1) | `tvod-veo-3.1` | 视频生成 | ¥0.674 / 秒 | — | — |
@@ -268,6 +269,26 @@ Google Gemini Nano Banana 2.1(Nano Banana 2 的升级版)。文生图 / 图生�
 
 > Google Gemini Nano Banana 2.1, the upgrade of Nano Banana 2. Text-to-image and image-to-image (reference-image editing) at 1K, 2K or 4K.
 
+<a id="nano-banana-3"></a>
+
+### Nano Banana 3
+
+调用 ID `nano-banana-3` · 图像生成 · 上架 2026-12-08
+
+Google Gemini Nano Banana 3(2026-12 发布的最新版)。文生图 / 图生图(参考图改图),擅长只改画面里指定的局部、其余保持不变,支持 1K / 2K / 4K。
+
+| 计价项 | 价格 |
+|---|---|
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
+
+- 尺寸：尺寸档 1K / 2K / 4K，尺寸下限约 1920×1920
+- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
+- 单次最多 9 张、图生图最多 14 张参考图
+- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
+- 模型页：[model.dflop.top/models/nano-banana-3](https://model.dflop.top/models/nano-banana-3) · [English](https://model.dflop.top/en/models/nano-banana-3) · [Markdown](https://model.dflop.top/models/nano-banana-3.md)
+
+> Google Gemini Nano Banana 3, the latest version (December 2026). Text-to-image and image-to-image (reference-image editing); good at changing one part of a picture while leaving the rest untouched. 1K, 2K or 4K.
+
 <a id="nano-banana-pro"></a>
 
 ### Nano Banana Pro
@@ -454,7 +475,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-16 Google models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Gemini, Nano Banana image and Veo video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
+17 Google models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Gemini, Nano Banana image and Veo video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 

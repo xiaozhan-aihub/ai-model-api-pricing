@@ -1,12 +1,12 @@
 # OpenAI API 价格与调用：GPT 对话模型、GPT-Image 生图
 
-> OpenAI API pricing on XiaoZhan AIhub: 31 models (GPT chat models and GPT-Image). Updated 2026-12-12.
+> OpenAI API pricing on XiaoZhan AIhub: 31 models (GPT chat models and GPT-Image). Updated 2026-12-13.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 31 个（对话大模型 22 个，图像生成 9 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-12 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/openai)
+数据更新于 2026-12-13 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/openai)
 
 ## 模型一览
 
@@ -33,7 +33,7 @@
 | [GPT-6.2 Astra-bd](#gpt-6.2-astra-bd) | `gpt-6.2-astra-bd` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1.05M | — |
 | [GPT-6.2 Sol](#gpt-6.2-sol) | `gpt-6.2-sol` | 对话大模型 | 输入 ¥4.044 / 输出 ¥20.22 每百万 token | 1.05M | 3 折 |
 | [GPT-6.2 Sol-bd](#gpt-6.2-sol-bd) | `gpt-6.2-sol-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
-| [GPT-6.3 Astra](#gpt-6.3-astra) | `gpt-6.3-astra` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1.05M | — |
+| [GPT-6.3 Astra](#gpt-6.3-astra) | `gpt-6.3-astra` | 对话大模型 | 输入 ¥16.18 / 输出 ¥80.88 每百万 token | 1.05M | 3 折 |
 | [GPT-Image 2](#gpt-image-2) | `gpt-image-2` | 图像生成 | ¥0.3 / 张 | — | — |
 | [GPT-Image 2-bd](#gpt-image-2-bd) | `gpt-image-2-bd` | 图像生成 | ¥1.138 / 张 | — | — |
 | [GPT-Image 2.5 Flare](#gpt-image-2.5-flare) | `gpt-image-2.5-flare` | 图像生成 | ¥0.3 / 张 | — | — |
@@ -531,12 +531,14 @@ OpenAI GPT-6.2 Sol(bd 线路),面向日常编码与智能体工作流的主力�
 
 OpenAI GPT-6.3 Astra,OpenAI 当前旗舰,面向最难的推理、编码与专业工作,1.05M 上下文。Reasoning effort 可调,Web 搜索 / 图像生成全套就绪;超长 prompt 另有分档价。
 
-| 计价项 | 价格 |
-|---|---|
-| 输入 · 每百万 token | 3235.2 积分 ≈ ¥53.92 ≈ $8 |
-| 输出 · 每百万 token | 16176 积分 ≈ ¥269.6 ≈ $40 |
-| 缓存命中输入 · 每百万 token | 161.76 积分 ≈ ¥2.696 ≈ $0.4 |
-| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 输入 · 每百万 token | 970.56 积分 ≈ ¥16.18 ≈ $2.4 | 3235.2 积分 ≈ ¥53.92 ≈ $8 |
+| 输出 · 每百万 token | 4852.8 积分 ≈ ¥80.88 ≈ $12 | 16176 积分 ≈ ¥269.6 ≈ $40 |
+| 缓存命中输入 · 每百万 token | 48.53 积分 ≈ ¥0.8088 ≈ $0.12 | 161.76 积分 ≈ ¥2.696 ≈ $0.4 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
+
+现在是限时 3 折。
 
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式、出图

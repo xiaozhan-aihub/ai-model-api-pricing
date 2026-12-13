@@ -1,12 +1,12 @@
 # midjourney API 价格与调用：
 
-> midjourney API pricing on XiaoZhan AIhub: 4 models (). Updated 2026-12-12.
+> midjourney API pricing on XiaoZhan AIhub: 4 models (). Updated 2026-12-13.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 midjourney 模型共 4 个（图像生成 4 个），一把 `sk-gpushare-` 密钥全都能调：生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-12 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md)
+数据更新于 2026-12-13 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md)
 
 ## 模型一览
 
