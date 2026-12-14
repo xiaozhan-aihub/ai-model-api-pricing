@@ -11,7 +11,7 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-13T14:14:54Z",
+  "updated_at": "2026-12-13T16:14:54Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
@@ -1118,7 +1118,7 @@
         "Image generation"
       ],
       "released_at": "2026-12-11",
-      "updated_at": "2026-12-12T04:50:34Z",
+      "updated_at": "2026-12-13T16:14:54Z",
       "url": "https://model.dflop.top/models/gpt-6.3-astra",
       "price": {
         "input_per_1m_tokens": {
