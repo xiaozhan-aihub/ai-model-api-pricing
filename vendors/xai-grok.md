@@ -1,12 +1,12 @@
 # xAI Grok API 价格与调用：Grok 对话、Grok Imagine 图像与视频
 
-> xAI (Grok) API pricing on XiaoZhan AIhub: 7 models (Grok chat and Grok Imagine image and video). Updated 2026-12-13.
+> xAI (Grok) API pricing on XiaoZhan AIhub: 5 models (Grok chat and Grok Imagine image and video). Updated 2026-12-15.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 xAI Grok 模型共 7 个（对话大模型 3 个，图像生成 2 个，视频生成 2 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 xAI Grok 模型共 5 个（对话大模型 3 个，视频生成 2 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-13 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/xai)
+数据更新于 2026-12-15 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/xai)
 
 ## 模型一览
 
@@ -15,8 +15,6 @@
 | [Grok 4.5](#grok-4.5) | `grok-4.5` | 对话大模型 | 输入 ¥4.044 / 输出 ¥12.13 每百万 token | 500K | 3 折 |
 | [Grok 4.6](#grok-4.6) | `grok-4.6` | 对话大模型 | 输入 ¥4.044 / 输出 ¥12.13 每百万 token | 500K | 3 折 |
 | [Grok 4.7](#grok-4.7) | `grok-4.7` | 对话大模型 | 输入 ¥4.044 / 输出 ¥12.13 每百万 token | 500K | 3 折 |
-| [Grok Imagine (Image · Quality)](#grok-imagine-image-quality) | `grok-imagine-image-quality` | 图像生成 | ¥0.3 / 张 | — | — |
-| [Grok Imagine (Image)](#grok-imagine-image) | `grok-imagine-image` | 图像生成 | ¥0.3 / 张 | — | — |
 | [Grok Imagine Video](#grok-imagine-video) | `grok-imagine-video` | 视频生成 | ¥0.1 / 秒 | — | — |
 | [Grok Imagine Video 1.5](#grok-imagine-video-1.5-preview) | `grok-imagine-video-1.5-preview` | 视频生成 | ¥0.1 / 秒 | — | — |
 
@@ -91,46 +89,6 @@ xAI Grok 4.7 最新旗舰, 500K 上下文, 推理 + 读图 + 读视频, 可在 p
 
 > xAI Grok 4.7, the latest flagship. 500K context, reasoning, image and video understanding, and video generation right in the playground.
 
-<a id="grok-imagine-image-quality"></a>
-
-### Grok Imagine (Image · Quality)
-
-调用 ID `grok-imagine-image-quality` · 图像生成 · 上架 2025-01-01
-
-xAI Grok Imagine 图片生成 (高质量). /v1/images/generations.
-
-| 计价项 | 价格 |
-|---|---|
-| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
-
-- 尺寸：尺寸档 1K / 2K / 4K，尺寸下限约 1920×1920
-- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
-- 单次最多 9 张、图生图最多 50 张参考图
-- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
-- 模型页：[model.dflop.top/models/grok-imagine-image-quality](https://model.dflop.top/models/grok-imagine-image-quality) · [English](https://model.dflop.top/en/models/grok-imagine-image-quality) · [Markdown](https://model.dflop.top/models/grok-imagine-image-quality.md)
-
-> xAI Grok Imagine image generation (high quality). /v1/images/generations.
-
-<a id="grok-imagine-image"></a>
-
-### Grok Imagine (Image)
-
-调用 ID `grok-imagine-image` · 图像生成 · 上架 2025-01-01
-
-xAI Grok Imagine 图片生成 (标准). /v1/images/generations.
-
-| 计价项 | 价格 |
-|---|---|
-| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
-
-- 尺寸：尺寸档 1K / 2K / 4K，尺寸下限约 1920×1920
-- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
-- 单次最多 9 张、图生图最多 50 张参考图
-- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
-- 模型页：[model.dflop.top/models/grok-imagine-image](https://model.dflop.top/models/grok-imagine-image) · [English](https://model.dflop.top/en/models/grok-imagine-image) · [Markdown](https://model.dflop.top/models/grok-imagine-image.md)
-
-> xAI Grok Imagine image generation (standard). /v1/images/generations.
-
 <a id="grok-imagine-video"></a>
 
 ### Grok Imagine Video
@@ -194,22 +152,6 @@ resp = client.chat.completions.create(
 print(resp.choices[0].message.content)
 ```
 
-生图（Grok Imagine (Image)）：
-
-```python
-import os
-from openai import OpenAI
-
-client = OpenAI(base_url="https://api.dflop.top/v1", api_key=os.environ["PLATFORM_API_KEY"], timeout=300)
-
-result = client.images.generate(
-    model="grok-imagine-image",
-    prompt="一只在竹林里喝茶的熊猫，水彩风格",
-    size="2048x2048",
-)
-print(result.data[0].url)  # 临时链接（约 24 小时），请转存
-```
-
 视频（Grok Imagine Video）：
 
 ```python
@@ -243,7 +185,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-7 xAI (Grok) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Grok chat and Grok Imagine image and video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
+5 xAI (Grok) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Grok chat and Grok Imagine image and video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 

@@ -1,12 +1,12 @@
 # 智谱 GLM API 价格与调用：GLM-5.3 系列
 
-> Zhipu AI (GLM) API pricing on XiaoZhan AIhub: 4 models (the GLM-5.3 series). Updated 2026-12-13.
+> Zhipu AI (GLM) API pricing on XiaoZhan AIhub: 5 models (the GLM-5.3 series). Updated 2026-12-15.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 智谱 GLM 模型共 4 个（对话大模型 4 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 智谱 GLM 模型共 5 个（对话大模型 5 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-13 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/zhipu)
+数据更新于 2026-12-15 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/zhipu)
 
 ## 模型一览
 
@@ -16,6 +16,7 @@
 | [GLM-5.3-1022](#glm-5.3-1022) | `glm-5.3-1022` | 对话大模型 | 输入 ¥8 / 输出 ¥28 每百万 token | 1M | — |
 | [GLM-5.3-Flash](#glm-5.3-flash) | `glm-5.3-flash` | 对话大模型 | 输入 ¥0.56 / 输出 ¥1.96 每百万 token | 1M | 7 折 |
 | [GLM-5.3-Flash-1022](#glm-5.3-flash-1022) | `glm-5.3-flash-1022` | 对话大模型 | 输入 ¥0.8 / 输出 ¥2.8 每百万 token | 1M | — |
+| [GLM-5.4](#glm-5.4) | `glm-5.4` | 对话大模型 | 输入 ¥8 / 输出 ¥28 每百万 token | 1M | — |
 
 ## 各模型详情
 
@@ -107,6 +108,27 @@
 
 > Zhipu GLM-5.3-Flash (1022 line): natively multimodal, 1M context, with a thinking chain that cannot be turned off, image input and tool calling, billed at Zhipu's standard list price. OpenAI Chat, Responses and Anthropic Messages protocols.
 
+<a id="glm-5.4"></a>
+
+### GLM-5.4
+
+调用 ID `glm-5.4` · 对话大模型 · 上架 2026-11-23
+
+智谱 GLM-5.4 —— 智谱新一代旗舰模型,1M 上下文 / 128K 最大输出,支持图片输入、工具调用与 JSON 输出,带思考链路(不可关闭),推理强度可调。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 480 积分 ≈ ¥8 ≈ $1.187 |
+| 输出 · 每百万 token | 1680 积分 ≈ ¥28 ≈ $4.154 |
+| 缓存命中输入 · 每百万 token | 120 积分 ≈ ¥2 ≈ $0.2967 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / high / max）、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/glm-5.4](https://model.dflop.top/models/glm-5.4) · [English](https://model.dflop.top/en/models/glm-5.4) · [Markdown](https://model.dflop.top/models/glm-5.4.md)
+
+> Zhipu GLM-5.4, Zhipu's new-generation flagship: 1M context and up to 128K output, image input, tool calling and JSON output, with a thinking chain that cannot be turned off and an adjustable reasoning effort.
+
 ## 调用示例
 
 先在 [小战AIhub](https://model.dflop.top) 控制台创建 API Key（`sk-gpushare-` 开头），然后 `export PLATFORM_API_KEY=sk-gpushare-...`。更多示例：[api-examples](https://github.com/xiaozhan-aihub/api-examples)。
@@ -128,7 +150,7 @@ print(resp.choices[0].message.content)
 
 ## English
 
-4 Zhipu AI (GLM) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (the GLM-5.3 series). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`.
+5 Zhipu AI (GLM) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (the GLM-5.3 series). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`.
 
 ---
 

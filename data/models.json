@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-13T16:14:54Z",
+  "updated_at": "2026-12-15T20:00:34Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 158,
+  "count": 157,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -37,7 +37,7 @@
         "Image generation"
       ],
       "released_at": "2026-07-10",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-5.6-luna",
       "price": {
         "input_per_1m_tokens": {
@@ -102,7 +102,7 @@
         "Image generation"
       ],
       "released_at": "2026-07-10",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-5.6-sol",
       "price": {
         "input_per_1m_tokens": {
@@ -167,7 +167,7 @@
         "Image generation"
       ],
       "released_at": "2026-07-10",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-5.6-terra",
       "price": {
         "input_per_1m_tokens": {
@@ -227,7 +227,7 @@
         "Image generation"
       ],
       "released_at": "2026-07-08",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-image-2",
       "price": {
         "per_image": {
@@ -255,7 +255,7 @@
         "JSON mode"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-5.6-luna-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -293,7 +293,7 @@
         "JSON mode"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-5.6-sol-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -331,7 +331,7 @@
         "JSON mode"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-5.6-terra-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -370,7 +370,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-07",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6",
       "price": {
         "input_per_1m_tokens": {
@@ -435,7 +435,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-03",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6-astra",
       "price": {
         "input_per_1m_tokens": {
@@ -499,7 +499,7 @@
         "JSON mode"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6-astra-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -538,7 +538,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-22",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6-luna",
       "price": {
         "input_per_1m_tokens": {
@@ -602,7 +602,7 @@
         "JSON mode"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6-luna-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -641,7 +641,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-22",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6-sol",
       "price": {
         "input_per_1m_tokens": {
@@ -705,7 +705,7 @@
         "JSON mode"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6-sol-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -744,7 +744,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-29",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6.1-sol",
       "price": {
         "input_per_1m_tokens": {
@@ -808,7 +808,7 @@
         "JSON mode"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6.1-sol-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -847,7 +847,7 @@
         "Image generation"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6.1-terra",
       "price": {
         "input_per_1m_tokens": {
@@ -912,7 +912,7 @@
         "Image generation"
       ],
       "released_at": "2026-11-17",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6.2-astra",
       "price": {
         "input_per_1m_tokens": {
@@ -976,7 +976,7 @@
         "JSON mode"
       ],
       "released_at": "2026-11-24",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6.2-astra-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -1015,7 +1015,7 @@
         "Image generation"
       ],
       "released_at": "2026-11-17",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6.2-sol",
       "price": {
         "input_per_1m_tokens": {
@@ -1079,7 +1079,7 @@
         "JSON mode"
       ],
       "released_at": "2026-11-24",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6.2-sol-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -1118,7 +1118,7 @@
         "Image generation"
       ],
       "released_at": "2026-12-11",
-      "updated_at": "2026-12-13T16:14:54Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-6.3-astra",
       "price": {
         "input_per_1m_tokens": {
@@ -1178,7 +1178,7 @@
         "Image generation"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-image-2-bd",
       "price": {
         "per_image": {
@@ -1202,7 +1202,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-08",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-image-2.5-flare",
       "price": {
         "per_image": {
@@ -1226,7 +1226,7 @@
         "Image generation"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-image-2.5-flare-bd",
       "price": {
         "per_image": {
@@ -1250,7 +1250,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-08",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-image-2.5-sunburst",
       "price": {
         "per_image": {
@@ -1274,7 +1274,7 @@
         "Image generation"
       ],
       "released_at": "2026-10-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-image-2.5-sunburst-bd",
       "price": {
         "per_image": {
@@ -1298,7 +1298,7 @@
         "Image generation"
       ],
       "released_at": "2026-11-04",
-      "updated_at": "2026-12-02T15:15:52Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-image-2.6-flare",
       "price": {
         "per_image": {
@@ -1322,7 +1322,7 @@
         "Image generation"
       ],
       "released_at": "2026-12-08",
-      "updated_at": "2026-12-08T09:39:29Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-image-2.6-flare-bd4k",
       "price": {
         "per_image": {
@@ -1346,7 +1346,7 @@
         "Image generation"
       ],
       "released_at": "2026-11-04",
-      "updated_at": "2026-12-02T15:15:52Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gpt-image-2.6-sunburst",
       "price": {
         "per_image": {
@@ -1374,7 +1374,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-fable-5",
       "price": {
         "input_per_1m_tokens": {
@@ -1428,7 +1428,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-fable-5-1",
       "price": {
         "input_per_1m_tokens": {
@@ -1482,7 +1482,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-fable-5-1-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -1520,7 +1520,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-fable-5-2-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -1558,7 +1558,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-fable-5-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -1596,7 +1596,7 @@
         "JSON mode"
       ],
       "released_at": "2025-10-01",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-haiku-4-5-20251001",
       "price": {
         "input_per_1m_tokens": {
@@ -1650,7 +1650,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-haiku-4-5-20251001-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -1687,7 +1687,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-haiku-5-5",
       "price": {
         "input_per_1m_tokens": {
@@ -1741,7 +1741,7 @@
         "JSON mode"
       ],
       "released_at": "2025-11-01",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-4-5-20251101",
       "price": {
         "input_per_1m_tokens": {
@@ -1795,7 +1795,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-4-6",
       "price": {
         "input_per_1m_tokens": {
@@ -1849,7 +1849,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-4-6-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -1887,7 +1887,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-4-7",
       "price": {
         "input_per_1m_tokens": {
@@ -1941,7 +1941,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-4-7-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -1979,7 +1979,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-4-8",
       "price": {
         "input_per_1m_tokens": {
@@ -2033,7 +2033,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-4-8-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -2071,7 +2071,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-5",
       "price": {
         "input_per_1m_tokens": {
@@ -2125,7 +2125,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-5-5",
       "price": {
         "input_per_1m_tokens": {
@@ -2179,7 +2179,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-5-5-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -2217,7 +2217,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-opus-5-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -2255,7 +2255,7 @@
         "JSON mode"
       ],
       "released_at": "2025-09-29",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-sonnet-4-5-20250929",
       "price": {
         "input_per_1m_tokens": {
@@ -2309,7 +2309,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-sonnet-4-6",
       "price": {
         "input_per_1m_tokens": {
@@ -2363,7 +2363,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-sonnet-4-6-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -2401,7 +2401,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-sonnet-5",
       "price": {
         "input_per_1m_tokens": {
@@ -2455,7 +2455,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-sonnet-5-5",
       "price": {
         "input_per_1m_tokens": {
@@ -2493,7 +2493,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-sonnet-5-5-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -2531,7 +2531,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/claude-sonnet-5-coding",
       "price": {
         "input_per_1m_tokens": {
@@ -2567,7 +2567,7 @@
         "JSON mode"
       ],
       "released_at": "2026-11-10",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/ernie-5.5-flash-preview",
       "price": {
         "input_per_1m_tokens": {
@@ -2599,7 +2599,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-01-28",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.0",
       "price": {
         "per_video_second": {
@@ -2627,7 +2627,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-01-28",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.0-fast",
       "price": {
         "per_video_second": {
@@ -2655,7 +2655,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-08-12",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.0-fast-lite",
       "price": {
         "per_video_second": {
@@ -2683,7 +2683,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-08-12",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.0-lite",
       "price": {
         "per_video_second": {
@@ -2711,7 +2711,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-16",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.0-mini",
       "price": {
         "per_video_second": {
@@ -2739,7 +2739,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-08-12",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.0-mini-lite",
       "price": {
         "per_video_second": {
@@ -2767,7 +2767,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-28",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.5",
       "price": {
         "per_video_second": {
@@ -2795,7 +2795,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-11-15",
-      "updated_at": "2026-12-11T12:15:22Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.5-flash",
       "price": {
         "per_video_second": {
@@ -2817,7 +2817,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-11-15",
-      "updated_at": "2026-12-11T12:15:22Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.5-flash-lite",
       "price": {
         "per_video_second": {
@@ -2839,7 +2839,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-08-12",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.5-lite",
       "price": {
         "per_video_second": {
@@ -2869,7 +2869,7 @@
         "Image generation"
       ],
       "released_at": "2025-08-28",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedream-4-0-250828",
       "price": {
         "per_image": {
@@ -2893,7 +2893,7 @@
         "Image generation"
       ],
       "released_at": "2025-11-28",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedream-4-5-251128",
       "price": {
         "per_image": {
@@ -2917,7 +2917,7 @@
         "Image generation"
       ],
       "released_at": "2026-01-28",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedream-5-0-260128",
       "price": {
         "per_image": {
@@ -2941,7 +2941,7 @@
         "Image generation"
       ],
       "released_at": "2026-06-28",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/doubao-seedream-5-0-pro-260628",
       "price": {
         "per_image": {
@@ -2968,7 +2968,7 @@
         "Prefix completion"
       ],
       "released_at": "2026-03-01",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/deepseek-v4-pro",
       "price": {
         "input_per_1m_tokens": {
@@ -3023,7 +3023,7 @@
         "Open weights"
       ],
       "released_at": "2026-09-10",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/deepseek-v4.1-flash",
       "price": {
         "input_per_1m_tokens": {
@@ -3077,7 +3077,7 @@
         "Open weights"
       ],
       "released_at": "2026-10-17",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/deepseek-v4.1-flash-1017",
       "price": {
         "input_per_1m_tokens": {
@@ -3100,6 +3100,61 @@
       "promotion_factor": null
     },
     {
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash-1214",
+      "vendor": "deepseek",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode",
+        "Prefix completion",
+        "Open weights"
+      ],
+      "released_at": "2026-12-14",
+      "updated_at": "2026-12-15T19:12:26Z",
+      "url": "https://model.dflop.top/models/deepseek-v4.1-flash-1214",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 84,
+          "cny": 1.4,
+          "usd": 0.207715
+        },
+        "output_per_1m_tokens": {
+          "credits": 336,
+          "cny": 5.6,
+          "usd": 0.830861
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 1.68,
+          "cny": 0.028,
+          "usd": 0.004154
+        }
+      },
+      "list_price": {
+        "input_per_1m_tokens": {
+          "credits": 120,
+          "cny": 2,
+          "usd": 0.296736
+        },
+        "output_per_1m_tokens": {
+          "credits": 480,
+          "cny": 8,
+          "usd": 1.186944
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 2.4,
+          "cny": 0.04,
+          "usd": 0.005935
+        }
+      },
+      "promotion_factor": 0.7
+    },
+    {
       "id": "gemini-3.1-pro-low",
       "name": "Gemini 3.1 Pro",
       "vendor": "google",
@@ -3115,7 +3170,7 @@
         "JSON mode"
       ],
       "released_at": "2026-02-01",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gemini-3.1-pro-low",
       "price": {
         "input_per_1m_tokens": {
@@ -3168,7 +3223,7 @@
         "JSON mode"
       ],
       "released_at": "2026-09-02",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gemini-3.8-flash",
       "price": {
         "input_per_1m_tokens": {
@@ -3221,7 +3276,7 @@
         "JSON mode"
       ],
       "released_at": "2026-09-02",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gemini-3.8-flash-nx",
       "price": {
         "input_per_1m_tokens": {
@@ -3258,7 +3313,7 @@
         "JSON mode"
       ],
       "released_at": "2026-10-13",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gemini-4-argon",
       "price": {
         "input_per_1m_tokens": {
@@ -3311,7 +3366,7 @@
         "JSON mode"
       ],
       "released_at": "2026-11-10",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gemini-4-carbon",
       "price": {
         "input_per_1m_tokens": {
@@ -3364,7 +3419,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gemini-4-hydrogen",
       "price": {
         "input_per_1m_tokens": {
@@ -3417,7 +3472,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/gemini-4-neon",
       "price": {
         "input_per_1m_tokens": {
@@ -3467,7 +3522,7 @@
         "Image generation"
       ],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/nano-banana",
       "price": {
         "per_image": {
@@ -3491,7 +3546,7 @@
         "Image generation"
       ],
       "released_at": "2025-11-01",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/nano-banana-2",
       "price": {
         "per_image": {
@@ -3515,7 +3570,7 @@
         "Image generation"
       ],
       "released_at": "2026-12-08",
-      "updated_at": "2026-12-08T09:39:29Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/nano-banana-2-bd4k",
       "price": {
         "per_image": {
@@ -3539,7 +3594,7 @@
         "Image generation"
       ],
       "released_at": "2026-10-06",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/nano-banana-2.1",
       "price": {
         "per_image": {
@@ -3563,7 +3618,7 @@
         "Image generation"
       ],
       "released_at": "2026-12-08",
-      "updated_at": "2026-12-13T14:14:54Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/nano-banana-3",
       "price": {
         "per_image": {
@@ -3587,7 +3642,7 @@
         "Image generation"
       ],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/nano-banana-pro",
       "price": {
         "per_image": {
@@ -3611,7 +3666,7 @@
         "Image generation"
       ],
       "released_at": "2026-12-08",
-      "updated_at": "2026-12-08T09:39:29Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/nano-banana-pro-bd4k",
       "price": {
         "per_image": {
@@ -3633,7 +3688,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-veo-3.1",
       "price": {
         "per_video_second": {
@@ -3655,7 +3710,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-veo-3.1-fast",
       "price": {
         "per_video_second": {
@@ -3677,7 +3732,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-veo-3.1-lite",
       "price": {
         "per_video_second": {
@@ -3701,7 +3756,7 @@
         "Image generation"
       ],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-kling-image-3.0",
       "price": {
         "per_image": {
@@ -3725,7 +3780,7 @@
         "Image generation"
       ],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-kling-image-3.0-omni",
       "price": {
         "per_image": {
@@ -3747,7 +3802,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-kling-video-3.0",
       "price": {
         "per_video_second": {
@@ -3769,7 +3824,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-kling-video-3.0-omni",
       "price": {
         "per_video_second": {
@@ -3791,7 +3846,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-10-24",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-kling-video-4.0",
       "price": {
         "per_video_second": {
@@ -3819,7 +3874,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-10-24",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-kling-video-4.0-omni",
       "price": {
         "per_video_second": {
@@ -3847,7 +3902,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-kling-video-o1",
       "price": {
         "per_video_second": {
@@ -3871,7 +3926,7 @@
         "Image generation"
       ],
       "released_at": "2026-12-11",
-      "updated_at": "2026-12-11T10:39:40Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/midjourney-niji-7",
       "price": {
         "per_image": {
@@ -3895,7 +3950,7 @@
         "Image generation"
       ],
       "released_at": "2026-12-11",
-      "updated_at": "2026-12-11T10:39:40Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/midjourney-v7",
       "price": {
         "per_image": {
@@ -3919,7 +3974,7 @@
         "Image generation"
       ],
       "released_at": "2026-12-11",
-      "updated_at": "2026-12-11T10:39:40Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/midjourney-v8",
       "price": {
         "per_image": {
@@ -3943,7 +3998,7 @@
         "Image generation"
       ],
       "released_at": "2026-12-11",
-      "updated_at": "2026-12-11T10:39:40Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/midjourney-v8.1",
       "price": {
         "per_image": {
@@ -3968,7 +4023,7 @@
         "JSON mode"
       ],
       "released_at": "2026-03-15",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/MiniMax-M2.7",
       "price": {
         "input_per_1m_tokens": {
@@ -4005,7 +4060,7 @@
         "JSON mode"
       ],
       "released_at": "2026-12-03",
-      "updated_at": "2026-12-09T05:20:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/MiniMax-M4",
       "price": {
         "input_per_1m_tokens": {
@@ -4037,7 +4092,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-09-24",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/minimax-h3",
       "price": {
         "per_video_second": {
@@ -4059,7 +4114,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-10-27",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/minimax-h3-fast-ir-tx",
       "price": {
         "per_video_second": {
@@ -4081,7 +4136,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-10-27",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/minimax-h3-fast-tx",
       "price": {
         "per_video_second": {
@@ -4103,7 +4158,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-09-24",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/minimax-h3-max",
       "price": {
         "per_video_second": {
@@ -4125,7 +4180,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-10-27",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/minimax-h3-medium-ir-tx",
       "price": {
         "per_video_second": {
@@ -4147,7 +4202,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-10-27",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/minimax-h3-medium-tx",
       "price": {
         "per_video_second": {
@@ -4169,7 +4224,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-10-14",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/minimax-h3-tx",
       "price": {
         "per_video_second": {
@@ -4196,7 +4251,7 @@
         "Open weights"
       ],
       "released_at": "2025-11-01",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/kimi-k2.5",
       "price": {
         "input_per_1m_tokens": {
@@ -4233,7 +4288,7 @@
         "Open weights"
       ],
       "released_at": "2026-01-15",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/kimi-k2.6",
       "price": {
         "input_per_1m_tokens": {
@@ -4270,7 +4325,7 @@
         "Open weights"
       ],
       "released_at": "2026-06-15",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/kimi-k2.7-code",
       "price": {
         "input_per_1m_tokens": {
@@ -4307,7 +4362,7 @@
         "Open weights"
       ],
       "released_at": "2026-07-24",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/kimi-k3",
       "price": {
         "input_per_1m_tokens": {
@@ -4360,7 +4415,7 @@
         "Open weights"
       ],
       "released_at": "2026-10-14",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/kimi-k3-1013",
       "price": {
         "input_per_1m_tokens": {
@@ -4414,7 +4469,7 @@
         "Open weights"
       ],
       "released_at": "2026-11-18",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/kimi-k3.1-pro",
       "price": {
         "input_per_1m_tokens": {
@@ -4462,7 +4517,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-09-25",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/clip-compose",
       "price": {
         "per_video_task": {
@@ -4491,7 +4546,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-09",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/codex-auto-review",
       "price": {
         "input_per_1m_tokens": {
@@ -4549,7 +4604,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-07-24",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/dh-avatar",
       "price": {
         "per_video_second": {
@@ -4571,7 +4626,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-07-24",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/dh-avatar-create",
       "price": {},
       "list_price": null,
@@ -4587,7 +4642,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-12-08",
-      "updated_at": "2026-12-10T18:53:08Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/image-upscale-4k",
       "price": {
         "per_image": {
@@ -4609,7 +4664,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-07-24",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/voice-clone-pro",
       "price": {},
       "list_price": null,
@@ -4625,7 +4680,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-07-24",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/voice-tts-pro",
       "price": {},
       "list_price": null,
@@ -4648,7 +4703,7 @@
         "Image generation"
       ],
       "released_at": "2026-10-11",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/xiaozhanAI",
       "price": {
         "input_per_1m_tokens": {
@@ -4687,7 +4742,7 @@
         "Image generation"
       ],
       "released_at": "2026-10-12",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/xiaozhanimage",
       "price": {
         "per_image": {
@@ -4709,7 +4764,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-12-07",
-      "updated_at": "2026-12-08T04:10:08Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/happywan",
       "price": {
         "per_video_second": {
@@ -4731,7 +4786,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-12-09",
-      "updated_at": "2026-12-10T05:44:14Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/happywan-lite",
       "price": {
         "per_video_second": {
@@ -4753,7 +4808,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-12-07",
-      "updated_at": "2026-12-08T04:10:08Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/happywan-prime",
       "price": {
         "per_video_second": {
@@ -4775,7 +4830,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-12-09",
-      "updated_at": "2026-12-10T05:44:14Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/happywan-prime-lite",
       "price": {
         "per_video_second": {
@@ -4799,7 +4854,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-04",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/qwen-image-3.0",
       "price": {
         "per_image": {
@@ -4823,7 +4878,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-04",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/qwen-image-3.0-pro",
       "price": {
         "per_image": {
@@ -4850,7 +4905,7 @@
         "JSON mode"
       ],
       "released_at": "2026-08-03",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/qwen3.8-max-cjx",
       "price": {
         "input_per_1m_tokens": {
@@ -4904,7 +4959,7 @@
         "Prefix completion"
       ],
       "released_at": "2026-09-09",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/qwen3.8-omni-flash",
       "price": {
         "input_per_1m_tokens": {
@@ -4941,7 +4996,7 @@
         "JSON mode"
       ],
       "released_at": "2026-11-16",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/qwen4-max-cjx",
       "price": {
         "input_per_1m_tokens": {
@@ -4973,7 +5028,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-09-04",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/wan3.0-video",
       "price": {
         "per_video_second": {
@@ -5001,7 +5056,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-09-04",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/wan3.0-video-prime",
       "price": {
         "per_video_second": {
@@ -5029,7 +5084,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-vidu-video-q3",
       "price": {
         "per_video_second": {
@@ -5057,7 +5112,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-vidu-video-q3-ad",
       "price": {
         "per_video_second": {
@@ -5085,7 +5140,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-vidu-video-q3-drama",
       "price": {
         "per_video_second": {
@@ -5141,7 +5196,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-vidu-video-q3-pro",
       "price": {
         "per_video_second": {
@@ -5169,7 +5224,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-26",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/tvod-vidu-video-q3-turbo",
       "price": {
         "per_video_second": {
@@ -5197,7 +5252,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-11-12",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/suno-v6",
       "price": {},
       "list_price": null,
@@ -5213,7 +5268,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-11-12",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/suno-v6-mini",
       "price": {},
       "list_price": null,
@@ -5229,45 +5284,9 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-11-12",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/suno-v6-wild",
       "price": {},
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "hy3",
-      "name": "腾讯混元 Hy3",
-      "vendor": "tencent",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 256000,
-      "max_output_tokens": 32768,
-      "capabilities": [
-        "Tool calling",
-        "JSON mode",
-        "Open weights"
-      ],
-      "released_at": "2026-08-23",
-      "updated_at": "2026-12-08T21:59:26Z",
-      "url": "https://model.dflop.top/models/hy3",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 72,
-          "cny": 1.2,
-          "usd": 0.178042
-        },
-        "output_per_1m_tokens": {
-          "credits": 240,
-          "cny": 4,
-          "usd": 0.593472
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 24,
-          "cny": 0.4,
-          "usd": 0.059347
-        }
-      },
       "list_price": null,
       "promotion_factor": null
     },
@@ -5287,7 +5306,7 @@
         "JSON mode"
       ],
       "released_at": "2026-07-09",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/grok-4.5",
       "price": {
         "input_per_1m_tokens": {
@@ -5341,7 +5360,7 @@
         "JSON mode"
       ],
       "released_at": "2026-08-12",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/grok-4.6",
       "price": {
         "input_per_1m_tokens": {
@@ -5395,7 +5414,7 @@
         "JSON mode"
       ],
       "released_at": "2026-09-21",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/grok-4.7",
       "price": {
         "input_per_1m_tokens": {
@@ -5434,54 +5453,6 @@
       "promotion_factor": 0.3
     },
     {
-      "id": "grok-imagine-image",
-      "name": "Grok Imagine (Image)",
-      "vendor": "xai",
-      "category": "image",
-      "category_label": "图像生成",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [
-        "Image generation"
-      ],
-      "released_at": "2025-01-01",
-      "updated_at": "2026-11-14T20:23:37Z",
-      "url": "https://model.dflop.top/models/grok-imagine-image",
-      "price": {
-        "per_image": {
-          "credits": 18,
-          "cny": 0.3,
-          "usd": 0.04451
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "grok-imagine-image-quality",
-      "name": "Grok Imagine (Image · Quality)",
-      "vendor": "xai",
-      "category": "image",
-      "category_label": "图像生成",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [
-        "Image generation"
-      ],
-      "released_at": "2025-01-01",
-      "updated_at": "2026-11-14T20:23:37Z",
-      "url": "https://model.dflop.top/models/grok-imagine-image-quality",
-      "price": {
-        "per_image": {
-          "credits": 18,
-          "cny": 0.3,
-          "usd": 0.04451
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
       "id": "grok-imagine-video",
       "name": "Grok Imagine Video",
       "vendor": "xai",
@@ -5491,7 +5462,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2025-01-01",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/grok-imagine-video",
       "price": {
         "per_video_second": {
@@ -5513,7 +5484,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2025-01-01",
-      "updated_at": "2026-11-14T20:23:37Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/grok-imagine-video-1.5-preview",
       "price": {
         "per_video_second": {
@@ -5540,7 +5511,7 @@
         "Open weights"
       ],
       "released_at": "2026-08-23",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/glm-5.3",
       "price": {
         "input_per_1m_tokens": {
@@ -5593,7 +5564,7 @@
         "Open weights"
       ],
       "released_at": "2026-08-23",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/glm-5.3-1022",
       "price": {
         "input_per_1m_tokens": {
@@ -5631,7 +5602,7 @@
         "Open weights"
       ],
       "released_at": "2026-08-26",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/glm-5.3-flash",
       "price": {
         "input_per_1m_tokens": {
@@ -5685,7 +5656,7 @@
         "Open weights"
       ],
       "released_at": "2026-08-26",
-      "updated_at": "2026-12-08T21:59:26Z",
+      "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/glm-5.3-flash-1022",
       "price": {
         "input_per_1m_tokens": {
@@ -5702,6 +5673,43 @@
           "credits": 13.8,
           "cny": 0.23,
           "usd": 0.034125
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "vendor": "zhipu",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 131072,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": "2026-11-23",
+      "updated_at": "2026-12-15T20:00:34Z",
+      "url": "https://model.dflop.top/models/glm-5.4",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 480,
+          "cny": 8,
+          "usd": 1.186944
+        },
+        "output_per_1m_tokens": {
+          "credits": 1680,
+          "cny": 28,
+          "usd": 4.154303
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 120,
+          "cny": 2,
+          "usd": 0.296736
         }
       },
       "list_price": null,
