@@ -1,12 +1,12 @@
-# 大模型 API 价格对比：GPT、Claude、Gemini、DeepSeek、Kimi、GLM、Qwen、Grok（80 个模型）
+# 大模型 API 价格对比：GPT、Claude、Gemini、DeepSeek、Kimi、GLM、Qwen、Grok（83 个模型）
 
-> LLM API pricing comparison: 80 models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok) through one API. Updated 2026-12-15.
+> LLM API pricing comparison: 83 models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok) through one API. Updated 2026-12-16.
 
-[小战AIhub](https://model.dflop.top) 上全部 80 个对话大模型的 API 价格，按输入价从低到高排列，来自 OpenAI、Anthropic Claude、Google、DeepSeek 深度求索、月之暗面 Kimi、智谱 GLM、阿里巴巴 通义、xAI Grok、MiniMax 海螺、ERNIE、小战AIhub 自有能力。一把 `sk-gpushare-` 密钥，OpenAI SDK 改个 `base_url` 就能调用下表任一模型。
+[小战AIhub](https://model.dflop.top) 上全部 83 个对话大模型的 API 价格，按输入价从低到高排列，来自 OpenAI、Anthropic Claude、Google、DeepSeek 深度求索、月之暗面 Kimi、智谱 GLM、阿里巴巴 通义、xAI Grok、MiniMax 海螺、ERNIE、腾讯混元、小战AIhub 自有能力。一把 `sk-gpushare-` 密钥，OpenAI SDK 改个 `base_url` 就能调用下表任一模型。
 
 价格是实际扣费的现价（含限时折扣），单位是每百万 token。平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-15 · [全部类别](../README.md) · [`models.json`](../data/models.json)
+数据更新于 2026-12-16 · [全部类别](../README.md) · [`models.json`](../data/models.json)
 
 ## 价格表（输入价从低到高）
 
@@ -16,82 +16,85 @@
 | 2 | [Claude Haiku 5.5](../vendors/anthropic-claude.md#claude-haiku-5-5) | `claude-haiku-5-5` | Anthropic Claude | 1M | ¥0.4044 | ¥2.022 | $0.06 | $0.3 | 6 折 |
 | 3 | [Codex Auto Review](../vendors/openai.md#codex-auto-review) | `codex-auto-review` | OpenAI | 272K | ¥0.4044 | ¥2.426 | $0.06 | $0.36 | 3 折 |
 | 4 | [GPT-5.6 Luna](../vendors/openai.md#gpt-5.6-luna) | `gpt-5.6-luna` | OpenAI | 1M | ¥0.4044 | ¥2.426 | $0.06 | $0.36 | 3 折 |
-| 5 | [GLM-5.3-Flash](../vendors/zhipu-glm.md#glm-5.3-flash) | `glm-5.3-flash` | 智谱 GLM | 1M | ¥0.56 | ¥1.96 | $0.08309 | $0.2908 | 7 折 |
-| 6 | [GPT-6 Luna-bd](../vendors/openai.md#gpt-6-luna-bd) | `gpt-6-luna-bd` | OpenAI | 1.05M | ¥0.674 | ¥3.37 | $0.1 | $0.5 | — |
-| 7 | [GLM-5.3-Flash-1022](../vendors/zhipu-glm.md#glm-5.3-flash-1022) | `glm-5.3-flash-1022` | 智谱 GLM | 1M | ¥0.8 | ¥2.8 | $0.1187 | $0.4154 | — |
-| 8 | [Qwen3.8-Omni-Flash](../vendors/alibaba-qwen-wan.md#qwen3.8-omni-flash) | `qwen3.8-omni-flash` | 阿里巴巴 通义 | 1M | ¥0.8 | ¥2.7 | $0.1187 | $0.4006 | — |
-| 9 | [GPT-5.6 Luna-bd](../vendors/openai.md#gpt-5.6-luna-bd) | `gpt-5.6-luna-bd` | OpenAI | 1.05M | ¥1.348 | ¥8.088 | $0.2 | $1.2 | — |
-| 10 | [DeepSeek V4.1 Flash](../vendors/deepseek.md#deepseek-v4.1-flash) | `deepseek-v4.1-flash` | DeepSeek 深度求索 | 1M | ¥1.4 | ¥5.6 | $0.2077 | $0.8309 | 7 折 |
-| 11 | [DeepSeek V4.1 Flash-1214](../vendors/deepseek.md#deepseek-v4.1-flash-1214) | `deepseek-v4.1-flash-1214` | DeepSeek 深度求索 | 1M | ¥1.4 | ¥5.6 | $0.2077 | $0.8309 | 7 折 |
-| 12 | [Claude Sonnet 5.5](../vendors/anthropic-claude.md#claude-sonnet-5-5) | `claude-sonnet-5-5` | Anthropic Claude | 1M | ¥1.855 | ¥9.277 | $0.2753 | $1.376 | — |
-| 13 | [DeepSeek V4.1 Flash-1017](../vendors/deepseek.md#deepseek-v4.1-flash-1017) | `deepseek-v4.1-flash-1017` | DeepSeek 深度求索 | 1M | ¥2 | ¥8 | $0.2967 | $1.187 | — |
-| 14 | [ERNIE 5.5 Flash Preview](../vendors/ernie.md#ernie-5.5-flash-preview) | `ernie-5.5-flash-preview` | ERNIE | 1.05M | ¥2 | ¥8 | $0.2967 | $1.187 | — |
-| 15 | [GPT-6.1 Terra](../vendors/openai.md#gpt-6.1-terra) | `gpt-6.1-terra` | OpenAI | 1.05M | ¥2.022 | ¥10.11 | $0.3 | $1.5 | 3 折 |
-| 16 | [MiniMax M2.7](../vendors/minimax-hailuo.md#MiniMax-M2.7) | `MiniMax-M2.7` | MiniMax 海螺 | 200K | ¥2.022 | ¥10.11 | $0.3 | $1.5 | — |
-| 17 | [xiaozhanAI](../vendors/xiaozhan-platform.md#xiaozhanAI) | `xiaozhanAI` | 小战AIhub 自有能力 | 1.05M | ¥2.022 | ¥10.11 | $0.3 | $1.5 | — |
-| 18 | [Gemini 3.8 Flash](../vendors/google-gemini-veo-nano-banana.md#gemini-3.8-flash) | `gemini-3.8-flash` | Google | 1M | ¥2.527 | ¥12.64 | $0.375 | $1.875 | 5 折 |
-| 19 | [Claude Haiku 4.5](../vendors/anthropic-claude.md#claude-haiku-4-5-20251001) | `claude-haiku-4-5-20251001` | Anthropic Claude | 200K | ¥4.044 | ¥20.22 | $0.6 | $3 | 6 折 |
-| 20 | [GPT-6 Sol](../vendors/openai.md#gpt-6-sol) | `gpt-6-sol` | OpenAI | 1.05M | ¥4.044 | ¥20.22 | $0.6 | $3 | 3 折 |
-| 21 | [GPT-6.1 Sol](../vendors/openai.md#gpt-6.1-sol) | `gpt-6.1-sol` | OpenAI | 1.05M | ¥4.044 | ¥20.22 | $0.6 | $3 | 3 折 |
-| 22 | [GPT-6.2 Sol](../vendors/openai.md#gpt-6.2-sol) | `gpt-6.2-sol` | OpenAI | 1.05M | ¥4.044 | ¥20.22 | $0.6 | $3 | 3 折 |
-| 23 | [Grok 4.5](../vendors/xai-grok.md#grok-4.5) | `grok-4.5` | xAI Grok | 500K | ¥4.044 | ¥12.13 | $0.6 | $1.8 | 3 折 |
-| 24 | [Grok 4.6](../vendors/xai-grok.md#grok-4.6) | `grok-4.6` | xAI Grok | 500K | ¥4.044 | ¥12.13 | $0.6 | $1.8 | 3 折 |
-| 25 | [Grok 4.7](../vendors/xai-grok.md#grok-4.7) | `grok-4.7` | xAI Grok | 500K | ¥4.044 | ¥12.13 | $0.6 | $1.8 | 3 折 |
-| 26 | [Kimi K2.5](../vendors/moonshot-kimi.md#kimi-k2.5) | `kimi-k2.5` | 月之暗面 Kimi | 256K | ¥4.044 | ¥16.85 | $0.6 | $2.5 | — |
-| 27 | [Kimi K2.6](../vendors/moonshot-kimi.md#kimi-k2.6) | `kimi-k2.6` | 月之暗面 Kimi | 256K | ¥4.044 | ¥16.85 | $0.6 | $2.5 | — |
-| 28 | [Kimi K2.7 Code](../vendors/moonshot-kimi.md#kimi-k2.7-code) | `kimi-k2.7-code` | 月之暗面 Kimi | 256K | ¥4.044 | ¥16.85 | $0.6 | $2.5 | — |
-| 29 | [MiniMax M4](../vendors/minimax-hailuo.md#MiniMax-M4) | `MiniMax-M4` | MiniMax 海螺 | 1M | ¥5 | ¥20 | $0.7418 | $2.967 | — |
-| 30 | [Gemini 3.8 Flash-nx](../vendors/google-gemini-veo-nano-banana.md#gemini-3.8-flash-nx) | `gemini-3.8-flash-nx` | Google | 1M | ¥5.055 | ¥25.27 | $0.75 | $3.75 | — |
-| 31 | [Gemini 4 Hydrogen](../vendors/google-gemini-veo-nano-banana.md#gemini-4-hydrogen) | `gemini-4-hydrogen` | Google | 1M | ¥5.055 | ¥25.27 | $0.75 | $3.75 | 5 折 |
-| 32 | [GLM-5.3](../vendors/zhipu-glm.md#glm-5.3) | `glm-5.3` | 智谱 GLM | 1M | ¥5.6 | ¥19.6 | $0.8309 | $2.908 | 7 折 |
-| 33 | [DeepSeek V4 Pro](../vendors/deepseek.md#deepseek-v4-pro) | `deepseek-v4-pro` | DeepSeek 深度求索 | 128K | ¥6.3 | ¥18.9 | $0.9347 | $2.804 | 7 折 |
-| 34 | [Claude Haiku 4.5-coding](../vendors/anthropic-claude.md#claude-haiku-4-5-20251001-coding) | `claude-haiku-4-5-20251001-coding` | Anthropic Claude | 200K | ¥6.74 | ¥33.7 | $1 | $5 | — |
-| 35 | [Gemini 3.1 Pro](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-pro-low) | `gemini-3.1-pro-low` | Google | 2M | ¥6.74 | ¥40.44 | $1 | $6 | 5 折 |
-| 36 | [Gemini 4 Argon](../vendors/google-gemini-veo-nano-banana.md#gemini-4-argon) | `gemini-4-argon` | Google | 1M | ¥6.74 | ¥33.7 | $1 | $5 | 5 折 |
-| 37 | [Gemini 4 Carbon](../vendors/google-gemini-veo-nano-banana.md#gemini-4-carbon) | `gemini-4-carbon` | Google | 1M | ¥6.74 | ¥33.7 | $1 | $5 | 5 折 |
-| 38 | [GLM-5.3-1022](../vendors/zhipu-glm.md#glm-5.3-1022) | `glm-5.3-1022` | 智谱 GLM | 1M | ¥8 | ¥28 | $1.187 | $4.154 | — |
-| 39 | [GLM-5.4](../vendors/zhipu-glm.md#glm-5.4) | `glm-5.4` | 智谱 GLM | 1M | ¥8 | ¥28 | $1.187 | $4.154 | — |
-| 40 | [Claude Sonnet 5](../vendors/anthropic-claude.md#claude-sonnet-5) | `claude-sonnet-5` | Anthropic Claude | 1M | ¥8.088 | ¥40.44 | $1.2 | $6 | 6 折 |
-| 41 | [Qwen3.8-Max-cjx](../vendors/alibaba-qwen-wan.md#qwen3.8-max-cjx) | `qwen3.8-max-cjx` | 阿里巴巴 通义 | 1M | ¥8.4 | ¥25.2 | $1.246 | $3.739 | 7 折 |
-| 42 | [Kimi K3.1 Pro](../vendors/moonshot-kimi.md#kimi-k3.1-pro) | `kimi-k3.1-pro` | 月之暗面 Kimi | 1.05M | ¥9.75 | ¥51 | $1.447 | $7.567 | 7.5 折 |
-| 43 | [Qwen4-Max-cjx](../vendors/alibaba-qwen-wan.md#qwen4-max-cjx) | `qwen4-max-cjx` | 阿里巴巴 通义 | 1M | ¥10 | ¥30 | $1.484 | $4.451 | — |
-| 44 | [Gemini 4 Neon](../vendors/google-gemini-veo-nano-banana.md#gemini-4-neon) | `gemini-4-neon` | Google | 1M | ¥10.11 | ¥50.55 | $1.5 | $7.5 | 5 折 |
-| 45 | [GPT-5.6 Sol](../vendors/openai.md#gpt-5.6-sol) | `gpt-5.6-sol` | OpenAI | 1M | ¥10.11 | ¥60.66 | $1.5 | $9 | 3 折 |
-| 46 | [GPT-5.6 Terra](../vendors/openai.md#gpt-5.6-terra) | `gpt-5.6-terra` | OpenAI | 1M | ¥10.11 | ¥60.66 | $1.5 | $9 | 3 折 |
-| 47 | [Claude Sonnet 4.5](../vendors/anthropic-claude.md#claude-sonnet-4-5-20250929) | `claude-sonnet-4-5-20250929` | Anthropic Claude | 200K | ¥12.13 | ¥60.66 | $1.8 | $9 | 6 折 |
-| 48 | [Claude Sonnet 4.6](../vendors/anthropic-claude.md#claude-sonnet-4-6) | `claude-sonnet-4-6` | Anthropic Claude | 1M | ¥12.13 | ¥60.66 | $1.8 | $9 | 6 折 |
-| 49 | [Claude Sonnet 5-coding](../vendors/anthropic-claude.md#claude-sonnet-5-coding) | `claude-sonnet-5-coding` | Anthropic Claude | 1M | ¥13.48 | ¥67.4 | $2 | $10 | — |
-| 50 | [Claude Sonnet 5.5-coding](../vendors/anthropic-claude.md#claude-sonnet-5-5-coding) | `claude-sonnet-5-5-coding` | Anthropic Claude | 1M | ¥13.48 | ¥67.4 | $2 | $10 | — |
-| 51 | [GPT-5.6 Terra-bd](../vendors/openai.md#gpt-5.6-terra-bd) | `gpt-5.6-terra-bd` | OpenAI | 1.05M | ¥13.48 | ¥80.88 | $2 | $12 | — |
-| 52 | [GPT-6 Sol-bd](../vendors/openai.md#gpt-6-sol-bd) | `gpt-6-sol-bd` | OpenAI | 1.05M | ¥13.48 | ¥67.4 | $2 | $10 | — |
-| 53 | [GPT-6.1 Sol-bd](../vendors/openai.md#gpt-6.1-sol-bd) | `gpt-6.1-sol-bd` | OpenAI | 1.05M | ¥13.48 | ¥67.4 | $2 | $10 | — |
-| 54 | [GPT-6.2 Sol-bd](../vendors/openai.md#gpt-6.2-sol-bd) | `gpt-6.2-sol-bd` | OpenAI | 1.05M | ¥13.48 | ¥67.4 | $2 | $10 | — |
-| 55 | [Kimi K3](../vendors/moonshot-kimi.md#kimi-k3) | `kimi-k3` | 月之暗面 Kimi | 256K | ¥15 | ¥75 | $2.226 | $11.13 | 7.5 折 |
-| 56 | [Kimi K3 1013](../vendors/moonshot-kimi.md#kimi-k3-1013) | `kimi-k3-1013` | 月之暗面 Kimi | 256K | ¥15 | ¥75 | $2.226 | $11.13 | 7.5 折 |
-| 57 | [Claude Opus 5.5](../vendors/anthropic-claude.md#claude-opus-5-5) | `claude-opus-5-5` | Anthropic Claude | 1M | ¥16.18 | ¥80.88 | $2.4 | $12 | 6 折 |
-| 58 | [GPT-6.2 Astra](../vendors/openai.md#gpt-6.2-astra) | `gpt-6.2-astra` | OpenAI | 1.05M | ¥16.18 | ¥80.88 | $2.4 | $12 | 3 折 |
-| 59 | [GPT-6.3 Astra](../vendors/openai.md#gpt-6.3-astra) | `gpt-6.3-astra` | OpenAI | 1.05M | ¥16.18 | ¥80.88 | $2.4 | $12 | 3 折 |
-| 60 | [Claude Opus 4.5](../vendors/anthropic-claude.md#claude-opus-4-5-20251101) | `claude-opus-4-5-20251101` | Anthropic Claude | 200K | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
-| 61 | [Claude Opus 4.6](../vendors/anthropic-claude.md#claude-opus-4-6) | `claude-opus-4-6` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
-| 62 | [Claude Opus 4.7](../vendors/anthropic-claude.md#claude-opus-4-7) | `claude-opus-4-7` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
-| 63 | [Claude Opus 4.8](../vendors/anthropic-claude.md#claude-opus-4-8) | `claude-opus-4-8` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
-| 64 | [Claude Opus 5](../vendors/anthropic-claude.md#claude-opus-5) | `claude-opus-5` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
-| 65 | [Claude Sonnet 4.6-coding](../vendors/anthropic-claude.md#claude-sonnet-4-6-coding) | `claude-sonnet-4-6-coding` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | — |
-| 66 | [GPT-6](../vendors/openai.md#gpt-6) | `gpt-6` | OpenAI | 1.05M | ¥20.22 | ¥101.1 | $3 | $15 | 3 折 |
-| 67 | [GPT-6 Astra](../vendors/openai.md#gpt-6-astra) | `gpt-6-astra` | OpenAI | 1.05M | ¥20.22 | ¥101.1 | $3 | $15 | 3 折 |
-| 68 | [Claude Opus 5.5-coding](../vendors/anthropic-claude.md#claude-opus-5-5-coding) | `claude-opus-5-5-coding` | Anthropic Claude | 1M | ¥26.96 | ¥134.8 | $4 | $20 | — |
-| 69 | [GPT-5.6 Sol-bd](../vendors/openai.md#gpt-5.6-sol-bd) | `gpt-5.6-sol-bd` | OpenAI | 1.05M | ¥26.96 | ¥134.8 | $4 | $20 | — |
-| 70 | [Claude Opus 4.6-coding](../vendors/anthropic-claude.md#claude-opus-4-6-coding) | `claude-opus-4-6-coding` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
-| 71 | [Claude Opus 4.7-coding](../vendors/anthropic-claude.md#claude-opus-4-7-coding) | `claude-opus-4-7-coding` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
-| 72 | [Claude Opus 4.8-coding](../vendors/anthropic-claude.md#claude-opus-4-8-coding) | `claude-opus-4-8-coding` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
-| 73 | [Claude Opus 5-coding](../vendors/anthropic-claude.md#claude-opus-5-coding) | `claude-opus-5-coding` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
-| 74 | [Claude Fable 5](../vendors/anthropic-claude.md#claude-fable-5) | `claude-fable-5` | Anthropic Claude | 200K | ¥40.44 | ¥202.2 | $6 | $30 | 6 折 |
-| 75 | [Claude Fable 5.1](../vendors/anthropic-claude.md#claude-fable-5-1) | `claude-fable-5-1` | Anthropic Claude | 1M | ¥40.44 | ¥202.2 | $6 | $30 | 6 折 |
-| 76 | [Claude Fable 5.2-coding](../vendors/anthropic-claude.md#claude-fable-5-2-coding) | `claude-fable-5-2-coding` | Anthropic Claude | 1M | ¥53.92 | ¥269.6 | $8 | $40 | — |
-| 77 | [GPT-6.2 Astra-bd](../vendors/openai.md#gpt-6.2-astra-bd) | `gpt-6.2-astra-bd` | OpenAI | 1.05M | ¥53.92 | ¥269.6 | $8 | $40 | — |
-| 78 | [Claude Fable 5-coding](../vendors/anthropic-claude.md#claude-fable-5-coding) | `claude-fable-5-coding` | Anthropic Claude | 200K | ¥67.4 | ¥337 | $10 | $50 | — |
-| 79 | [Claude Fable 5.1-coding](../vendors/anthropic-claude.md#claude-fable-5-1-coding) | `claude-fable-5-1-coding` | Anthropic Claude | 1M | ¥67.4 | ¥337 | $10 | $50 | — |
-| 80 | [GPT-6 Astra-bd](../vendors/openai.md#gpt-6-astra-bd) | `gpt-6-astra-bd` | OpenAI | 1.05M | ¥67.4 | ¥337 | $10 | $50 | — |
+| 5 | [混元 Hy4 Flash](../vendors/tencent-hunyuan.md#hy4-flash) | `hy4-flash` | 腾讯混元 | 1M | ¥0.5 | ¥2 | $0.07418 | $0.2967 | — |
+| 6 | [GLM-5.3-Flash](../vendors/zhipu-glm.md#glm-5.3-flash) | `glm-5.3-flash` | 智谱 GLM | 1M | ¥0.56 | ¥1.96 | $0.08309 | $0.2908 | 7 折 |
+| 7 | [GPT-6 Luna-bd](../vendors/openai.md#gpt-6-luna-bd) | `gpt-6-luna-bd` | OpenAI | 1.05M | ¥0.674 | ¥3.37 | $0.1 | $0.5 | — |
+| 8 | [GLM-5.3-Flash-1022](../vendors/zhipu-glm.md#glm-5.3-flash-1022) | `glm-5.3-flash-1022` | 智谱 GLM | 1M | ¥0.8 | ¥2.8 | $0.1187 | $0.4154 | — |
+| 9 | [Qwen3.8-Omni-Flash](../vendors/alibaba-qwen-wan.md#qwen3.8-omni-flash) | `qwen3.8-omni-flash` | 阿里巴巴 通义 | 1M | ¥0.8 | ¥2.7 | $0.1187 | $0.4006 | — |
+| 10 | [MiniMax M3.1 Flash](../vendors/minimax-hailuo.md#MiniMax-M3.1-Flash) | `MiniMax-M3.1-Flash` | MiniMax 海螺 | 1M | ¥1 | ¥4 | $0.1484 | $0.5935 | — |
+| 11 | [GPT-5.6 Luna-bd](../vendors/openai.md#gpt-5.6-luna-bd) | `gpt-5.6-luna-bd` | OpenAI | 1.05M | ¥1.348 | ¥8.088 | $0.2 | $1.2 | — |
+| 12 | [DeepSeek V4.1 Flash](../vendors/deepseek.md#deepseek-v4.1-flash) | `deepseek-v4.1-flash` | DeepSeek 深度求索 | 1M | ¥1.4 | ¥5.6 | $0.2077 | $0.8309 | 7 折 |
+| 13 | [DeepSeek V4.1 Flash-1214](../vendors/deepseek.md#deepseek-v4.1-flash-1214) | `deepseek-v4.1-flash-1214` | DeepSeek 深度求索 | 1M | ¥1.4 | ¥5.6 | $0.2077 | $0.8309 | 7 折 |
+| 14 | [Claude Sonnet 5.5](../vendors/anthropic-claude.md#claude-sonnet-5-5) | `claude-sonnet-5-5` | Anthropic Claude | 1M | ¥1.855 | ¥9.277 | $0.2753 | $1.376 | — |
+| 15 | [DeepSeek V4.1 Flash-1017](../vendors/deepseek.md#deepseek-v4.1-flash-1017) | `deepseek-v4.1-flash-1017` | DeepSeek 深度求索 | 1M | ¥2 | ¥8 | $0.2967 | $1.187 | — |
+| 16 | [ERNIE 5.5 Flash Preview](../vendors/ernie.md#ernie-5.5-flash-preview) | `ernie-5.5-flash-preview` | ERNIE | 1.05M | ¥2 | ¥8 | $0.2967 | $1.187 | — |
+| 17 | [GPT-6.1 Terra](../vendors/openai.md#gpt-6.1-terra) | `gpt-6.1-terra` | OpenAI | 1.05M | ¥2.022 | ¥10.11 | $0.3 | $1.5 | 3 折 |
+| 18 | [MiniMax M2.7](../vendors/minimax-hailuo.md#MiniMax-M2.7) | `MiniMax-M2.7` | MiniMax 海螺 | 200K | ¥2.022 | ¥10.11 | $0.3 | $1.5 | — |
+| 19 | [xiaozhanAI](../vendors/xiaozhan-platform.md#xiaozhanAI) | `xiaozhanAI` | 小战AIhub 自有能力 | 1.05M | ¥2.022 | ¥10.11 | $0.3 | $1.5 | — |
+| 20 | [Gemini 3.8 Flash](../vendors/google-gemini-veo-nano-banana.md#gemini-3.8-flash) | `gemini-3.8-flash` | Google | 1M | ¥2.527 | ¥12.64 | $0.375 | $1.875 | 5 折 |
+| 21 | [Claude Haiku 4.5](../vendors/anthropic-claude.md#claude-haiku-4-5-20251001) | `claude-haiku-4-5-20251001` | Anthropic Claude | 200K | ¥4.044 | ¥20.22 | $0.6 | $3 | 6 折 |
+| 22 | [GPT-6 Sol](../vendors/openai.md#gpt-6-sol) | `gpt-6-sol` | OpenAI | 1.05M | ¥4.044 | ¥20.22 | $0.6 | $3 | 3 折 |
+| 23 | [GPT-6.1 Sol](../vendors/openai.md#gpt-6.1-sol) | `gpt-6.1-sol` | OpenAI | 1.05M | ¥4.044 | ¥20.22 | $0.6 | $3 | 3 折 |
+| 24 | [GPT-6.2 Sol](../vendors/openai.md#gpt-6.2-sol) | `gpt-6.2-sol` | OpenAI | 1.05M | ¥4.044 | ¥20.22 | $0.6 | $3 | 3 折 |
+| 25 | [Grok 4.5](../vendors/xai-grok.md#grok-4.5) | `grok-4.5` | xAI Grok | 500K | ¥4.044 | ¥12.13 | $0.6 | $1.8 | 3 折 |
+| 26 | [Grok 4.6](../vendors/xai-grok.md#grok-4.6) | `grok-4.6` | xAI Grok | 500K | ¥4.044 | ¥12.13 | $0.6 | $1.8 | 3 折 |
+| 27 | [Grok 4.7](../vendors/xai-grok.md#grok-4.7) | `grok-4.7` | xAI Grok | 500K | ¥4.044 | ¥12.13 | $0.6 | $1.8 | 3 折 |
+| 28 | [Kimi K2.5](../vendors/moonshot-kimi.md#kimi-k2.5) | `kimi-k2.5` | 月之暗面 Kimi | 256K | ¥4.044 | ¥16.85 | $0.6 | $2.5 | — |
+| 29 | [Kimi K2.6](../vendors/moonshot-kimi.md#kimi-k2.6) | `kimi-k2.6` | 月之暗面 Kimi | 256K | ¥4.044 | ¥16.85 | $0.6 | $2.5 | — |
+| 30 | [Kimi K2.7 Code](../vendors/moonshot-kimi.md#kimi-k2.7-code) | `kimi-k2.7-code` | 月之暗面 Kimi | 256K | ¥4.044 | ¥16.85 | $0.6 | $2.5 | — |
+| 31 | [MiniMax M4](../vendors/minimax-hailuo.md#MiniMax-M4) | `MiniMax-M4` | MiniMax 海螺 | 1M | ¥5 | ¥20 | $0.7418 | $2.967 | — |
+| 32 | [Gemini 3.8 Flash-nx](../vendors/google-gemini-veo-nano-banana.md#gemini-3.8-flash-nx) | `gemini-3.8-flash-nx` | Google | 1M | ¥5.055 | ¥25.27 | $0.75 | $3.75 | — |
+| 33 | [Gemini 4 Hydrogen](../vendors/google-gemini-veo-nano-banana.md#gemini-4-hydrogen) | `gemini-4-hydrogen` | Google | 1M | ¥5.055 | ¥25.27 | $0.75 | $3.75 | 5 折 |
+| 34 | [GLM-5.3](../vendors/zhipu-glm.md#glm-5.3) | `glm-5.3` | 智谱 GLM | 1M | ¥5.6 | ¥19.6 | $0.8309 | $2.908 | 7 折 |
+| 35 | [混元 Hy4](../vendors/tencent-hunyuan.md#hy4) | `hy4` | 腾讯混元 | 1M | ¥6 | ¥18 | $0.8902 | $2.671 | — |
+| 36 | [DeepSeek V4 Pro](../vendors/deepseek.md#deepseek-v4-pro) | `deepseek-v4-pro` | DeepSeek 深度求索 | 128K | ¥6.3 | ¥18.9 | $0.9347 | $2.804 | 7 折 |
+| 37 | [Claude Haiku 4.5-coding](../vendors/anthropic-claude.md#claude-haiku-4-5-20251001-coding) | `claude-haiku-4-5-20251001-coding` | Anthropic Claude | 200K | ¥6.74 | ¥33.7 | $1 | $5 | — |
+| 38 | [Gemini 3.1 Pro](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-pro-low) | `gemini-3.1-pro-low` | Google | 2M | ¥6.74 | ¥40.44 | $1 | $6 | 5 折 |
+| 39 | [Gemini 4 Argon](../vendors/google-gemini-veo-nano-banana.md#gemini-4-argon) | `gemini-4-argon` | Google | 1M | ¥6.74 | ¥33.7 | $1 | $5 | 5 折 |
+| 40 | [Gemini 4 Carbon](../vendors/google-gemini-veo-nano-banana.md#gemini-4-carbon) | `gemini-4-carbon` | Google | 1M | ¥6.74 | ¥33.7 | $1 | $5 | 5 折 |
+| 41 | [GLM-5.3-1022](../vendors/zhipu-glm.md#glm-5.3-1022) | `glm-5.3-1022` | 智谱 GLM | 1M | ¥8 | ¥28 | $1.187 | $4.154 | — |
+| 42 | [GLM-5.4](../vendors/zhipu-glm.md#glm-5.4) | `glm-5.4` | 智谱 GLM | 1M | ¥8 | ¥28 | $1.187 | $4.154 | — |
+| 43 | [Claude Sonnet 5](../vendors/anthropic-claude.md#claude-sonnet-5) | `claude-sonnet-5` | Anthropic Claude | 1M | ¥8.088 | ¥40.44 | $1.2 | $6 | 6 折 |
+| 44 | [Qwen3.8-Max-cjx](../vendors/alibaba-qwen-wan.md#qwen3.8-max-cjx) | `qwen3.8-max-cjx` | 阿里巴巴 通义 | 1M | ¥8.4 | ¥25.2 | $1.246 | $3.739 | 7 折 |
+| 45 | [Kimi K3.1 Pro](../vendors/moonshot-kimi.md#kimi-k3.1-pro) | `kimi-k3.1-pro` | 月之暗面 Kimi | 1.05M | ¥9.75 | ¥51 | $1.447 | $7.567 | 7.5 折 |
+| 46 | [Qwen4-Max-cjx](../vendors/alibaba-qwen-wan.md#qwen4-max-cjx) | `qwen4-max-cjx` | 阿里巴巴 通义 | 1M | ¥10 | ¥30 | $1.484 | $4.451 | — |
+| 47 | [Gemini 4 Neon](../vendors/google-gemini-veo-nano-banana.md#gemini-4-neon) | `gemini-4-neon` | Google | 1M | ¥10.11 | ¥50.55 | $1.5 | $7.5 | 5 折 |
+| 48 | [GPT-5.6 Sol](../vendors/openai.md#gpt-5.6-sol) | `gpt-5.6-sol` | OpenAI | 1M | ¥10.11 | ¥60.66 | $1.5 | $9 | 3 折 |
+| 49 | [GPT-5.6 Terra](../vendors/openai.md#gpt-5.6-terra) | `gpt-5.6-terra` | OpenAI | 1M | ¥10.11 | ¥60.66 | $1.5 | $9 | 3 折 |
+| 50 | [Claude Sonnet 4.5](../vendors/anthropic-claude.md#claude-sonnet-4-5-20250929) | `claude-sonnet-4-5-20250929` | Anthropic Claude | 200K | ¥12.13 | ¥60.66 | $1.8 | $9 | 6 折 |
+| 51 | [Claude Sonnet 4.6](../vendors/anthropic-claude.md#claude-sonnet-4-6) | `claude-sonnet-4-6` | Anthropic Claude | 1M | ¥12.13 | ¥60.66 | $1.8 | $9 | 6 折 |
+| 52 | [Claude Sonnet 5-coding](../vendors/anthropic-claude.md#claude-sonnet-5-coding) | `claude-sonnet-5-coding` | Anthropic Claude | 1M | ¥13.48 | ¥67.4 | $2 | $10 | — |
+| 53 | [Claude Sonnet 5.5-coding](../vendors/anthropic-claude.md#claude-sonnet-5-5-coding) | `claude-sonnet-5-5-coding` | Anthropic Claude | 1M | ¥13.48 | ¥67.4 | $2 | $10 | — |
+| 54 | [GPT-5.6 Terra-bd](../vendors/openai.md#gpt-5.6-terra-bd) | `gpt-5.6-terra-bd` | OpenAI | 1.05M | ¥13.48 | ¥80.88 | $2 | $12 | — |
+| 55 | [GPT-6 Sol-bd](../vendors/openai.md#gpt-6-sol-bd) | `gpt-6-sol-bd` | OpenAI | 1.05M | ¥13.48 | ¥67.4 | $2 | $10 | — |
+| 56 | [GPT-6.1 Sol-bd](../vendors/openai.md#gpt-6.1-sol-bd) | `gpt-6.1-sol-bd` | OpenAI | 1.05M | ¥13.48 | ¥67.4 | $2 | $10 | — |
+| 57 | [GPT-6.2 Sol-bd](../vendors/openai.md#gpt-6.2-sol-bd) | `gpt-6.2-sol-bd` | OpenAI | 1.05M | ¥13.48 | ¥67.4 | $2 | $10 | — |
+| 58 | [Kimi K3](../vendors/moonshot-kimi.md#kimi-k3) | `kimi-k3` | 月之暗面 Kimi | 256K | ¥15 | ¥75 | $2.226 | $11.13 | 7.5 折 |
+| 59 | [Kimi K3 1013](../vendors/moonshot-kimi.md#kimi-k3-1013) | `kimi-k3-1013` | 月之暗面 Kimi | 256K | ¥15 | ¥75 | $2.226 | $11.13 | 7.5 折 |
+| 60 | [Claude Opus 5.5](../vendors/anthropic-claude.md#claude-opus-5-5) | `claude-opus-5-5` | Anthropic Claude | 1M | ¥16.18 | ¥80.88 | $2.4 | $12 | 6 折 |
+| 61 | [GPT-6.2 Astra](../vendors/openai.md#gpt-6.2-astra) | `gpt-6.2-astra` | OpenAI | 1.05M | ¥16.18 | ¥80.88 | $2.4 | $12 | 3 折 |
+| 62 | [GPT-6.3 Astra](../vendors/openai.md#gpt-6.3-astra) | `gpt-6.3-astra` | OpenAI | 1.05M | ¥16.18 | ¥80.88 | $2.4 | $12 | 3 折 |
+| 63 | [Claude Opus 4.5](../vendors/anthropic-claude.md#claude-opus-4-5-20251101) | `claude-opus-4-5-20251101` | Anthropic Claude | 200K | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
+| 64 | [Claude Opus 4.6](../vendors/anthropic-claude.md#claude-opus-4-6) | `claude-opus-4-6` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
+| 65 | [Claude Opus 4.7](../vendors/anthropic-claude.md#claude-opus-4-7) | `claude-opus-4-7` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
+| 66 | [Claude Opus 4.8](../vendors/anthropic-claude.md#claude-opus-4-8) | `claude-opus-4-8` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
+| 67 | [Claude Opus 5](../vendors/anthropic-claude.md#claude-opus-5) | `claude-opus-5` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
+| 68 | [Claude Sonnet 4.6-coding](../vendors/anthropic-claude.md#claude-sonnet-4-6-coding) | `claude-sonnet-4-6-coding` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | — |
+| 69 | [GPT-6](../vendors/openai.md#gpt-6) | `gpt-6` | OpenAI | 1.05M | ¥20.22 | ¥101.1 | $3 | $15 | 3 折 |
+| 70 | [GPT-6 Astra](../vendors/openai.md#gpt-6-astra) | `gpt-6-astra` | OpenAI | 1.05M | ¥20.22 | ¥101.1 | $3 | $15 | 3 折 |
+| 71 | [Claude Opus 5.5-coding](../vendors/anthropic-claude.md#claude-opus-5-5-coding) | `claude-opus-5-5-coding` | Anthropic Claude | 1M | ¥26.96 | ¥134.8 | $4 | $20 | — |
+| 72 | [GPT-5.6 Sol-bd](../vendors/openai.md#gpt-5.6-sol-bd) | `gpt-5.6-sol-bd` | OpenAI | 1.05M | ¥26.96 | ¥134.8 | $4 | $20 | — |
+| 73 | [Claude Opus 4.6-coding](../vendors/anthropic-claude.md#claude-opus-4-6-coding) | `claude-opus-4-6-coding` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
+| 74 | [Claude Opus 4.7-coding](../vendors/anthropic-claude.md#claude-opus-4-7-coding) | `claude-opus-4-7-coding` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
+| 75 | [Claude Opus 4.8-coding](../vendors/anthropic-claude.md#claude-opus-4-8-coding) | `claude-opus-4-8-coding` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
+| 76 | [Claude Opus 5-coding](../vendors/anthropic-claude.md#claude-opus-5-coding) | `claude-opus-5-coding` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
+| 77 | [Claude Fable 5](../vendors/anthropic-claude.md#claude-fable-5) | `claude-fable-5` | Anthropic Claude | 200K | ¥40.44 | ¥202.2 | $6 | $30 | 6 折 |
+| 78 | [Claude Fable 5.1](../vendors/anthropic-claude.md#claude-fable-5-1) | `claude-fable-5-1` | Anthropic Claude | 1M | ¥40.44 | ¥202.2 | $6 | $30 | 6 折 |
+| 79 | [Claude Fable 5.2-coding](../vendors/anthropic-claude.md#claude-fable-5-2-coding) | `claude-fable-5-2-coding` | Anthropic Claude | 1M | ¥53.92 | ¥269.6 | $8 | $40 | — |
+| 80 | [GPT-6.2 Astra-bd](../vendors/openai.md#gpt-6.2-astra-bd) | `gpt-6.2-astra-bd` | OpenAI | 1.05M | ¥53.92 | ¥269.6 | $8 | $40 | — |
+| 81 | [Claude Fable 5-coding](../vendors/anthropic-claude.md#claude-fable-5-coding) | `claude-fable-5-coding` | Anthropic Claude | 200K | ¥67.4 | ¥337 | $10 | $50 | — |
+| 82 | [Claude Fable 5.1-coding](../vendors/anthropic-claude.md#claude-fable-5-1-coding) | `claude-fable-5-1-coding` | Anthropic Claude | 1M | ¥67.4 | ¥337 | $10 | $50 | — |
+| 83 | [GPT-6 Astra-bd](../vendors/openai.md#gpt-6-astra-bd) | `gpt-6-astra-bd` | OpenAI | 1.05M | ¥67.4 | ¥337 | $10 | $50 | — |
 
 缓存命中的输入另有更低的价格，见各模型的厂商页。
 
@@ -176,8 +179,11 @@
 | [Grok 4.6](../vendors/xai-grok.md#grok-4.6) | ✓ | ✓ | — | ✓ | ✓ | — | — | OpenAI / Responses |
 | [Grok 4.7](../vendors/xai-grok.md#grok-4.7) | ✓ | ✓ | — | ✓ | ✓ | — | — | OpenAI / Responses |
 | [MiniMax M2.7](../vendors/minimax-hailuo.md#MiniMax-M2.7) | — | ✓ | — | — | ✓ | — | — | OpenAI |
+| [MiniMax M3.1 Flash](../vendors/minimax-hailuo.md#MiniMax-M3.1-Flash) | ✓ | ✓ | — | ✓ | ✓ | — | — | OpenAI |
 | [MiniMax M4](../vendors/minimax-hailuo.md#MiniMax-M4) | ✓ | ✓ | — | ✓ | ✓ | — | — | OpenAI |
 | [ERNIE 5.5 Flash Preview](../vendors/ernie.md#ernie-5.5-flash-preview) | — | ✓ | — | ✓ | ✓ | — | — | OpenAI |
+| [混元 Hy4](../vendors/tencent-hunyuan.md#hy4) | ✓ | ✓ | — | ✓ | ✓ | — | — | OpenAI |
+| [混元 Hy4 Flash](../vendors/tencent-hunyuan.md#hy4-flash) | ✓ | ✓ | — | ✓ | ✓ | — | — | OpenAI |
 | [xiaozhanAI](../vendors/xiaozhan-platform.md#xiaozhanAI) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | OpenAI / Responses |
 
 「接口」列：OpenAI = `/v1/chat/completions`，Responses = `/v1/responses`，Anthropic = `/v1/messages`，Gemini = `/v1beta/models/{id}:generateContent`。
@@ -240,15 +246,15 @@ print(resp.text)
 
 **哪个对话模型最便宜？** 按输入价，这份目录里最便宜的三个：[GPT-6 Luna](../vendors/openai.md#gpt-6-luna)，输入 ¥0.2022、输出 ¥1.011 / 百万 token；[Claude Haiku 5.5](../vendors/anthropic-claude.md#claude-haiku-5-5)，输入 ¥0.4044、输出 ¥2.022 / 百万 token；[Codex Auto Review](../vendors/openai.md#codex-auto-review)，输入 ¥0.4044、输出 ¥2.426 / 百万 token。
 
-**哪个模型上下文最长？** [Gemini 3.1 Pro](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-pro-low)，2M token；1M 及以上的共 63 个。
+**哪个模型上下文最长？** [Gemini 3.1 Pro](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-pro-low)，2M token；1M 及以上的共 66 个。
 
-**能用 Anthropic SDK 或 Gemini SDK 调用吗？** 能。Anthropic Messages 接口可调 33 个模型，Gemini 原生接口可调 7 个，OpenAI Responses 接口 39 个，OpenAI Chat Completions 接口全部 80 个。逐个模型见上面的「能力对照」，说明见 [兼容矩阵](https://model.dflop.top/docs/reference/compatibility-matrix)。
+**能用 Anthropic SDK 或 Gemini SDK 调用吗？** 能。Anthropic Messages 接口可调 33 个模型，Gemini 原生接口可调 7 个，OpenAI Responses 接口 39 个，OpenAI Chat Completions 接口全部 83 个。逐个模型见上面的「能力对照」，说明见 [兼容矩阵](https://model.dflop.top/docs/reference/compatibility-matrix)。
 
 **价格多久更新？** 每天同步一次，实时价格见模型页。
 
 ## English
 
-API prices of all 80 chat models on [XiaoZhan AIhub](https://model.dflop.top/en/models), sorted by input price per million tokens, with the price charged now (promotions included) in CNY and USD. Every model is reachable through the OpenAI-compatible endpoint `https://api.dflop.top/v1/chat/completions`; 33 also through the Anthropic Messages API and 7 through the Gemini API. The cheapest by input price: GPT-6 Luna, Claude Haiku 5.5 and Codex Auto Review. Longest context: Gemini 3.1 Pro (2M tokens).
+API prices of all 83 chat models on [XiaoZhan AIhub](https://model.dflop.top/en/models), sorted by input price per million tokens, with the price charged now (promotions included) in CNY and USD. Every model is reachable through the OpenAI-compatible endpoint `https://api.dflop.top/v1/chat/completions`; 33 also through the Anthropic Messages API and 7 through the Gemini API. The cheapest by input price: GPT-6 Luna, Claude Haiku 5.5 and Codex Auto Review. Longest context: Gemini 3.1 Pro (2M tokens).
 
 ---
 

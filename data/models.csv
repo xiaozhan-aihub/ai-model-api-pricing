@@ -103,6 +103,7 @@ midjourney-v7,Midjourney V7,midjourney,image,,0,,,,,,0.125,,,,,,Image generation
 midjourney-v8,Midjourney V8,midjourney,image,,0,,,,,,0.125,,,,,,Image generation,2026-12-11,2026-12-15T10:07:51Z,https://model.dflop.top/models/midjourney-v8
 midjourney-v8.1,Midjourney V8.1,midjourney,image,,0,,,,,,0.125,,,,,,Image generation,2026-12-11,2026-12-15T10:07:51Z,https://model.dflop.top/models/midjourney-v8.1
 MiniMax-M2.7,MiniMax M2.7,minimax,text,200000,196608,2.022,10.11,0.4044,0.3,1.5,,,,,,,Tool calling; JSON mode,2026-03-15,2026-12-15T10:07:51Z,https://model.dflop.top/models/MiniMax-M2.7
+MiniMax-M3.1-Flash,MiniMax M3.1 Flash,minimax,text,1000000,131072,1,4,0.1,0.148368,0.593472,,,,,,,Image input; Tool calling; Thinking mode; JSON mode,2026-10-19,2026-12-16T04:00:37Z,https://model.dflop.top/models/MiniMax-M3.1-Flash
 MiniMax-M4,MiniMax M4,minimax,text,1000000,131072,5,20,0.3,0.74184,2.967359,,,,,,,Image input; Tool calling; Thinking mode; JSON mode,2026-12-03,2026-12-15T10:07:51Z,https://model.dflop.top/models/MiniMax-M4
 minimax-h3,海螺 H3,minimax,video,,0,,,,,,,0.8,,,,,,2026-09-24,2026-12-15T10:07:51Z,https://model.dflop.top/models/minimax-h3
 minimax-h3-fast-ir-tx,海螺 H3 提速版带IR tx,minimax,video,,0,,,,,,,0.4,,,,,,2026-10-27,2026-12-15T10:07:51Z,https://model.dflop.top/models/minimax-h3-fast-ir-tx
@@ -126,6 +127,9 @@ voice-clone-pro,声音克隆 · 创建音色,other,audio,,0,,,,,,,,,,,,,2026-07-
 voice-tts-pro,语音合成,other,audio,,0,,,,,,,,,,,,,2026-07-24,2026-12-15T10:07:51Z,https://model.dflop.top/models/voice-tts-pro
 xiaozhanAI,xiaozhanAI,other,text,1050000,128000,2.022,10.11,0.2022,0.3,1.5,2.84428,,,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode; Image generation,2026-10-11,2026-12-15T10:07:51Z,https://model.dflop.top/models/xiaozhanAI
 xiaozhanimage,xiaozhanimage,other,image,,0,,,,,,0.5,,,,,,Image generation,2026-10-12,2026-12-15T10:07:51Z,https://model.dflop.top/models/xiaozhanimage
+pixverse-c1,PixVerse C1 视频,pixverse,video,,0,,,,,,,0.506167,,,,,,2026-04-07,2026-12-16T04:00:37Z,https://model.dflop.top/models/pixverse-c1
+pixverse-v6,PixVerse V6 视频,pixverse,video,,0,,,,,,,0.467333,,,,,,2026-03-31,2026-12-16T04:00:37Z,https://model.dflop.top/models/pixverse-v6
+pixverse-v6-max,PixVerse V6 Max 视频,pixverse,video,,0,,,,,,,0.584167,,,,,,2026-10-22,2026-12-16T04:00:37Z,https://model.dflop.top/models/pixverse-v6-max
 happywan,HappyWan 视频生成,alibaba,video,,0,,,,,,,1.2,,,,,,2026-12-07,2026-12-15T10:07:51Z,https://model.dflop.top/models/happywan
 happywan-lite,HappyWan 视频生成 Lite,alibaba,video,,0,,,,,,,1.2,,,,,,2026-12-09,2026-12-15T10:07:51Z,https://model.dflop.top/models/happywan-lite
 happywan-prime,HappyWan 视频生成 Prime,alibaba,video,,0,,,,,,,1.8,,,,,,2026-12-07,2026-12-15T10:07:51Z,https://model.dflop.top/models/happywan-prime
@@ -146,6 +150,10 @@ tvod-vidu-video-q3-turbo,Vidu Q3 Turbo,shengshu,video,,0,,,,,,,0.37744,,,,0.8,,2
 suno-v6,Suno V6 (最新),suno,audio,,0,,,,,,,,,,,,,2026-11-12,2026-12-15T10:07:51Z,https://model.dflop.top/models/suno-v6
 suno-v6-mini,Suno V6 Mini,suno,audio,,0,,,,,,,,,,,,,2026-11-12,2026-12-15T10:07:51Z,https://model.dflop.top/models/suno-v6-mini
 suno-v6-wild,Suno V6 Wild,suno,audio,,0,,,,,,,,,,,,,2026-11-12,2026-12-15T10:07:51Z,https://model.dflop.top/models/suno-v6-wild
+hy4,混元 Hy4,tencent,text,1000000,64000,6,18,0.3,0.890208,2.670623,,,,,,,Image input; Tool calling; Thinking mode; JSON mode,2026-11-04,2026-12-16T04:00:37Z,https://model.dflop.top/models/hy4
+hy4-flash,混元 Hy4 Flash,tencent,text,1000000,64000,0.5,2,0.02,0.074184,0.296736,,,,,,,Image input; Tool calling; Thinking mode; JSON mode,2026-11-16,2026-12-16T04:00:37Z,https://model.dflop.top/models/hy4-flash
+jev-1.13.0,Jev 1.13,typesafe,decision,64000,0,,,,,,,,,,,,Image input,,2026-12-16T09:20:18Z,https://model.dflop.top/models/jev-1.13.0
+jev-1.14.0,Jev 1.14,typesafe,decision,64000,0,,,,,,,,,,,,Image input,2026-10-14,2026-12-16T09:20:18Z,https://model.dflop.top/models/jev-1.14.0
 grok-4.5,Grok 4.5,xai,text,500000,131072,4.044,12.132,0.6066,0.6,1.8,,,,13.48,40.44,0.3,Image input; Video input; Tool calling; Thinking mode; JSON mode,2026-07-09,2026-12-15T10:07:51Z,https://model.dflop.top/models/grok-4.5
 grok-4.6,Grok 4.6,xai,text,500000,131072,4.044,12.132,1.011,0.6,1.8,,,,13.48,40.44,0.3,Image input; Video input; Tool calling; Thinking mode; JSON mode,2026-08-12,2026-12-15T10:07:51Z,https://model.dflop.top/models/grok-4.6
 grok-4.7,Grok 4.7,xai,text,500000,131072,4.044,12.132,1.011,0.6,1.8,,,,13.48,40.44,0.3,Image input; Video input; Tool calling; Thinking mode; JSON mode,2026-09-21,2026-12-15T10:07:51Z,https://model.dflop.top/models/grok-4.7

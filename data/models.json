@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-15T20:00:34Z",
+  "updated_at": "2026-12-16T09:20:18Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 157,
+  "count": 165,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -4046,6 +4046,43 @@
       "promotion_factor": null
     },
     {
+      "id": "MiniMax-M3.1-Flash",
+      "name": "MiniMax M3.1 Flash",
+      "vendor": "minimax",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 131072,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": "2026-10-19",
+      "updated_at": "2026-12-16T04:00:37Z",
+      "url": "https://model.dflop.top/models/MiniMax-M3.1-Flash",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 60,
+          "cny": 1,
+          "usd": 0.148368
+        },
+        "output_per_1m_tokens": {
+          "credits": 240,
+          "cny": 4,
+          "usd": 0.593472
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 6,
+          "cny": 0.1,
+          "usd": 0.014837
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "MiniMax-M4",
       "name": "MiniMax M4",
       "vendor": "minimax",
@@ -4755,6 +4792,72 @@
       "promotion_factor": null
     },
     {
+      "id": "pixverse-c1",
+      "name": "PixVerse C1 视频",
+      "vendor": "pixverse",
+      "category": "video",
+      "category_label": "视频生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-04-07",
+      "updated_at": "2026-12-16T04:00:37Z",
+      "url": "https://model.dflop.top/models/pixverse-c1",
+      "price": {
+        "per_video_second": {
+          "credits": 30.37,
+          "cny": 0.506167,
+          "usd": 0.075099
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "pixverse-v6",
+      "name": "PixVerse V6 视频",
+      "vendor": "pixverse",
+      "category": "video",
+      "category_label": "视频生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-03-31",
+      "updated_at": "2026-12-16T04:00:37Z",
+      "url": "https://model.dflop.top/models/pixverse-v6",
+      "price": {
+        "per_video_second": {
+          "credits": 28.04,
+          "cny": 0.467333,
+          "usd": 0.069337
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "pixverse-v6-max",
+      "name": "PixVerse V6 Max 视频",
+      "vendor": "pixverse",
+      "category": "video",
+      "category_label": "视频生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-10-22",
+      "updated_at": "2026-12-16T04:00:37Z",
+      "url": "https://model.dflop.top/models/pixverse-v6-max",
+      "price": {
+        "per_video_second": {
+          "credits": 35.05,
+          "cny": 0.584167,
+          "usd": 0.086672
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "happywan",
       "name": "HappyWan 视频生成",
       "vendor": "alibaba",
@@ -5286,6 +5389,116 @@
       "released_at": "2026-11-12",
       "updated_at": "2026-12-15T10:07:51Z",
       "url": "https://model.dflop.top/models/suno-v6-wild",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "hy4",
+      "name": "混元 Hy4",
+      "vendor": "tencent",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": "2026-11-04",
+      "updated_at": "2026-12-16T04:00:37Z",
+      "url": "https://model.dflop.top/models/hy4",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 360,
+          "cny": 6,
+          "usd": 0.890208
+        },
+        "output_per_1m_tokens": {
+          "credits": 1080,
+          "cny": 18,
+          "usd": 2.670623
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 18,
+          "cny": 0.3,
+          "usd": 0.04451
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "hy4-flash",
+      "name": "混元 Hy4 Flash",
+      "vendor": "tencent",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": "2026-11-16",
+      "updated_at": "2026-12-16T04:00:37Z",
+      "url": "https://model.dflop.top/models/hy4-flash",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 30,
+          "cny": 0.5,
+          "usd": 0.074184
+        },
+        "output_per_1m_tokens": {
+          "credits": 120,
+          "cny": 2,
+          "usd": 0.296736
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 1.2,
+          "cny": 0.02,
+          "usd": 0.002967
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "jev-1.13.0",
+      "name": "Jev 1.13",
+      "vendor": "typesafe",
+      "category": "decision",
+      "category_label": "结构化判断",
+      "context_window": 64000,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image input"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-16T09:20:18Z",
+      "url": "https://model.dflop.top/models/jev-1.13.0",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "jev-1.14.0",
+      "name": "Jev 1.14",
+      "vendor": "typesafe",
+      "category": "decision",
+      "category_label": "结构化判断",
+      "context_window": 64000,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image input"
+      ],
+      "released_at": "2026-10-14",
+      "updated_at": "2026-12-16T09:20:18Z",
+      "url": "https://model.dflop.top/models/jev-1.14.0",
       "price": {},
       "list_price": null,
       "promotion_factor": null

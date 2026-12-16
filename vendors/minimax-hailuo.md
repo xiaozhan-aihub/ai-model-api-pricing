@@ -1,18 +1,19 @@
 # MiniMax 海螺 API 价格与调用：MiniMax 对话、海螺 H3 视频
 
-> MiniMax (Hailuo) API pricing on XiaoZhan AIhub: 9 models (MiniMax chat and Hailuo H3 video). Updated 2026-12-15.
+> MiniMax (Hailuo) API pricing on XiaoZhan AIhub: 10 models (MiniMax chat and Hailuo H3 video). Updated 2026-12-16.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 MiniMax 海螺 模型共 9 个（对话大模型 2 个，视频生成 7 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 MiniMax 海螺 模型共 10 个（对话大模型 3 个，视频生成 7 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-15 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/minimax)
+数据更新于 2026-12-16 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/minimax)
 
 ## 模型一览
 
 | 模型 | 调用 ID | 类别 | 现价 | 上下文 | 折扣 |
 |---|---|---|---|---|---|
 | [MiniMax M2.7](#MiniMax-M2.7) | `MiniMax-M2.7` | 对话大模型 | 输入 ¥2.022 / 输出 ¥10.11 每百万 token | 200K | — |
+| [MiniMax M3.1 Flash](#MiniMax-M3.1-Flash) | `MiniMax-M3.1-Flash` | 对话大模型 | 输入 ¥1 / 输出 ¥4 每百万 token | 1M | — |
 | [MiniMax M4](#MiniMax-M4) | `MiniMax-M4` | 对话大模型 | 输入 ¥5 / 输出 ¥20 每百万 token | 1M | — |
 | [海螺 H3](#minimax-h3) | `minimax-h3` | 视频生成 | ¥0.8 / 秒 | — | — |
 | [海螺 H3 Max](#minimax-h3-max) | `minimax-h3-max` | 视频生成 | ¥0.5 / 秒 | — | — |
@@ -44,6 +45,27 @@ MiniMax M2.7,200K 上下文。
 - 模型页：[model.dflop.top/models/MiniMax-M2.7](https://model.dflop.top/models/MiniMax-M2.7) · [English](https://model.dflop.top/en/models/MiniMax-M2.7) · [Markdown](https://model.dflop.top/models/MiniMax-M2.7.md)
 
 > MiniMax M2.7. 200K context.
+
+<a id="MiniMax-M3.1-Flash"></a>
+
+### MiniMax M3.1 Flash
+
+调用 ID `MiniMax-M3.1-Flash` · 对话大模型 · 上架 2026-10-19
+
+MiniMax M3.1 Flash,1M 上下文,支持思考、图片输入、工具调用与 JSON 输出,按 MiniMax 开放平台官方价计费。OpenAI Chat 协议;不支持联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 60 积分 ≈ ¥1 ≈ $0.1484 |
+| 输出 · 每百万 token | 240 积分 ≈ ¥4 ≈ $0.5935 |
+| 缓存命中输入 · 每百万 token | 6 积分 ≈ ¥0.1 ≈ $0.01484 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions`
+- 模型页：[model.dflop.top/models/MiniMax-M3.1-Flash](https://model.dflop.top/models/MiniMax-M3.1-Flash) · [English](https://model.dflop.top/en/models/MiniMax-M3.1-Flash) · [Markdown](https://model.dflop.top/models/MiniMax-M3.1-Flash.md)
+
+> MiniMax M3.1 Flash: 1M context, 128K default output, thinking, image input, function calling and JSON output, billed at the MiniMax Open Platform list price. OpenAI Chat only; no web search.
 
 <a id="MiniMax-M4"></a>
 
@@ -276,7 +298,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-9 MiniMax (Hailuo) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (MiniMax chat and Hailuo H3 video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; video models as asynchronous tasks (`/v1/videos/generations`).
+10 MiniMax (Hailuo) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (MiniMax chat and Hailuo H3 video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 
