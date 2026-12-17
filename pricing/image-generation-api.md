@@ -1,12 +1,12 @@
 # AI 生图 API 价格对比：GPT-Image、Seedream、Nano Banana、可灵、Qwen Image、Grok Imagine（30 个模型）
 
-> Image generation API pricing comparison: 30 models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image, Grok Imagine) through one API. Updated 2026-12-16.
+> Image generation API pricing comparison: 30 models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image, Grok Imagine) through one API. Updated 2026-12-17.
 
 [小战AIhub](https://model.dflop.top) 上全部 30 个图像生成模型的 API 价格，按每张价格从低到高排列。文生图和图生图（参考图改图）都走 OpenAI Images 形状的接口 `POST /v1/images/generations`，按张计费。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-16 · [全部类别](../README.md) · [`models.json`](../data/models.json)
+数据更新于 2026-12-17 · [全部类别](../README.md) · [`models.json`](../data/models.json)
 
 ## 价格表（每张从低到高）
 

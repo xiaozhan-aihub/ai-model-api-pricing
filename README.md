@@ -4,7 +4,7 @@
 
 Prices, context windows and capabilities of all 165 AI models callable through [XiaoZhan AIhub](https://model.dflop.top/en): chat models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok), image models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image), video models (Seedance, Veo, Kling, Vidu, Hailuo, Wan) and Suno music. Synced from the platform every day; open data under CC BY 4.0. [English](#english)
 
-共 165 个模型：对话大模型 83 个，图像生成 30 个，视频生成 45 个，音乐与语音 5 个；数据更新于 2026-12-16（UTC）。
+共 165 个模型：对话大模型 83 个，图像生成 30 个，视频生成 45 个，音乐与语音 5 个；数据更新于 2026-12-17（UTC）。
 
 - 按类别：[大模型 API 价格对比](pricing/llm-api.md) · [AI 生图 API 价格对比](pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](pricing/video-generation-api.md) · [AI 音乐生成与语音合成 API](pricing/music-and-speech-api.md)
 - 按厂商：[OpenAI](vendors/openai.md) · [Anthropic Claude](vendors/anthropic-claude.md) · [Google](vendors/google-gemini-veo-nano-banana.md) · [DeepSeek 深度求索](vendors/deepseek.md) · [月之暗面 Kimi](vendors/moonshot-kimi.md) · [智谱 GLM](vendors/zhipu-glm.md) · [阿里巴巴 通义](vendors/alibaba-qwen-wan.md) · [xAI Grok](vendors/xai-grok.md) · [MiniMax 海螺](vendors/minimax-hailuo.md) · [字节跳动 豆包](vendors/bytedance-seedance-seedream.md) · [快手 可灵](vendors/kuaishou-kling.md) · [生数科技 Vidu](vendors/shengshu-vidu.md) · [Suno](vendors/suno-music.md) · [ERNIE](vendors/ernie.md) · [腾讯混元](vendors/tencent-hunyuan.md) · [小战AIhub 自有能力](vendors/xiaozhan-platform.md) · [midjourney](vendors/midjourney.md) · [pixverse](vendors/pixverse.md) · [typesafe](vendors/typesafe.md)
