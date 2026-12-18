@@ -1,8 +1,8 @@
-# 大模型 API 价格对比：GPT、Claude、Gemini、DeepSeek、Kimi、GLM、Qwen、Grok（83 个模型）
+# 大模型 API 价格对比：GPT、Claude、Gemini、DeepSeek、Kimi、GLM、Qwen、Grok（84 个模型）
 
-> LLM API pricing comparison: 83 models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok) through one API. Updated 2026-12-17.
+> LLM API pricing comparison: 84 models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok) through one API. Updated 2026-12-17.
 
-[小战AIhub](https://model.dflop.top) 上全部 83 个对话大模型的 API 价格，按输入价从低到高排列，来自 OpenAI、Anthropic Claude、Google、DeepSeek 深度求索、月之暗面 Kimi、智谱 GLM、阿里巴巴 通义、xAI Grok、MiniMax 海螺、ERNIE、腾讯混元、小战AIhub 自有能力。一把 `sk-gpushare-` 密钥，OpenAI SDK 改个 `base_url` 就能调用下表任一模型。
+[小战AIhub](https://model.dflop.top) 上全部 84 个对话大模型的 API 价格，按输入价从低到高排列，来自 OpenAI、Anthropic Claude、Google、DeepSeek 深度求索、月之暗面 Kimi、智谱 GLM、阿里巴巴 通义、xAI Grok、MiniMax 海螺、ERNIE、腾讯混元、小战AIhub 自有能力。一把 `sk-gpushare-` 密钥，OpenAI SDK 改个 `base_url` 就能调用下表任一模型。
 
 价格是实际扣费的现价（含限时折扣），单位是每百万 token。平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
@@ -92,9 +92,10 @@
 | 78 | [Claude Fable 5.1](../vendors/anthropic-claude.md#claude-fable-5-1) | `claude-fable-5-1` | Anthropic Claude | 1M | ¥40.44 | ¥202.2 | $6 | $30 | 6 折 |
 | 79 | [Claude Fable 5.2-coding](../vendors/anthropic-claude.md#claude-fable-5-2-coding) | `claude-fable-5-2-coding` | Anthropic Claude | 1M | ¥53.92 | ¥269.6 | $8 | $40 | — |
 | 80 | [GPT-6.2 Astra-bd](../vendors/openai.md#gpt-6.2-astra-bd) | `gpt-6.2-astra-bd` | OpenAI | 1.05M | ¥53.92 | ¥269.6 | $8 | $40 | — |
-| 81 | [Claude Fable 5-coding](../vendors/anthropic-claude.md#claude-fable-5-coding) | `claude-fable-5-coding` | Anthropic Claude | 200K | ¥67.4 | ¥337 | $10 | $50 | — |
-| 82 | [Claude Fable 5.1-coding](../vendors/anthropic-claude.md#claude-fable-5-1-coding) | `claude-fable-5-1-coding` | Anthropic Claude | 1M | ¥67.4 | ¥337 | $10 | $50 | — |
-| 83 | [GPT-6 Astra-bd](../vendors/openai.md#gpt-6-astra-bd) | `gpt-6-astra-bd` | OpenAI | 1.05M | ¥67.4 | ¥337 | $10 | $50 | — |
+| 81 | [GPT-6.3 Astra-bd](../vendors/openai.md#gpt-6.3-astra-bd) | `gpt-6.3-astra-bd` | OpenAI | 1.05M | ¥53.92 | ¥269.6 | $8 | $40 | — |
+| 82 | [Claude Fable 5-coding](../vendors/anthropic-claude.md#claude-fable-5-coding) | `claude-fable-5-coding` | Anthropic Claude | 200K | ¥67.4 | ¥337 | $10 | $50 | — |
+| 83 | [Claude Fable 5.1-coding](../vendors/anthropic-claude.md#claude-fable-5-1-coding) | `claude-fable-5-1-coding` | Anthropic Claude | 1M | ¥67.4 | ¥337 | $10 | $50 | — |
+| 84 | [GPT-6 Astra-bd](../vendors/openai.md#gpt-6-astra-bd) | `gpt-6-astra-bd` | OpenAI | 1.05M | ¥67.4 | ¥337 | $10 | $50 | — |
 
 缓存命中的输入另有更低的价格，见各模型的厂商页。
 
@@ -124,6 +125,7 @@
 | [GPT-6.2 Sol](../vendors/openai.md#gpt-6.2-sol) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | OpenAI / Responses |
 | [GPT-6.2 Sol-bd](../vendors/openai.md#gpt-6.2-sol-bd) | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | OpenAI / Responses |
 | [GPT-6.3 Astra](../vendors/openai.md#gpt-6.3-astra) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — | OpenAI / Responses |
+| [GPT-6.3 Astra-bd](../vendors/openai.md#gpt-6.3-astra-bd) | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | OpenAI / Responses |
 | [Claude Fable 5](../vendors/anthropic-claude.md#claude-fable-5) | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | OpenAI / Anthropic |
 | [Claude Fable 5-coding](../vendors/anthropic-claude.md#claude-fable-5-coding) | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | OpenAI / Anthropic |
 | [Claude Fable 5.1](../vendors/anthropic-claude.md#claude-fable-5-1) | ✓ | ✓ | ✓ | ✓ | ✓ | — | — | OpenAI / Anthropic |
@@ -246,15 +248,15 @@ print(resp.text)
 
 **哪个对话模型最便宜？** 按输入价，这份目录里最便宜的三个：[GPT-6 Luna](../vendors/openai.md#gpt-6-luna)，输入 ¥0.2022、输出 ¥1.011 / 百万 token；[Claude Haiku 5.5](../vendors/anthropic-claude.md#claude-haiku-5-5)，输入 ¥0.4044、输出 ¥2.022 / 百万 token；[Codex Auto Review](../vendors/openai.md#codex-auto-review)，输入 ¥0.4044、输出 ¥2.426 / 百万 token。
 
-**哪个模型上下文最长？** [Gemini 3.1 Pro](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-pro-low)，2M token；1M 及以上的共 66 个。
+**哪个模型上下文最长？** [Gemini 3.1 Pro](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-pro-low)，2M token；1M 及以上的共 67 个。
 
-**能用 Anthropic SDK 或 Gemini SDK 调用吗？** 能。Anthropic Messages 接口可调 33 个模型，Gemini 原生接口可调 7 个，OpenAI Responses 接口 39 个，OpenAI Chat Completions 接口全部 83 个。逐个模型见上面的「能力对照」，说明见 [兼容矩阵](https://model.dflop.top/docs/reference/compatibility-matrix)。
+**能用 Anthropic SDK 或 Gemini SDK 调用吗？** 能。Anthropic Messages 接口可调 33 个模型，Gemini 原生接口可调 7 个，OpenAI Responses 接口 40 个，OpenAI Chat Completions 接口全部 84 个。逐个模型见上面的「能力对照」，说明见 [兼容矩阵](https://model.dflop.top/docs/reference/compatibility-matrix)。
 
 **价格多久更新？** 每天同步一次，实时价格见模型页。
 
 ## English
 
-API prices of all 83 chat models on [XiaoZhan AIhub](https://model.dflop.top/en/models), sorted by input price per million tokens, with the price charged now (promotions included) in CNY and USD. Every model is reachable through the OpenAI-compatible endpoint `https://api.dflop.top/v1/chat/completions`; 33 also through the Anthropic Messages API and 7 through the Gemini API. The cheapest by input price: GPT-6 Luna, Claude Haiku 5.5 and Codex Auto Review. Longest context: Gemini 3.1 Pro (2M tokens).
+API prices of all 84 chat models on [XiaoZhan AIhub](https://model.dflop.top/en/models), sorted by input price per million tokens, with the price charged now (promotions included) in CNY and USD. Every model is reachable through the OpenAI-compatible endpoint `https://api.dflop.top/v1/chat/completions`; 33 also through the Anthropic Messages API and 7 through the Gemini API. The cheapest by input price: GPT-6 Luna, Claude Haiku 5.5 and Codex Auto Review. Longest context: Gemini 3.1 Pro (2M tokens).
 
 ---
 

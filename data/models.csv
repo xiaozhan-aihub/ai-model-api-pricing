@@ -21,6 +21,7 @@ gpt-6.2-astra-bd,GPT-6.2 Astra-bd,openai,text,1050000,128000,53.92,269.6,2.696,8
 gpt-6.2-sol,GPT-6.2 Sol,openai,text,1050000,128000,4.044,20.22,0.2022,0.6,3,0.3,,,13.48,67.4,0.3,Image input; Tool calling; Thinking mode; Web search; JSON mode; Image generation,2026-11-17,2026-12-15T10:07:51Z,https://model.dflop.top/models/gpt-6.2-sol
 gpt-6.2-sol-bd,GPT-6.2 Sol-bd,openai,text,1050000,128000,13.48,67.4,0.674,2,10,,,,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode,2026-11-24,2026-12-15T10:07:51Z,https://model.dflop.top/models/gpt-6.2-sol-bd
 gpt-6.3-astra,GPT-6.3 Astra,openai,text,1050000,128000,16.176,80.88,0.8088,2.4,12,0.3,,,53.92,269.6,0.3,Image input; Tool calling; Thinking mode; Web search; JSON mode; Image generation,2026-12-11,2026-12-15T10:07:51Z,https://model.dflop.top/models/gpt-6.3-astra
+gpt-6.3-astra-bd,GPT-6.3 Astra-bd,openai,text,1050000,128000,53.92,269.6,2.696,8,40,,,,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode,2026-12-17,2026-12-17T11:00:22Z,https://model.dflop.top/models/gpt-6.3-astra-bd
 gpt-image-2-bd,GPT-Image 2-bd,openai,image,,0,,,,,,1.137712,,,,,,Image generation,2026-10-26,2026-12-15T10:07:51Z,https://model.dflop.top/models/gpt-image-2-bd
 gpt-image-2.5-flare,GPT-Image 2.5 Flare,openai,image,,0,,,,,,0.3,,,,,,Image generation,2026-09-08,2026-12-15T10:07:51Z,https://model.dflop.top/models/gpt-image-2.5-flare
 gpt-image-2.5-flare-bd,GPT-Image 2.5 Flare-bd,openai,image,,0,,,,,,1.137712,,,,,,Image generation,2026-10-26,2026-12-15T10:07:51Z,https://model.dflop.top/models/gpt-image-2.5-flare-bd

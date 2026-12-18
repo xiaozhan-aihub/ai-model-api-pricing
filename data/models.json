@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-17T08:17:27Z",
+  "updated_at": "2026-12-17T11:00:22Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 165,
+  "count": 166,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -1165,6 +1165,44 @@
         }
       },
       "promotion_factor": 0.3
+    },
+    {
+      "id": "gpt-6.3-astra-bd",
+      "name": "GPT-6.3 Astra-bd",
+      "vendor": "openai",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1050000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-12-17",
+      "updated_at": "2026-12-17T11:00:22Z",
+      "url": "https://model.dflop.top/models/gpt-6.3-astra-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 3235.2,
+          "cny": 53.92,
+          "usd": 8
+        },
+        "output_per_1m_tokens": {
+          "credits": 16176,
+          "cny": 269.6,
+          "usd": 40
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 161.76,
+          "cny": 2.696,
+          "usd": 0.4
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
     },
     {
       "id": "gpt-image-2-bd",
