@@ -18,7 +18,7 @@
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 166,
+  "count": 154,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -1505,120 +1505,6 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-fable-5-1-coding",
-      "name": "Claude Fable 5.1-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 64000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-fable-5-1-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 4044,
-          "cny": 67.4,
-          "usd": 10
-        },
-        "output_per_1m_tokens": {
-          "credits": 20220,
-          "cny": 337,
-          "usd": 50
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 101.1,
-          "cny": 1.685,
-          "usd": 0.25
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "claude-fable-5-2-coding",
-      "name": "Claude Fable 5.2-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 64000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-fable-5-2-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 3235.2,
-          "cny": 53.92,
-          "usd": 8
-        },
-        "output_per_1m_tokens": {
-          "credits": 16176,
-          "cny": 269.6,
-          "usd": 40
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 80.88,
-          "cny": 1.348,
-          "usd": 0.2
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "claude-fable-5-coding",
-      "name": "Claude Fable 5-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 200000,
-      "max_output_tokens": 64000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-fable-5-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 4044,
-          "cny": 67.4,
-          "usd": 10
-        },
-        "output_per_1m_tokens": {
-          "credits": 20220,
-          "cny": 337,
-          "usd": 50
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 404.4,
-          "cny": 6.74,
-          "usd": 1
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
       "id": "claude-haiku-4-5-20251001",
       "name": "Claude Haiku 4.5",
       "vendor": "anthropic",
@@ -1671,44 +1557,6 @@
         }
       },
       "promotion_factor": 0.6
-    },
-    {
-      "id": "claude-haiku-4-5-20251001-coding",
-      "name": "Claude Haiku 4.5-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 200000,
-      "max_output_tokens": 64000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-haiku-4-5-20251001-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 404.4,
-          "cny": 6.74,
-          "usd": 1
-        },
-        "output_per_1m_tokens": {
-          "credits": 2022,
-          "cny": 33.7,
-          "usd": 5
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 40.44,
-          "cny": 0.674,
-          "usd": 0.1
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
     },
     {
       "id": "claude-haiku-5-5",
@@ -1872,44 +1720,6 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-opus-4-6-coding",
-      "name": "Claude Opus 4.6-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 128000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-opus-4-6-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 2022,
-          "cny": 33.7,
-          "usd": 5
-        },
-        "output_per_1m_tokens": {
-          "credits": 10110,
-          "cny": 168.5,
-          "usd": 25
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 202.2,
-          "cny": 3.37,
-          "usd": 0.5
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
       "id": "claude-opus-4-7",
       "name": "Claude Opus 4.7",
       "vendor": "anthropic",
@@ -1964,44 +1774,6 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-opus-4-7-coding",
-      "name": "Claude Opus 4.7-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 128000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-opus-4-7-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 2022,
-          "cny": 33.7,
-          "usd": 5
-        },
-        "output_per_1m_tokens": {
-          "credits": 10110,
-          "cny": 168.5,
-          "usd": 25
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 202.2,
-          "cny": 3.37,
-          "usd": 0.5
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
       "id": "claude-opus-4-8",
       "name": "Claude Opus 4.8",
       "vendor": "anthropic",
@@ -2054,44 +1826,6 @@
         }
       },
       "promotion_factor": 0.6
-    },
-    {
-      "id": "claude-opus-4-8-coding",
-      "name": "Claude Opus 4.8-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 128000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-opus-4-8-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 2022,
-          "cny": 33.7,
-          "usd": 5
-        },
-        "output_per_1m_tokens": {
-          "credits": 10110,
-          "cny": 168.5,
-          "usd": 25
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 202.2,
-          "cny": 3.37,
-          "usd": 0.5
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
     },
     {
       "id": "claude-opus-5",
@@ -2202,82 +1936,6 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-opus-5-5-coding",
-      "name": "Claude Opus 5.5-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 128000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-opus-5-5-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 1617.6,
-          "cny": 26.96,
-          "usd": 4
-        },
-        "output_per_1m_tokens": {
-          "credits": 8088,
-          "cny": 134.8,
-          "usd": 20
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 80.88,
-          "cny": 1.348,
-          "usd": 0.2
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "claude-opus-5-coding",
-      "name": "Claude Opus 5-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 128000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-opus-5-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 2022,
-          "cny": 33.7,
-          "usd": 5
-        },
-        "output_per_1m_tokens": {
-          "credits": 10110,
-          "cny": 168.5,
-          "usd": 25
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 202.2,
-          "cny": 3.37,
-          "usd": 0.5
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
       "id": "claude-sonnet-4-5-20250929",
       "name": "Claude Sonnet 4.5",
       "vendor": "anthropic",
@@ -2386,44 +2044,6 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-sonnet-4-6-coding",
-      "name": "Claude Sonnet 4.6-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 64000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-sonnet-4-6-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 1213.2,
-          "cny": 20.22,
-          "usd": 3
-        },
-        "output_per_1m_tokens": {
-          "credits": 6066,
-          "cny": 101.1,
-          "usd": 15
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 121.32,
-          "cny": 2.022,
-          "usd": 0.3
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
       "id": "claude-sonnet-5",
       "name": "Claude Sonnet 5",
       "vendor": "anthropic",
@@ -2510,82 +2130,6 @@
           "credits": 5.58072,
           "cny": 0.093012,
           "usd": 0.0138
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "claude-sonnet-5-5-coding",
-      "name": "Claude Sonnet 5.5-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 128000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-sonnet-5-5-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 808.8,
-          "cny": 13.48,
-          "usd": 2
-        },
-        "output_per_1m_tokens": {
-          "credits": 4044,
-          "cny": 67.4,
-          "usd": 10
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 40.44,
-          "cny": 0.674,
-          "usd": 0.1
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "claude-sonnet-5-coding",
-      "name": "Claude Sonnet 5-coding",
-      "vendor": "anthropic",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 128000,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "Web search",
-        "JSON mode"
-      ],
-      "released_at": null,
-      "updated_at": "2026-12-15T10:07:51Z",
-      "url": "https://model.dflop.top/models/claude-sonnet-5-coding",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 808.8,
-          "cny": 13.48,
-          "usd": 2
-        },
-        "output_per_1m_tokens": {
-          "credits": 4044,
-          "cny": 67.4,
-          "usd": 10
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 80.88,
-          "cny": 1.348,
-          "usd": 0.2
         }
       },
       "list_price": null,
