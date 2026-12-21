@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-17T11:00:22Z",
+  "updated_at": "2026-12-21T08:30:08Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 154,
+  "count": 187,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -1505,6 +1505,117 @@
       "promotion_factor": 0.6
     },
     {
+      "id": "claude-fable-5-1-bd",
+      "name": "Claude Fable 5.1-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-fable-5-1-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 4044,
+          "cny": 67.4,
+          "usd": 10
+        },
+        "output_per_1m_tokens": {
+          "credits": 20220,
+          "cny": 337,
+          "usd": 50
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 101.1,
+          "cny": 1.685,
+          "usd": 0.25
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-fable-5-2-bd",
+      "name": "Claude Fable 5.2-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-fable-5-2-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 3235.2,
+          "cny": 53.92,
+          "usd": 8
+        },
+        "output_per_1m_tokens": {
+          "credits": 16176,
+          "cny": 269.6,
+          "usd": 40
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 80.88,
+          "cny": 1.348,
+          "usd": 0.2
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-fable-5-bd",
+      "name": "Claude Fable 5-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 200000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-fable-5-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 4044,
+          "cny": 67.4,
+          "usd": 10
+        },
+        "output_per_1m_tokens": {
+          "credits": 20220,
+          "cny": 337,
+          "usd": 50
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 404.4,
+          "cny": 6.74,
+          "usd": 1
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "claude-haiku-4-5-20251001",
       "name": "Claude Haiku 4.5",
       "vendor": "anthropic",
@@ -1559,6 +1670,43 @@
       "promotion_factor": 0.6
     },
     {
+      "id": "claude-haiku-4-5-20251001-bd",
+      "name": "Claude Haiku 4.5-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 200000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-haiku-4-5-20251001-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 404.4,
+          "cny": 6.74,
+          "usd": 1
+        },
+        "output_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 40.44,
+          "cny": 0.674,
+          "usd": 0.1
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "claude-haiku-5-5",
       "name": "Claude Haiku 5.5",
       "vendor": "anthropic",
@@ -1610,6 +1758,43 @@
         }
       },
       "promotion_factor": 0.6
+    },
+    {
+      "id": "claude-haiku-5-5-bd",
+      "name": "Claude Haiku 5.5-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-haiku-5-5-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 40.44,
+          "cny": 0.674,
+          "usd": 0.1
+        },
+        "output_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 4.044,
+          "cny": 0.0674,
+          "usd": 0.01
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
     },
     {
       "id": "claude-opus-4-5-20251101",
@@ -1666,6 +1851,43 @@
       "promotion_factor": 0.6
     },
     {
+      "id": "claude-opus-4-5-20251101-bd",
+      "name": "Claude Opus 4.5-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 200000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-5-20251101-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "output_per_1m_tokens": {
+          "credits": 10110,
+          "cny": 168.5,
+          "usd": 25
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "claude-opus-4-6",
       "name": "Claude Opus 4.6",
       "vendor": "anthropic",
@@ -1718,6 +1940,43 @@
         }
       },
       "promotion_factor": 0.6
+    },
+    {
+      "id": "claude-opus-4-6-bd",
+      "name": "Claude Opus 4.6-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-6-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "output_per_1m_tokens": {
+          "credits": 10110,
+          "cny": 168.5,
+          "usd": 25
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
     },
     {
       "id": "claude-opus-4-7",
@@ -1774,6 +2033,43 @@
       "promotion_factor": 0.6
     },
     {
+      "id": "claude-opus-4-7-bd",
+      "name": "Claude Opus 4.7-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-7-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "output_per_1m_tokens": {
+          "credits": 10110,
+          "cny": 168.5,
+          "usd": 25
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "claude-opus-4-8",
       "name": "Claude Opus 4.8",
       "vendor": "anthropic",
@@ -1826,6 +2122,43 @@
         }
       },
       "promotion_factor": 0.6
+    },
+    {
+      "id": "claude-opus-4-8-bd",
+      "name": "Claude Opus 4.8-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-8-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "output_per_1m_tokens": {
+          "credits": 10110,
+          "cny": 168.5,
+          "usd": 25
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
     },
     {
       "id": "claude-opus-5",
@@ -1936,6 +2269,80 @@
       "promotion_factor": 0.6
     },
     {
+      "id": "claude-opus-5-5-bd",
+      "name": "Claude Opus 5.5-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-opus-5-5-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 1617.6,
+          "cny": 26.96,
+          "usd": 4
+        },
+        "output_per_1m_tokens": {
+          "credits": 8088,
+          "cny": 134.8,
+          "usd": 20
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 80.88,
+          "cny": 1.348,
+          "usd": 0.2
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-opus-5-bd",
+      "name": "Claude Opus 5-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-opus-5-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "output_per_1m_tokens": {
+          "credits": 10110,
+          "cny": 168.5,
+          "usd": 25
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "claude-sonnet-4-5-20250929",
       "name": "Claude Sonnet 4.5",
       "vendor": "anthropic",
@@ -2044,6 +2451,43 @@
       "promotion_factor": 0.6
     },
     {
+      "id": "claude-sonnet-4-6-bd",
+      "name": "Claude Sonnet 4.6-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-sonnet-4-6-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 1213.2,
+          "cny": 20.22,
+          "usd": 3
+        },
+        "output_per_1m_tokens": {
+          "credits": 6066,
+          "cny": 101.1,
+          "usd": 15
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 121.32,
+          "cny": 2.022,
+          "usd": 0.3
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "claude-sonnet-5",
       "name": "Claude Sonnet 5",
       "vendor": "anthropic",
@@ -2130,6 +2574,80 @@
           "credits": 5.58072,
           "cny": 0.093012,
           "usd": 0.0138
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-sonnet-5-5-bd",
+      "name": "Claude Sonnet 5.5-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-sonnet-5-5-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 808.8,
+          "cny": 13.48,
+          "usd": 2
+        },
+        "output_per_1m_tokens": {
+          "credits": 4044,
+          "cny": 67.4,
+          "usd": 10
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 40.44,
+          "cny": 0.674,
+          "usd": 0.1
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-sonnet-5-bd",
+      "name": "Claude Sonnet 5-bd",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/claude-sonnet-5-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 808.8,
+          "cny": 13.48,
+          "usd": 2
+        },
+        "output_per_1m_tokens": {
+          "credits": 4044,
+          "cny": 67.4,
+          "usd": 10
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 80.88,
+          "cny": 1.348,
+          "usd": 0.2
         }
       },
       "list_price": null,
@@ -2737,6 +3255,315 @@
       "promotion_factor": 0.7
     },
     {
+      "id": "gemini-2.5-flash-bd",
+      "name": "Gemini 2.5 Flash-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2025-06-17",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-2.5-flash-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 121.32,
+          "cny": 2.022,
+          "usd": 0.3
+        },
+        "output_per_1m_tokens": {
+          "credits": 1011,
+          "cny": 16.85,
+          "usd": 2.5
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 12.132,
+          "cny": 0.2022,
+          "usd": 0.03
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-2.5-flash-image-bd",
+      "name": "Gemini 2.5 Flash Image-bd",
+      "vendor": "google",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": 65536,
+      "max_output_tokens": 32768,
+      "capabilities": [
+        "Image input",
+        "Image generation"
+      ],
+      "released_at": "2025-08-26",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-2.5-flash-image-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 121.32,
+          "cny": 2.022,
+          "usd": 0.3
+        },
+        "output_per_1m_tokens": {
+          "credits": 1011,
+          "cny": 16.85,
+          "usd": 2.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-2.5-flash-lite-bd",
+      "name": "Gemini 2.5 Flash-Lite-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2025-07-22",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-2.5-flash-lite-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 40.44,
+          "cny": 0.674,
+          "usd": 0.1
+        },
+        "output_per_1m_tokens": {
+          "credits": 161.76,
+          "cny": 2.696,
+          "usd": 0.4
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 4.044,
+          "cny": 0.0674,
+          "usd": 0.01
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-2.5-pro-bd",
+      "name": "Gemini 2.5 Pro-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2025-06-17",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-2.5-pro-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 505.5,
+          "cny": 8.425,
+          "usd": 1.25
+        },
+        "output_per_1m_tokens": {
+          "credits": 4044,
+          "cny": 67.4,
+          "usd": 10
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 50.55,
+          "cny": 0.8425,
+          "usd": 0.125
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-3-flash-preview-bd",
+      "name": "Gemini 3 Flash Preview-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2025-11-01",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3-flash-preview-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        },
+        "output_per_1m_tokens": {
+          "credits": 1213.2,
+          "cny": 20.22,
+          "usd": 3
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 20.22,
+          "cny": 0.337,
+          "usd": 0.05
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-3-pro-image-bd",
+      "name": "Gemini 3 Pro Image-bd",
+      "vendor": "google",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": 65536,
+      "max_output_tokens": 32768,
+      "capabilities": [
+        "Image input",
+        "Image generation"
+      ],
+      "released_at": "2025-11-20",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3-pro-image-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 808.8,
+          "cny": 13.48,
+          "usd": 2
+        },
+        "output_per_1m_tokens": {
+          "credits": 4852.8,
+          "cny": 80.88,
+          "usd": 12
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-3.1-flash-image-bd",
+      "name": "Gemini 3.1 Flash Image-bd",
+      "vendor": "google",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": 131072,
+      "max_output_tokens": 32768,
+      "capabilities": [
+        "Image input",
+        "Image generation"
+      ],
+      "released_at": "2025-11-01",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3.1-flash-image-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        },
+        "output_per_1m_tokens": {
+          "credits": 1213.2,
+          "cny": 20.22,
+          "usd": 3
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-3.1-flash-lite-bd",
+      "name": "Gemini 3.1 Flash-Lite-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-02-01",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3.1-flash-lite-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 101.1,
+          "cny": 1.685,
+          "usd": 0.25
+        },
+        "output_per_1m_tokens": {
+          "credits": 606.6,
+          "cny": 10.11,
+          "usd": 1.5
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 10.11,
+          "cny": 0.1685,
+          "usd": 0.025
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-3.1-flash-lite-image-bd",
+      "name": "Gemini 3.1 Flash-Lite Image-bd",
+      "vendor": "google",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": 65536,
+      "max_output_tokens": 4096,
+      "capabilities": [
+        "Image input",
+        "Image generation"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3.1-flash-lite-image-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 101.1,
+          "cny": 1.685,
+          "usd": 0.25
+        },
+        "output_per_1m_tokens": {
+          "credits": 606.6,
+          "cny": 10.11,
+          "usd": 1.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "gemini-3.1-pro-low",
       "name": "Gemini 3.1 Pro",
       "vendor": "google",
@@ -2791,6 +3618,196 @@
       "promotion_factor": 0.5
     },
     {
+      "id": "gemini-3.1-pro-preview-bd",
+      "name": "Gemini 3.1 Pro Preview-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-02-01",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3.1-pro-preview-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 808.8,
+          "cny": 13.48,
+          "usd": 2
+        },
+        "output_per_1m_tokens": {
+          "credits": 4852.8,
+          "cny": 80.88,
+          "usd": 12
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 80.88,
+          "cny": 1.348,
+          "usd": 0.2
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-3.5-flash-bd",
+      "name": "Gemini 3.5 Flash-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-05-19",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3.5-flash-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 606.6,
+          "cny": 10.11,
+          "usd": 1.5
+        },
+        "output_per_1m_tokens": {
+          "credits": 3639.6,
+          "cny": 60.66,
+          "usd": 9
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 60.66,
+          "cny": 1.011,
+          "usd": 0.15
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-3.5-flash-lite-bd",
+      "name": "Gemini 3.5 Flash-Lite-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-07-21",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3.5-flash-lite-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 121.32,
+          "cny": 2.022,
+          "usd": 0.3
+        },
+        "output_per_1m_tokens": {
+          "credits": 1011,
+          "cny": 16.85,
+          "usd": 2.5
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 12.132,
+          "cny": 0.2022,
+          "usd": 0.03
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-3.6-flash-bd",
+      "name": "Gemini 3.6 Flash-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-07-21",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3.6-flash-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 303.3,
+          "cny": 5.055,
+          "usd": 0.75
+        },
+        "output_per_1m_tokens": {
+          "credits": 1516.5,
+          "cny": 25.275,
+          "usd": 3.75
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 30.33,
+          "cny": 0.5055,
+          "usd": 0.075
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-3.7-flash-bd",
+      "name": "Gemini 3.7 Flash-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-08-13",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3.7-flash-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 303.3,
+          "cny": 5.055,
+          "usd": 0.75
+        },
+        "output_per_1m_tokens": {
+          "credits": 1516.5,
+          "cny": 25.275,
+          "usd": 3.75
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 30.33,
+          "cny": 0.5055,
+          "usd": 0.075
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "gemini-3.8-flash",
       "name": "Gemini 3.8 Flash",
       "vendor": "google",
@@ -2842,6 +3859,44 @@
         }
       },
       "promotion_factor": 0.5
+    },
+    {
+      "id": "gemini-3.8-flash-bd",
+      "name": "Gemini 3.8 Flash-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-09-02",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-3.8-flash-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 303.3,
+          "cny": 5.055,
+          "usd": 0.75
+        },
+        "output_per_1m_tokens": {
+          "credits": 1516.5,
+          "cny": 25.275,
+          "usd": 3.75
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 30.33,
+          "cny": 0.5055,
+          "usd": 0.075
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
     },
     {
       "id": "gemini-3.8-flash-nx",
@@ -2932,6 +3987,44 @@
         }
       },
       "promotion_factor": 0.5
+    },
+    {
+      "id": "gemini-4-argon-bd",
+      "name": "Gemini 4 Argon-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-10-13",
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-4-argon-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 1617.6,
+          "cny": 26.96,
+          "usd": 4
+        },
+        "output_per_1m_tokens": {
+          "credits": 8088,
+          "cny": 134.8,
+          "usd": 20
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 80.88,
+          "cny": 1.348,
+          "usd": 0.2
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
     },
     {
       "id": "gemini-4-carbon",
@@ -3040,6 +4133,44 @@
       "promotion_factor": 0.5
     },
     {
+      "id": "gemini-4-hydrogen-bd",
+      "name": "Gemini 4 Hydrogen-bd",
+      "vendor": "google",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-4-hydrogen-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 606.6,
+          "cny": 10.11,
+          "usd": 1.5
+        },
+        "output_per_1m_tokens": {
+          "credits": 3033,
+          "cny": 50.55,
+          "usd": 7.5
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 30.33,
+          "cny": 0.5055,
+          "usd": 0.075
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "gemini-4-neon",
       "name": "Gemini 4 Neon",
       "vendor": "google",
@@ -3091,6 +4222,66 @@
         }
       },
       "promotion_factor": 0.5
+    },
+    {
+      "id": "gemini-nano-banana-2.1-bd",
+      "name": "Gemini Nano Banana 2.1-bd",
+      "vendor": "google",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": 131072,
+      "max_output_tokens": 32768,
+      "capabilities": [
+        "Image input",
+        "Image generation"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-nano-banana-2.1-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 606.6,
+          "cny": 10.11,
+          "usd": 1.5
+        },
+        "output_per_1m_tokens": {
+          "credits": 3033,
+          "cny": 50.55,
+          "usd": 7.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gemini-nano-banana-3-bd",
+      "name": "Gemini Nano Banana 3-bd",
+      "vendor": "google",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": 131072,
+      "max_output_tokens": 65536,
+      "capabilities": [
+        "Image input",
+        "Image generation"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-21T08:30:08Z",
+      "url": "https://model.dflop.top/models/gemini-nano-banana-3-bd",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 606.6,
+          "cny": 10.11,
+          "usd": 1.5
+        },
+        "output_per_1m_tokens": {
+          "credits": 3033,
+          "cny": 50.55,
+          "usd": 7.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
     },
     {
       "id": "nano-banana",

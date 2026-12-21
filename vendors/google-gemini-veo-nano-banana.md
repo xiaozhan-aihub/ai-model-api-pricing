@@ -1,24 +1,43 @@
 # Google API 价格与调用：Gemini 对话、Nano Banana 生图、Veo 视频
 
-> Google API pricing on XiaoZhan AIhub: 17 models (Gemini, Nano Banana image and Veo video). Updated 2026-12-17.
+> Google API pricing on XiaoZhan AIhub: 36 models (Gemini, Nano Banana image and Veo video). Updated 2026-12-21.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 Google 模型共 17 个（对话大模型 7 个，图像生成 7 个，视频生成 3 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 Google 模型共 36 个（对话大模型 20 个，图像生成 13 个，视频生成 3 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-17 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/google)
+数据更新于 2026-12-21 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/google)
 
 ## 模型一览
 
 | 模型 | 调用 ID | 类别 | 现价 | 上下文 | 折扣 |
 |---|---|---|---|---|---|
+| [Gemini 2.5 Flash-bd](#gemini-2.5-flash-bd) | `gemini-2.5-flash-bd` | 对话大模型 | 输入 ¥2.022 / 输出 ¥16.85 每百万 token | 1M | — |
+| [Gemini 2.5 Flash-Lite-bd](#gemini-2.5-flash-lite-bd) | `gemini-2.5-flash-lite-bd` | 对话大模型 | 输入 ¥0.674 / 输出 ¥2.696 每百万 token | 1M | — |
+| [Gemini 2.5 Pro-bd](#gemini-2.5-pro-bd) | `gemini-2.5-pro-bd` | 对话大模型 | 输入 ¥8.425 / 输出 ¥67.4 每百万 token | 1M | — |
+| [Gemini 3 Flash Preview-bd](#gemini-3-flash-preview-bd) | `gemini-3-flash-preview-bd` | 对话大模型 | 输入 ¥3.37 / 输出 ¥20.22 每百万 token | 1M | — |
+| [Gemini 3.1 Flash-Lite-bd](#gemini-3.1-flash-lite-bd) | `gemini-3.1-flash-lite-bd` | 对话大模型 | 输入 ¥1.685 / 输出 ¥10.11 每百万 token | 1M | — |
 | [Gemini 3.1 Pro](#gemini-3.1-pro-low) | `gemini-3.1-pro-low` | 对话大模型 | 输入 ¥6.74 / 输出 ¥40.44 每百万 token | 2M | 5 折 |
+| [Gemini 3.1 Pro Preview-bd](#gemini-3.1-pro-preview-bd) | `gemini-3.1-pro-preview-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥80.88 每百万 token | 1M | — |
+| [Gemini 3.5 Flash-bd](#gemini-3.5-flash-bd) | `gemini-3.5-flash-bd` | 对话大模型 | 输入 ¥10.11 / 输出 ¥60.66 每百万 token | 1M | — |
+| [Gemini 3.5 Flash-Lite-bd](#gemini-3.5-flash-lite-bd) | `gemini-3.5-flash-lite-bd` | 对话大模型 | 输入 ¥2.022 / 输出 ¥16.85 每百万 token | 1M | — |
+| [Gemini 3.6 Flash-bd](#gemini-3.6-flash-bd) | `gemini-3.6-flash-bd` | 对话大模型 | 输入 ¥5.055 / 输出 ¥25.27 每百万 token | 1M | — |
+| [Gemini 3.7 Flash-bd](#gemini-3.7-flash-bd) | `gemini-3.7-flash-bd` | 对话大模型 | 输入 ¥5.055 / 输出 ¥25.27 每百万 token | 1M | — |
 | [Gemini 3.8 Flash](#gemini-3.8-flash) | `gemini-3.8-flash` | 对话大模型 | 输入 ¥2.527 / 输出 ¥12.64 每百万 token | 1M | 5 折 |
+| [Gemini 3.8 Flash-bd](#gemini-3.8-flash-bd) | `gemini-3.8-flash-bd` | 对话大模型 | 输入 ¥5.055 / 输出 ¥25.27 每百万 token | 1M | — |
 | [Gemini 3.8 Flash-nx](#gemini-3.8-flash-nx) | `gemini-3.8-flash-nx` | 对话大模型 | 输入 ¥5.055 / 输出 ¥25.27 每百万 token | 1M | — |
 | [Gemini 4 Argon](#gemini-4-argon) | `gemini-4-argon` | 对话大模型 | 输入 ¥6.74 / 输出 ¥33.7 每百万 token | 1M | 5 折 |
+| [Gemini 4 Argon-bd](#gemini-4-argon-bd) | `gemini-4-argon-bd` | 对话大模型 | 输入 ¥26.96 / 输出 ¥134.8 每百万 token | 1M | — |
 | [Gemini 4 Carbon](#gemini-4-carbon) | `gemini-4-carbon` | 对话大模型 | 输入 ¥6.74 / 输出 ¥33.7 每百万 token | 1M | 5 折 |
 | [Gemini 4 Hydrogen](#gemini-4-hydrogen) | `gemini-4-hydrogen` | 对话大模型 | 输入 ¥5.055 / 输出 ¥25.27 每百万 token | 1M | 5 折 |
+| [Gemini 4 Hydrogen-bd](#gemini-4-hydrogen-bd) | `gemini-4-hydrogen-bd` | 对话大模型 | 输入 ¥10.11 / 输出 ¥50.55 每百万 token | 1M | — |
 | [Gemini 4 Neon](#gemini-4-neon) | `gemini-4-neon` | 对话大模型 | 输入 ¥10.11 / 输出 ¥50.55 每百万 token | 1M | 5 折 |
+| [Gemini 2.5 Flash Image-bd](#gemini-2.5-flash-image-bd) | `gemini-2.5-flash-image-bd` | 图像生成 | 价格见模型页 | — | — |
+| [Gemini 3 Pro Image-bd](#gemini-3-pro-image-bd) | `gemini-3-pro-image-bd` | 图像生成 | 价格见模型页 | — | — |
+| [Gemini 3.1 Flash Image-bd](#gemini-3.1-flash-image-bd) | `gemini-3.1-flash-image-bd` | 图像生成 | 价格见模型页 | — | — |
+| [Gemini 3.1 Flash-Lite Image-bd](#gemini-3.1-flash-lite-image-bd) | `gemini-3.1-flash-lite-image-bd` | 图像生成 | 价格见模型页 | — | — |
+| [Gemini Nano Banana 2.1-bd](#gemini-nano-banana-2.1-bd) | `gemini-nano-banana-2.1-bd` | 图像生成 | 价格见模型页 | — | — |
+| [Gemini Nano Banana 3-bd](#gemini-nano-banana-3-bd) | `gemini-nano-banana-3-bd` | 图像生成 | 价格见模型页 | — | — |
 | [Nano Banana](#nano-banana) | `nano-banana` | 图像生成 | ¥0.3 / 张 | — | — |
 | [Nano Banana 2](#nano-banana-2) | `nano-banana-2` | 图像生成 | ¥0.3 / 张 | — | — |
 | [Nano Banana 2-bd4K](#nano-banana-2-bd4k) | `nano-banana-2-bd4k` | 图像生成 | ¥1.35 / 张 | — | — |
@@ -31,6 +50,111 @@
 | [Veo 3.1 Lite](#tvod-veo-3.1-lite) | `tvod-veo-3.1-lite` | 视频生成 | ¥0.5392 / 秒 | — | — |
 
 ## 各模型详情
+
+<a id="gemini-2.5-flash-bd"></a>
+
+### Gemini 2.5 Flash-bd
+
+调用 ID `gemini-2.5-flash-bd` · 对话大模型 · 上架 2025-06-17
+
+Google Gemini 2.5 Flash(bd 线路),1M 上下文,高性价比多模态思考模型,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 121.32 积分 ≈ ¥2.022 ≈ $0.3 |
+| 输出 · 每百万 token | 1011 积分 ≈ ¥16.85 ≈ $2.5 |
+| 缓存命中输入 · 每百万 token | 12.13 积分 ≈ ¥0.2022 ≈ $0.03 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-2.5-flash-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-2.5-flash-bd](https://model.dflop.top/models/gemini-2.5-flash-bd) · [English](https://model.dflop.top/en/models/gemini-2.5-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-2.5-flash-bd.md)
+
+> Google Gemini 2.5 Flash (bd line). 1M context, cost-efficient multimodal thinking model with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+
+<a id="gemini-2.5-flash-lite-bd"></a>
+
+### Gemini 2.5 Flash-Lite-bd
+
+调用 ID `gemini-2.5-flash-lite-bd` · 对话大模型 · 上架 2025-07-22
+
+Google Gemini 2.5 Flash-Lite(bd 线路),1M 上下文,轻量极速档,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 40.44 积分 ≈ ¥0.674 ≈ $0.1 |
+| 输出 · 每百万 token | 161.76 积分 ≈ ¥2.696 ≈ $0.4 |
+| 缓存命中输入 · 每百万 token | 4.044 积分 ≈ ¥0.0674 ≈ $0.01 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-2.5-flash-lite-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-2.5-flash-lite-bd](https://model.dflop.top/models/gemini-2.5-flash-lite-bd) · [English](https://model.dflop.top/en/models/gemini-2.5-flash-lite-bd) · [Markdown](https://model.dflop.top/models/gemini-2.5-flash-lite-bd.md)
+
+> Google Gemini 2.5 Flash-Lite (bd line). 1M context, lightweight high-speed tier with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+
+<a id="gemini-2.5-pro-bd"></a>
+
+### Gemini 2.5 Pro-bd
+
+调用 ID `gemini-2.5-pro-bd` · 对话大模型 · 上架 2025-06-17
+
+Google Gemini 2.5 Pro(bd 线路),1M 上下文,经典 Pro 推理档,支持 Google 搜索、工具调用、读图与结构化输出;输入超过 20 万 token 按长上下文档计费,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 505.5 积分 ≈ ¥8.425 ≈ $1.25 |
+| 输出 · 每百万 token | 4044 积分 ≈ ¥67.4 ≈ $10 |
+| 缓存命中输入 · 每百万 token | 50.55 积分 ≈ ¥0.8425 ≈ $0.125 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-2.5-pro-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-2.5-pro-bd](https://model.dflop.top/models/gemini-2.5-pro-bd) · [English](https://model.dflop.top/en/models/gemini-2.5-pro-bd) · [Markdown](https://model.dflop.top/models/gemini-2.5-pro-bd.md)
+
+> Google Gemini 2.5 Pro (bd line). 1M context, classic Pro reasoning tier with Google Search, tool calling, vision and structured output; prompts over 200K tokens use the long-context tier. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+
+<a id="gemini-3-flash-preview-bd"></a>
+
+### Gemini 3 Flash Preview-bd
+
+调用 ID `gemini-3-flash-preview-bd` · 对话大模型 · 上架 2025-11-01
+
+Google Gemini 3 Flash Preview(bd 线路),1M 上下文,Gemini 3 代高速思考模型,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
+| 输出 · 每百万 token | 1213.2 积分 ≈ ¥20.22 ≈ $3 |
+| 缓存命中输入 · 每百万 token | 20.22 积分 ≈ ¥0.337 ≈ $0.05 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3-flash-preview-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-3-flash-preview-bd](https://model.dflop.top/models/gemini-3-flash-preview-bd) · [English](https://model.dflop.top/en/models/gemini-3-flash-preview-bd) · [Markdown](https://model.dflop.top/models/gemini-3-flash-preview-bd.md)
+
+> Google Gemini 3 Flash Preview (bd line). 1M context, fast Gemini 3 thinking model with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+
+<a id="gemini-3.1-flash-lite-bd"></a>
+
+### Gemini 3.1 Flash-Lite-bd
+
+调用 ID `gemini-3.1-flash-lite-bd` · 对话大模型 · 上架 2026-02-01
+
+Google Gemini 3.1 Flash-Lite(bd 线路),1M 上下文,轻量高速档,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 101.1 积分 ≈ ¥1.685 ≈ $0.25 |
+| 输出 · 每百万 token | 606.6 积分 ≈ ¥10.11 ≈ $1.5 |
+| 缓存命中输入 · 每百万 token | 10.11 积分 ≈ ¥0.1685 ≈ $0.025 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.1-flash-lite-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-3.1-flash-lite-bd](https://model.dflop.top/models/gemini-3.1-flash-lite-bd) · [English](https://model.dflop.top/en/models/gemini-3.1-flash-lite-bd) · [Markdown](https://model.dflop.top/models/gemini-3.1-flash-lite-bd.md)
+
+> Google Gemini 3.1 Flash-Lite (bd line). 1M context, lightweight high-speed tier with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-3.1-pro-low"></a>
 
@@ -55,6 +179,111 @@ Google Gemini 3.1 Pro,2M 超长上下文,旗舰推理 + 多模态。以 OpenAI �
 
 > Google Gemini 3.1 Pro. 2M context, flagship reasoning and multimodal. Served over the OpenAI-compatible protocol.
 
+<a id="gemini-3.1-pro-preview-bd"></a>
+
+### Gemini 3.1 Pro Preview-bd
+
+调用 ID `gemini-3.1-pro-preview-bd` · 对话大模型 · 上架 2026-02-01
+
+Google Gemini 3.1 Pro Preview(bd 线路),1M 上下文,Gemini 3.1 旗舰推理档,支持 Google 搜索、工具调用、读图与结构化输出;输入超过 20 万 token 按长上下文档计费,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 808.8 积分 ≈ ¥13.48 ≈ $2 |
+| 输出 · 每百万 token | 4852.8 积分 ≈ ¥80.88 ≈ $12 |
+| 缓存命中输入 · 每百万 token | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.1-pro-preview-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-3.1-pro-preview-bd](https://model.dflop.top/models/gemini-3.1-pro-preview-bd) · [English](https://model.dflop.top/en/models/gemini-3.1-pro-preview-bd) · [Markdown](https://model.dflop.top/models/gemini-3.1-pro-preview-bd.md)
+
+> Google Gemini 3.1 Pro Preview (bd line). 1M context, Gemini 3.1 Pro reasoning tier with Google Search, tool calling, vision and structured output; prompts over 200K tokens use the long-context tier. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+
+<a id="gemini-3.5-flash-bd"></a>
+
+### Gemini 3.5 Flash-bd
+
+调用 ID `gemini-3.5-flash-bd` · 对话大模型 · 上架 2026-05-19
+
+Google Gemini 3.5 Flash(bd 线路),1M 上下文,Gemini 3.5 Flash 多模态推理模型,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 606.6 积分 ≈ ¥10.11 ≈ $1.5 |
+| 输出 · 每百万 token | 3639.6 积分 ≈ ¥60.66 ≈ $9 |
+| 缓存命中输入 · 每百万 token | 60.66 积分 ≈ ¥1.011 ≈ $0.15 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.5-flash-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-3.5-flash-bd](https://model.dflop.top/models/gemini-3.5-flash-bd) · [English](https://model.dflop.top/en/models/gemini-3.5-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-3.5-flash-bd.md)
+
+> Google Gemini 3.5 Flash (bd line). 1M context, Gemini 3.5 Flash multimodal reasoning model with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+
+<a id="gemini-3.5-flash-lite-bd"></a>
+
+### Gemini 3.5 Flash-Lite-bd
+
+调用 ID `gemini-3.5-flash-lite-bd` · 对话大模型 · 上架 2026-07-21
+
+Google Gemini 3.5 Flash-Lite(bd 线路),1M 上下文,3.5 代高吞吐轻量档,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 121.32 积分 ≈ ¥2.022 ≈ $0.3 |
+| 输出 · 每百万 token | 1011 积分 ≈ ¥16.85 ≈ $2.5 |
+| 缓存命中输入 · 每百万 token | 12.13 积分 ≈ ¥0.2022 ≈ $0.03 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.5-flash-lite-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-3.5-flash-lite-bd](https://model.dflop.top/models/gemini-3.5-flash-lite-bd) · [English](https://model.dflop.top/en/models/gemini-3.5-flash-lite-bd) · [Markdown](https://model.dflop.top/models/gemini-3.5-flash-lite-bd.md)
+
+> Google Gemini 3.5 Flash-Lite (bd line). 1M context, high-throughput Gemini 3.5 Lite tier with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+
+<a id="gemini-3.6-flash-bd"></a>
+
+### Gemini 3.6 Flash-bd
+
+调用 ID `gemini-3.6-flash-bd` · 对话大模型 · 上架 2026-07-21
+
+Google Gemini 3.6 Flash(bd 线路),1M 上下文,Gemini 3.6 Flash 思考模型,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 303.3 积分 ≈ ¥5.055 ≈ $0.75 |
+| 输出 · 每百万 token | 1516.5 积分 ≈ ¥25.27 ≈ $3.75 |
+| 缓存命中输入 · 每百万 token | 30.33 积分 ≈ ¥0.5055 ≈ $0.075 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.6-flash-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-3.6-flash-bd](https://model.dflop.top/models/gemini-3.6-flash-bd) · [English](https://model.dflop.top/en/models/gemini-3.6-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-3.6-flash-bd.md)
+
+> Google Gemini 3.6 Flash (bd line). 1M context, Gemini 3.6 Flash thinking model with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+
+<a id="gemini-3.7-flash-bd"></a>
+
+### Gemini 3.7 Flash-bd
+
+调用 ID `gemini-3.7-flash-bd` · 对话大模型 · 上架 2026-08-13
+
+Google Gemini 3.7 Flash(bd 线路),1M 上下文,面向编码与智能体多步执行的 Gemini 3.7 Flash,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 303.3 积分 ≈ ¥5.055 ≈ $0.75 |
+| 输出 · 每百万 token | 1516.5 积分 ≈ ¥25.27 ≈ $3.75 |
+| 缓存命中输入 · 每百万 token | 30.33 积分 ≈ ¥0.5055 ≈ $0.075 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.7-flash-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-3.7-flash-bd](https://model.dflop.top/models/gemini-3.7-flash-bd) · [English](https://model.dflop.top/en/models/gemini-3.7-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-3.7-flash-bd.md)
+
+> Google Gemini 3.7 Flash (bd line). 1M context, Gemini 3.7 Flash for coding and multi-step agents with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+
 <a id="gemini-3.8-flash"></a>
 
 ### Gemini 3.8 Flash
@@ -77,6 +306,27 @@ Google Gemini 3.8 Flash,1M 上下文,当前最强的 Flash 档,面向长程编�
 - 模型页：[model.dflop.top/models/gemini-3.8-flash](https://model.dflop.top/models/gemini-3.8-flash) · [English](https://model.dflop.top/en/models/gemini-3.8-flash) · [Markdown](https://model.dflop.top/models/gemini-3.8-flash.md)
 
 > Google Gemini 3.8 Flash. 1M context, the strongest Flash tier to date, for long-horizon coding and autonomous agents, thinking on by default. OpenAI-compatible and native Gemini protocols.
+
+<a id="gemini-3.8-flash-bd"></a>
+
+### Gemini 3.8 Flash-bd
+
+调用 ID `gemini-3.8-flash-bd` · 对话大模型 · 上架 2026-09-02
+
+Google Gemini 3.8 Flash(bd 线路),1M 上下文,当前最强的 Flash 档,面向长程编码与自主智能体,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 303.3 积分 ≈ ¥5.055 ≈ $0.75 |
+| 输出 · 每百万 token | 1516.5 积分 ≈ ¥25.27 ≈ $3.75 |
+| 缓存命中输入 · 每百万 token | 30.33 积分 ≈ ¥0.5055 ≈ $0.075 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.8-flash-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-3.8-flash-bd](https://model.dflop.top/models/gemini-3.8-flash-bd) · [English](https://model.dflop.top/en/models/gemini-3.8-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-3.8-flash-bd.md)
+
+> Google Gemini 3.8 Flash (bd line). 1M context, the strongest Flash tier for long-horizon coding and autonomous agents with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-3.8-flash-nx"></a>
 
@@ -121,6 +371,27 @@ Google Gemini 4 Argon,1M 上下文,Gemini 4 代旗舰推理模型,面向复杂�
 - 模型页：[model.dflop.top/models/gemini-4-argon](https://model.dflop.top/models/gemini-4-argon) · [English](https://model.dflop.top/en/models/gemini-4-argon) · [Markdown](https://model.dflop.top/models/gemini-4-argon.md)
 
 > Google Gemini 4 Argon. 1M context, the Gemini 4 flagship reasoning model for complex coding, agents, maths and science; thinking levels low, medium (default) and high. OpenAI-compatible and native Gemini protocols.
+
+<a id="gemini-4-argon-bd"></a>
+
+### Gemini 4 Argon-bd
+
+调用 ID `gemini-4-argon-bd` · 对话大模型 · 上架 2026-10-13
+
+Google Gemini 4 Argon(bd 线路),1M 上下文,Gemini 4 代旗舰推理模型,面向复杂编码、智能体、数学与科学任务,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 1617.6 积分 ≈ ¥26.96 ≈ $4 |
+| 输出 · 每百万 token | 8088 积分 ≈ ¥134.8 ≈ $20 |
+| 缓存命中输入 · 每百万 token | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-4-argon-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-4-argon-bd](https://model.dflop.top/models/gemini-4-argon-bd) · [English](https://model.dflop.top/en/models/gemini-4-argon-bd) · [Markdown](https://model.dflop.top/models/gemini-4-argon-bd.md)
+
+> Google Gemini 4 Argon (bd line). 1M context, Gemini 4 flagship reasoning model for complex coding, agents, maths and science with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-4-carbon"></a>
 
@@ -168,6 +439,27 @@ Google Gemini 4 Hydrogen,1M 上下文,Gemini 4 代里单价最低的一档,支�
 
 > Google Gemini 4 Hydrogen. 1M context, the lowest-priced Gemini 4 tier, with function calling, image input and responseSchema structured output; thinking levels low and high. OpenAI-compatible and native Gemini protocols; no web search.
 
+<a id="gemini-4-hydrogen-bd"></a>
+
+### Gemini 4 Hydrogen-bd
+
+调用 ID `gemini-4-hydrogen-bd` · 对话大模型
+
+Google Gemini 4 Hydrogen(bd 线路),1M 上下文,Gemini 4 代高性价比档,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 606.6 积分 ≈ ¥10.11 ≈ $1.5 |
+| 输出 · 每百万 token | 3033 积分 ≈ ¥50.55 ≈ $7.5 |
+| 缓存命中输入 · 每百万 token | 30.33 积分 ≈ ¥0.5055 ≈ $0.075 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-4-hydrogen-bd:generateContent`
+- 模型页：[model.dflop.top/models/gemini-4-hydrogen-bd](https://model.dflop.top/models/gemini-4-hydrogen-bd) · [English](https://model.dflop.top/en/models/gemini-4-hydrogen-bd) · [Markdown](https://model.dflop.top/models/gemini-4-hydrogen-bd.md)
+
+> Google Gemini 4 Hydrogen (bd line). 1M context, the lowest-priced Gemini 4 tier with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+
 <a id="gemini-4-neon"></a>
 
 ### Gemini 4 Neon
@@ -190,6 +482,108 @@ Google Gemini 4 Neon,1M 上下文,Gemini 4 代模型,支持函数调用、图片
 - 模型页：[model.dflop.top/models/gemini-4-neon](https://model.dflop.top/models/gemini-4-neon) · [English](https://model.dflop.top/en/models/gemini-4-neon) · [Markdown](https://model.dflop.top/models/gemini-4-neon.md)
 
 > Google Gemini 4 Neon. 1M context, a Gemini 4 model with function calling, image input and responseSchema structured output; thinking levels low and high. OpenAI-compatible and native Gemini protocols; no web search.
+
+<a id="gemini-2.5-flash-image-bd"></a>
+
+### Gemini 2.5 Flash Image-bd
+
+调用 ID `gemini-2.5-flash-image-bd` · 图像生成 · 上架 2025-08-26
+
+Google Gemini 2.5 Flash Image(Nano Banana,bd 线路),文生图 / 参考图改图。按 Google 官方 token 价计费:输入、文本与思考输出、图片输出分开计(单张约 1290 图片 token),不参与限时折扣。通过 Gemini 原生 generateContent 或 OpenAI 兼容 /v1/chat/completions(图片在 message.images)调用。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 121.32 积分 ≈ ¥2.022 ≈ $0.3 |
+| 输出 · 每百万 token | 1011 积分 ≈ ¥16.85 ≈ $2.5 |
+
+- 模型页：[model.dflop.top/models/gemini-2.5-flash-image-bd](https://model.dflop.top/models/gemini-2.5-flash-image-bd) · [English](https://model.dflop.top/en/models/gemini-2.5-flash-image-bd) · [Markdown](https://model.dflop.top/models/gemini-2.5-flash-image-bd.md)
+
+> Google Gemini 2.5 Flash Image (Nano Banana, bd line): text-to-image and reference-image editing. Billed at Google's official token prices with no promotion, counting input, text and thinking output, and image output separately (about 1,290 image tokens per image). Call via native Gemini generateContent or OpenAI-compatible /v1/chat/completions (images in message.images).
+
+<a id="gemini-3-pro-image-bd"></a>
+
+### Gemini 3 Pro Image-bd
+
+调用 ID `gemini-3-pro-image-bd` · 图像生成 · 上架 2025-11-20
+
+Google Gemini 3 Pro Image(Nano Banana Pro,bd 线路),文生图 / 参考图改图。按 Google 官方 token 价计费:输入、文本与思考输出、图片输出分开计(1K/2K 一张约 1120 图片 token,4K 约 2000),不参与限时折扣。通过 Gemini 原生 generateContent 或 OpenAI 兼容 /v1/chat/completions(图片在 message.images)调用。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 808.8 积分 ≈ ¥13.48 ≈ $2 |
+| 输出 · 每百万 token | 4852.8 积分 ≈ ¥80.88 ≈ $12 |
+
+- 模型页：[model.dflop.top/models/gemini-3-pro-image-bd](https://model.dflop.top/models/gemini-3-pro-image-bd) · [English](https://model.dflop.top/en/models/gemini-3-pro-image-bd) · [Markdown](https://model.dflop.top/models/gemini-3-pro-image-bd.md)
+
+> Google Gemini 3 Pro Image (Nano Banana Pro, bd line): text-to-image and reference-image editing. Billed at Google's official token prices with no promotion, counting input, text and thinking output, and image output separately (about 1,120 image tokens at 1K/2K and 2,000 at 4K). Call via native Gemini generateContent or OpenAI-compatible /v1/chat/completions (images in message.images).
+
+<a id="gemini-3.1-flash-image-bd"></a>
+
+### Gemini 3.1 Flash Image-bd
+
+调用 ID `gemini-3.1-flash-image-bd` · 图像生成 · 上架 2025-11-01
+
+Google Gemini 3.1 Flash Image(Nano Banana 2,bd 线路),文生图 / 参考图改图。按 Google 官方 token 价计费:输入、文本与思考输出、图片输出分开计(1K 约 1120 图片 token,2K 约 1680,4K 约 2520),不参与限时折扣。通过 Gemini 原生 generateContent 或 OpenAI 兼容 /v1/chat/completions(图片在 message.images)调用。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
+| 输出 · 每百万 token | 1213.2 积分 ≈ ¥20.22 ≈ $3 |
+
+- 模型页：[model.dflop.top/models/gemini-3.1-flash-image-bd](https://model.dflop.top/models/gemini-3.1-flash-image-bd) · [English](https://model.dflop.top/en/models/gemini-3.1-flash-image-bd) · [Markdown](https://model.dflop.top/models/gemini-3.1-flash-image-bd.md)
+
+> Google Gemini 3.1 Flash Image (Nano Banana 2, bd line): text-to-image and reference-image editing. Billed at Google's official token prices with no promotion, counting input, text and thinking output, and image output separately (about 1,120 image tokens at 1K, 1,680 at 2K and 2,520 at 4K). Call via native Gemini generateContent or OpenAI-compatible /v1/chat/completions (images in message.images).
+
+<a id="gemini-3.1-flash-lite-image-bd"></a>
+
+### Gemini 3.1 Flash-Lite Image-bd
+
+调用 ID `gemini-3.1-flash-lite-image-bd` · 图像生成
+
+Google Gemini 3.1 Flash-Lite Image(Nano Banana 2 Lite,bd 线路),文生图 / 参考图改图。按 Google 官方 token 价计费:输入、文本与思考输出、图片输出分开计(1K 一张约 1120 图片 token),不参与限时折扣。通过 Gemini 原生 generateContent 或 OpenAI 兼容 /v1/chat/completions(图片在 message.images)调用。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 101.1 积分 ≈ ¥1.685 ≈ $0.25 |
+| 输出 · 每百万 token | 606.6 积分 ≈ ¥10.11 ≈ $1.5 |
+
+- 模型页：[model.dflop.top/models/gemini-3.1-flash-lite-image-bd](https://model.dflop.top/models/gemini-3.1-flash-lite-image-bd) · [English](https://model.dflop.top/en/models/gemini-3.1-flash-lite-image-bd) · [Markdown](https://model.dflop.top/models/gemini-3.1-flash-lite-image-bd.md)
+
+> Google Gemini 3.1 Flash-Lite Image (Nano Banana 2 Lite, bd line): text-to-image and reference-image editing. Billed at Google's official token prices with no promotion, counting input, text and thinking output, and image output separately (about 1,120 image tokens at 1K). Call via native Gemini generateContent or OpenAI-compatible /v1/chat/completions (images in message.images).
+
+<a id="gemini-nano-banana-2.1-bd"></a>
+
+### Gemini Nano Banana 2.1-bd
+
+调用 ID `gemini-nano-banana-2.1-bd` · 图像生成
+
+Google Gemini Nano Banana 2.1(Nano Banana 2.1,bd 线路),文生图 / 参考图改图。按 Google 官方 token 价计费:输入、文本与思考输出、图片输出分开计(1K 约 1120 图片 token,支持 1K / 2K / 4K),不参与限时折扣。通过 Gemini 原生 generateContent 或 OpenAI 兼容 /v1/chat/completions(图片在 message.images)调用。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 606.6 积分 ≈ ¥10.11 ≈ $1.5 |
+| 输出 · 每百万 token | 3033 积分 ≈ ¥50.55 ≈ $7.5 |
+
+- 模型页：[model.dflop.top/models/gemini-nano-banana-2.1-bd](https://model.dflop.top/models/gemini-nano-banana-2.1-bd) · [English](https://model.dflop.top/en/models/gemini-nano-banana-2.1-bd) · [Markdown](https://model.dflop.top/models/gemini-nano-banana-2.1-bd.md)
+
+> Google Gemini Nano Banana 2.1 (Nano Banana 2.1, bd line): text-to-image and reference-image editing. Billed at Google's official token prices with no promotion, counting input, text and thinking output, and image output separately (about 1,120 image tokens at 1K, supporting 1K / 2K / 4K). Call via native Gemini generateContent or OpenAI-compatible /v1/chat/completions (images in message.images).
+
+<a id="gemini-nano-banana-3-bd"></a>
+
+### Gemini Nano Banana 3-bd
+
+调用 ID `gemini-nano-banana-3-bd` · 图像生成
+
+Google Gemini Nano Banana 3(Nano Banana 3,bd 线路),文生图 / 参考图改图。按 Google 官方 token 价计费:输入、文本与思考输出、图片输出分开计(1K 约 1120 图片 token,支持 1K / 2K / 4K / 8K),不参与限时折扣。通过 Gemini 原生 generateContent 或 OpenAI 兼容 /v1/chat/completions(图片在 message.images)调用。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 606.6 积分 ≈ ¥10.11 ≈ $1.5 |
+| 输出 · 每百万 token | 3033 积分 ≈ ¥50.55 ≈ $7.5 |
+
+- 模型页：[model.dflop.top/models/gemini-nano-banana-3-bd](https://model.dflop.top/models/gemini-nano-banana-3-bd) · [English](https://model.dflop.top/en/models/gemini-nano-banana-3-bd) · [Markdown](https://model.dflop.top/models/gemini-nano-banana-3-bd.md)
+
+> Google Gemini Nano Banana 3 (Nano Banana 3, bd line): text-to-image and reference-image editing. Billed at Google's official token prices with no promotion, counting input, text and thinking output, and image output separately (about 1,120 image tokens at 1K, supporting 1K / 2K / 4K / 8K). Call via native Gemini generateContent or OpenAI-compatible /v1/chat/completions (images in message.images).
 
 <a id="nano-banana"></a>
 
@@ -475,7 +869,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-17 Google models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Gemini, Nano Banana image and Veo video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
+36 Google models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Gemini, Nano Banana image and Veo video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 

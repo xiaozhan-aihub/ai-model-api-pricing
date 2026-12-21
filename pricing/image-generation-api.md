@@ -1,12 +1,12 @@
-# AI 生图 API 价格对比：GPT-Image、Seedream、Nano Banana、可灵、Qwen Image、Grok Imagine（30 个模型）
+# AI 生图 API 价格对比：GPT-Image、Seedream、Nano Banana、可灵、Qwen Image、Grok Imagine（36 个模型）
 
-> Image generation API pricing comparison: 30 models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image, Grok Imagine) through one API. Updated 2026-12-17.
+> Image generation API pricing comparison: 36 models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image, Grok Imagine) through one API. Updated 2026-12-21.
 
-[小战AIhub](https://model.dflop.top) 上全部 30 个图像生成模型的 API 价格，按每张价格从低到高排列。文生图和图生图（参考图改图）都走 OpenAI Images 形状的接口 `POST /v1/images/generations`，按张计费。
+[小战AIhub](https://model.dflop.top) 上全部 36 个图像生成模型的 API 价格，按每张价格从低到高排列。文生图和图生图（参考图改图）都走 OpenAI Images 形状的接口 `POST /v1/images/generations`，按张计费。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-17 · [全部类别](../README.md) · [`models.json`](../data/models.json)
+数据更新于 2026-12-21 · [全部类别](../README.md) · [`models.json`](../data/models.json)
 
 ## 价格表（每张从低到高）
 
@@ -42,6 +42,12 @@
 | 28 | [Nano Banana 2-bd4K](../vendors/google-gemini-veo-nano-banana.md#nano-banana-2-bd4k) | `nano-banana-2-bd4k` | Google | ¥1.35 | $0.2003 | 4K | 1 | 14 | 最小约 1920² |
 | 29 | [GPT-Image 2.6 Flare-bd4K](../vendors/openai.md#gpt-image-2.6-flare-bd4k) | `gpt-image-2.6-flare-bd4k` | OpenAI | ¥1.849 | $0.2743 | 4K | 1 | 9 | — |
 | 30 | [Nano Banana Pro-bd4K](../vendors/google-gemini-veo-nano-banana.md#nano-banana-pro-bd4k) | `nano-banana-pro-bd4k` | Google | ¥2.15 | $0.319 | 4K | 1 | 14 | 最小约 1920² |
+| 31 | [Gemini 2.5 Flash Image-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-2.5-flash-image-bd) | `gemini-2.5-flash-image-bd` | Google | — | — | — | — | — | — |
+| 32 | [Gemini 3 Pro Image-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-3-pro-image-bd) | `gemini-3-pro-image-bd` | Google | — | — | — | — | — | — |
+| 33 | [Gemini 3.1 Flash Image-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-image-bd) | `gemini-3.1-flash-image-bd` | Google | — | — | — | — | — | — |
+| 34 | [Gemini 3.1 Flash-Lite Image-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-lite-image-bd) | `gemini-3.1-flash-lite-image-bd` | Google | — | — | — | — | — | — |
+| 35 | [Gemini Nano Banana 2.1-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-2.1-bd) | `gemini-nano-banana-2.1-bd` | Google | — | — | — | — | — | — |
+| 36 | [Gemini Nano Banana 3-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-3-bd) | `gemini-nano-banana-3-bd` | Google | — | — | — | — | — | — |
 
 部分模型按 token 计费（如 GPT-Image 2.6），表里是平台目录上的每张参考价，实际按尺寸和画质结算。
 
@@ -94,7 +100,7 @@ curl https://api.dflop.top/v1/images/generations \
 
 **哪个生图 API 最便宜？** 按每张价格，这份目录里最便宜的三个：[Midjourney V7](../vendors/midjourney.md#midjourney-v7)，¥0.125 / 张；[Midjourney V8](../vendors/midjourney.md#midjourney-v8)，¥0.125 / 张；[Midjourney V8.1](../vendors/midjourney.md#midjourney-v8.1)，¥0.125 / 张。
 
-**都能出 4K 吗？** 30 个里有 29 个支持 4K；不支持的是 [Seedream 5.0 Pro](../vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-pro-260628)。
+**都能出 4K 吗？** 36 个里有 29 个支持 4K；不支持的是 [Gemini 2.5 Flash Image-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-2.5-flash-image-bd)、[Gemini 3 Pro Image-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-3-pro-image-bd)、[Gemini 3.1 Flash Image-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-image-bd)、[Gemini 3.1 Flash-Lite Image-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-lite-image-bd)、[Gemini Nano Banana 2.1-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-2.1-bd)、[Gemini Nano Banana 3-bd](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-3-bd)、[Seedream 5.0 Pro](../vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-pro-260628)。
 
 **能生成 GIF 动图吗？** 能，[GPT-Image 2.6 Flare](../vendors/openai.md#gpt-image-2.6-flare)、[GPT-Image 2.6 Sunburst](../vendors/openai.md#gpt-image-2.6-sunburst) 支持，见上面的示例。
 
@@ -106,7 +112,7 @@ curl https://api.dflop.top/v1/images/generations \
 
 ## English
 
-Per-image API prices of all 30 image generation models on [XiaoZhan AIhub](https://model.dflop.top/en/models), cheapest first. Text-to-image and image editing use the OpenAI Images API shape (`POST https://api.dflop.top/v1/images/generations`, or `/v1/images/edits` for file uploads), billed per image. Cheapest: Midjourney V7, Midjourney V8 and Midjourney V8.1. Animated GIF output: GPT-Image 2.6 Flare and GPT-Image 2.6 Sunburst.
+Per-image API prices of all 36 image generation models on [XiaoZhan AIhub](https://model.dflop.top/en/models), cheapest first. Text-to-image and image editing use the OpenAI Images API shape (`POST https://api.dflop.top/v1/images/generations`, or `/v1/images/edits` for file uploads), billed per image. Cheapest: Midjourney V7, Midjourney V8 and Midjourney V8.1. Animated GIF output: GPT-Image 2.6 Flare and GPT-Image 2.6 Sunburst.
 
 ---
 
