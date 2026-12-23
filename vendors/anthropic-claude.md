@@ -1,45 +1,58 @@
 # Anthropic Claude API 价格与调用：Claude Opus、Sonnet、Haiku
 
-> Anthropic Claude API pricing on XiaoZhan AIhub: 28 models (Claude Opus, Sonnet and Haiku). Updated 2026-12-21.
+> Anthropic Claude API pricing on XiaoZhan AIhub: 41 models (Claude Opus, Sonnet and Haiku). Updated 2026-12-22.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 Anthropic Claude 模型共 28 个（对话大模型 28 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 Anthropic Claude 模型共 41 个（对话大模型 41 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-21 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/anthropic)
+数据更新于 2026-12-22 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/anthropic)
 
 ## 模型一览
 
 | 模型 | 调用 ID | 类别 | 现价 | 上下文 | 折扣 |
 |---|---|---|---|---|---|
 | [Claude Fable 5](#claude-fable-5) | `claude-fable-5` | 对话大模型 | 输入 ¥40.44 / 输出 ¥202.2 每百万 token | 200K | 6 折 |
-| [Claude Fable 5-bd](#claude-fable-5-bd) | `claude-fable-5-bd` | 对话大模型 | 输入 ¥67.4 / 输出 ¥337 每百万 token | 200K | — |
+| [Claude Fable 5-aws](#claude-fable-5-aws) | `claude-fable-5-aws` | 对话大模型 | 输入 ¥67.4 / 输出 ¥337 每百万 token | 200K | — |
+| [Claude Fable 5-gf](#claude-fable-5-gf) | `claude-fable-5-gf` | 对话大模型 | 输入 ¥67.4 / 输出 ¥337 每百万 token | 200K | — |
 | [Claude Fable 5.1](#claude-fable-5-1) | `claude-fable-5-1` | 对话大模型 | 输入 ¥40.44 / 输出 ¥202.2 每百万 token | 1M | 6 折 |
-| [Claude Fable 5.1-bd](#claude-fable-5-1-bd) | `claude-fable-5-1-bd` | 对话大模型 | 输入 ¥67.4 / 输出 ¥337 每百万 token | 1M | — |
-| [Claude Fable 5.2-bd](#claude-fable-5-2-bd) | `claude-fable-5-2-bd` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1M | — |
+| [Claude Fable 5.1-aws](#claude-fable-5-1-aws) | `claude-fable-5-1-aws` | 对话大模型 | 输入 ¥67.4 / 输出 ¥337 每百万 token | 1M | — |
+| [Claude Fable 5.1-gf](#claude-fable-5-1-gf) | `claude-fable-5-1-gf` | 对话大模型 | 输入 ¥67.4 / 输出 ¥337 每百万 token | 1M | — |
+| [Claude Fable 5.2-aws](#claude-fable-5-2-aws) | `claude-fable-5-2-aws` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1M | — |
+| [Claude Fable 5.2-gf](#claude-fable-5-2-gf) | `claude-fable-5-2-gf` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1M | — |
 | [Claude Haiku 4.5](#claude-haiku-4-5-20251001) | `claude-haiku-4-5-20251001` | 对话大模型 | 输入 ¥4.044 / 输出 ¥20.22 每百万 token | 200K | 6 折 |
-| [Claude Haiku 4.5-bd](#claude-haiku-4-5-20251001-bd) | `claude-haiku-4-5-20251001-bd` | 对话大模型 | 输入 ¥6.74 / 输出 ¥33.7 每百万 token | 200K | — |
+| [Claude Haiku 4.5-aws](#claude-haiku-4-5-20251001-aws) | `claude-haiku-4-5-20251001-aws` | 对话大模型 | 输入 ¥6.74 / 输出 ¥33.7 每百万 token | 200K | — |
+| [Claude Haiku 4.5-gf](#claude-haiku-4-5-20251001-gf) | `claude-haiku-4-5-20251001-gf` | 对话大模型 | 输入 ¥6.74 / 输出 ¥33.7 每百万 token | 200K | — |
 | [Claude Haiku 5.5](#claude-haiku-5-5) | `claude-haiku-5-5` | 对话大模型 | 输入 ¥0.4044 / 输出 ¥2.022 每百万 token | 1M | 6 折 |
-| [Claude Haiku 5.5-bd](#claude-haiku-5-5-bd) | `claude-haiku-5-5-bd` | 对话大模型 | 输入 ¥0.674 / 输出 ¥3.37 每百万 token | 1M | — |
+| [Claude Haiku 5.5-aws](#claude-haiku-5-5-aws) | `claude-haiku-5-5-aws` | 对话大模型 | 输入 ¥0.674 / 输出 ¥3.37 每百万 token | 1M | — |
+| [Claude Haiku 5.5-gf](#claude-haiku-5-5-gf) | `claude-haiku-5-5-gf` | 对话大模型 | 输入 ¥0.674 / 输出 ¥3.37 每百万 token | 1M | — |
 | [Claude Opus 4.5](#claude-opus-4-5-20251101) | `claude-opus-4-5-20251101` | 对话大模型 | 输入 ¥20.22 / 输出 ¥101.1 每百万 token | 200K | 6 折 |
-| [Claude Opus 4.5-bd](#claude-opus-4-5-20251101-bd) | `claude-opus-4-5-20251101-bd` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 200K | — |
+| [Claude Opus 4.5-gf](#claude-opus-4-5-20251101-gf) | `claude-opus-4-5-20251101-gf` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 200K | — |
 | [Claude Opus 4.6](#claude-opus-4-6) | `claude-opus-4-6` | 对话大模型 | 输入 ¥20.22 / 输出 ¥101.1 每百万 token | 1M | 6 折 |
-| [Claude Opus 4.6-bd](#claude-opus-4-6-bd) | `claude-opus-4-6-bd` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
+| [Claude Opus 4.6-aws](#claude-opus-4-6-aws) | `claude-opus-4-6-aws` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
+| [Claude Opus 4.6-gf](#claude-opus-4-6-gf) | `claude-opus-4-6-gf` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
 | [Claude Opus 4.7](#claude-opus-4-7) | `claude-opus-4-7` | 对话大模型 | 输入 ¥20.22 / 输出 ¥101.1 每百万 token | 1M | 6 折 |
-| [Claude Opus 4.7-bd](#claude-opus-4-7-bd) | `claude-opus-4-7-bd` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
+| [Claude Opus 4.7-aws](#claude-opus-4-7-aws) | `claude-opus-4-7-aws` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
+| [Claude Opus 4.7-gf](#claude-opus-4-7-gf) | `claude-opus-4-7-gf` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
 | [Claude Opus 4.8](#claude-opus-4-8) | `claude-opus-4-8` | 对话大模型 | 输入 ¥20.22 / 输出 ¥101.1 每百万 token | 1M | 6 折 |
-| [Claude Opus 4.8-bd](#claude-opus-4-8-bd) | `claude-opus-4-8-bd` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
+| [Claude Opus 4.8-aws](#claude-opus-4-8-aws) | `claude-opus-4-8-aws` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
+| [Claude Opus 4.8-gf](#claude-opus-4-8-gf) | `claude-opus-4-8-gf` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
 | [Claude Opus 5](#claude-opus-5) | `claude-opus-5` | 对话大模型 | 输入 ¥20.22 / 输出 ¥101.1 每百万 token | 1M | 6 折 |
-| [Claude Opus 5-bd](#claude-opus-5-bd) | `claude-opus-5-bd` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
+| [Claude Opus 5-aws](#claude-opus-5-aws) | `claude-opus-5-aws` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
+| [Claude Opus 5-gf](#claude-opus-5-gf) | `claude-opus-5-gf` | 对话大模型 | 输入 ¥33.7 / 输出 ¥168.5 每百万 token | 1M | — |
 | [Claude Opus 5.5](#claude-opus-5-5) | `claude-opus-5-5` | 对话大模型 | 输入 ¥16.18 / 输出 ¥80.88 每百万 token | 1M | 6 折 |
-| [Claude Opus 5.5-bd](#claude-opus-5-5-bd) | `claude-opus-5-5-bd` | 对话大模型 | 输入 ¥26.96 / 输出 ¥134.8 每百万 token | 1M | — |
+| [Claude Opus 5.5-aws](#claude-opus-5-5-aws) | `claude-opus-5-5-aws` | 对话大模型 | 输入 ¥26.96 / 输出 ¥134.8 每百万 token | 1M | — |
+| [Claude Opus 5.5-gf](#claude-opus-5-5-gf) | `claude-opus-5-5-gf` | 对话大模型 | 输入 ¥26.96 / 输出 ¥134.8 每百万 token | 1M | — |
 | [Claude Sonnet 4.5](#claude-sonnet-4-5-20250929) | `claude-sonnet-4-5-20250929` | 对话大模型 | 输入 ¥12.13 / 输出 ¥60.66 每百万 token | 200K | 6 折 |
 | [Claude Sonnet 4.6](#claude-sonnet-4-6) | `claude-sonnet-4-6` | 对话大模型 | 输入 ¥12.13 / 输出 ¥60.66 每百万 token | 1M | 6 折 |
-| [Claude Sonnet 4.6-bd](#claude-sonnet-4-6-bd) | `claude-sonnet-4-6-bd` | 对话大模型 | 输入 ¥20.22 / 输出 ¥101.1 每百万 token | 1M | — |
+| [Claude Sonnet 4.6-aws](#claude-sonnet-4-6-aws) | `claude-sonnet-4-6-aws` | 对话大模型 | 输入 ¥20.22 / 输出 ¥101.1 每百万 token | 1M | — |
+| [Claude Sonnet 4.6-gf](#claude-sonnet-4-6-gf) | `claude-sonnet-4-6-gf` | 对话大模型 | 输入 ¥20.22 / 输出 ¥101.1 每百万 token | 1M | — |
 | [Claude Sonnet 5](#claude-sonnet-5) | `claude-sonnet-5` | 对话大模型 | 输入 ¥8.088 / 输出 ¥40.44 每百万 token | 1M | 6 折 |
-| [Claude Sonnet 5-bd](#claude-sonnet-5-bd) | `claude-sonnet-5-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1M | — |
+| [Claude Sonnet 5-aws](#claude-sonnet-5-aws) | `claude-sonnet-5-aws` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1M | — |
+| [Claude Sonnet 5-gf](#claude-sonnet-5-gf) | `claude-sonnet-5-gf` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1M | — |
 | [Claude Sonnet 5.5](#claude-sonnet-5-5) | `claude-sonnet-5-5` | 对话大模型 | 输入 ¥1.855 / 输出 ¥9.277 每百万 token | 1M | — |
-| [Claude Sonnet 5.5-bd](#claude-sonnet-5-5-bd) | `claude-sonnet-5-5-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1M | — |
+| [Claude Sonnet 5.5-aws](#claude-sonnet-5-5-aws) | `claude-sonnet-5-5-aws` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1M | — |
+| [Claude Sonnet 5.5-gf](#claude-sonnet-5-5-gf) | `claude-sonnet-5-5-gf` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1M | — |
 
 ## 各模型详情
 
@@ -66,13 +79,13 @@ Anthropic Fable 5,长篇写作 / 叙事向的 Claude 5 变体,200K 上下文。�
 
 > Anthropic Fable 5, a Claude 5 variant for long-form writing and storytelling. 200K context. Supports the OpenAI Chat and Anthropic Messages protocols.
 
-<a id="claude-fable-5-bd"></a>
+<a id="claude-fable-5-aws"></a>
 
-### Claude Fable 5-bd
+### Claude Fable 5-aws
 
-调用 ID `claude-fable-5-bd` · 对话大模型
+调用 ID `claude-fable-5-aws` · 对话大模型
 
-Anthropic Fable 5(bd 线路),200K 上下文,面向长文写作、叙事与深度推理。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Fable 5(AWS 线路),200K 上下文,面向长文写作、叙事与深度推理。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -83,9 +96,30 @@ Anthropic Fable 5(bd 线路),200K 上下文,面向长文写作、叙事与深度
 - 上下文 200K token，最大输出 64K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-fable-5-bd](https://model.dflop.top/models/claude-fable-5-bd) · [English](https://model.dflop.top/en/models/claude-fable-5-bd) · [Markdown](https://model.dflop.top/models/claude-fable-5-bd.md)
+- 模型页：[model.dflop.top/models/claude-fable-5-aws](https://model.dflop.top/models/claude-fable-5-aws) · [English](https://model.dflop.top/en/models/claude-fable-5-aws) · [Markdown](https://model.dflop.top/models/claude-fable-5-aws.md)
 
-> Anthropic Fable 5 (bd line). 200K context, for long-form writing, narrative and deep reasoning. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Fable 5 (AWS line). 200K context, for long-form writing, narrative and deep reasoning. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-fable-5-gf"></a>
+
+### Claude Fable 5-gf
+
+调用 ID `claude-fable-5-gf` · 对话大模型
+
+Anthropic Fable 5(官方线路),200K 上下文,面向长文写作、叙事与深度推理。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 4044 积分 ≈ ¥67.4 ≈ $10 |
+| 输出 · 每百万 token | 20220 积分 ≈ ¥337 ≈ $50 |
+| 缓存命中输入 · 每百万 token | 404.4 积分 ≈ ¥6.74 ≈ $1 |
+
+- 上下文 200K token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-fable-5-gf](https://model.dflop.top/models/claude-fable-5-gf) · [English](https://model.dflop.top/en/models/claude-fable-5-gf) · [Markdown](https://model.dflop.top/models/claude-fable-5-gf.md)
+
+> Anthropic Fable 5 (official line). 200K context, for long-form writing, narrative and deep reasoning. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-fable-5-1"></a>
 
@@ -110,13 +144,13 @@ Anthropic Fable 5.1,Anthropic 目前能力最强的通用模型,面向最高难�
 
 > Anthropic Fable 5.1, Anthropic's most capable general model, built for the hardest reasoning and long-horizon agent tasks. 1M context. Supports the OpenAI Chat and Anthropic Messages protocols.
 
-<a id="claude-fable-5-1-bd"></a>
+<a id="claude-fable-5-1-aws"></a>
 
-### Claude Fable 5.1-bd
+### Claude Fable 5.1-aws
 
-调用 ID `claude-fable-5-1-bd` · 对话大模型
+调用 ID `claude-fable-5-1-aws` · 对话大模型
 
-Anthropic Fable 5.1(bd 线路),1M 上下文,面向高难度推理与长程智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Fable 5.1(AWS 线路),1M 上下文,面向高难度推理与长程智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -127,17 +161,38 @@ Anthropic Fable 5.1(bd 线路),1M 上下文,面向高难度推理与长程智能
 - 上下文 1M token，最大输出 64K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-fable-5-1-bd](https://model.dflop.top/models/claude-fable-5-1-bd) · [English](https://model.dflop.top/en/models/claude-fable-5-1-bd) · [Markdown](https://model.dflop.top/models/claude-fable-5-1-bd.md)
+- 模型页：[model.dflop.top/models/claude-fable-5-1-aws](https://model.dflop.top/models/claude-fable-5-1-aws) · [English](https://model.dflop.top/en/models/claude-fable-5-1-aws) · [Markdown](https://model.dflop.top/models/claude-fable-5-1-aws.md)
 
-> Anthropic Fable 5.1 (bd line). 1M context, for hard reasoning and long-horizon agent tasks. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Fable 5.1 (AWS line). 1M context, for hard reasoning and long-horizon agent tasks. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
 
-<a id="claude-fable-5-2-bd"></a>
+<a id="claude-fable-5-1-gf"></a>
 
-### Claude Fable 5.2-bd
+### Claude Fable 5.1-gf
 
-调用 ID `claude-fable-5-2-bd` · 对话大模型
+调用 ID `claude-fable-5-1-gf` · 对话大模型
 
-Anthropic Fable 5.2(bd 线路),Anthropic 目前能力最强的通用模型,面向最高难度的推理与长程智能体任务,1M 上下文。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Fable 5.1(官方线路),1M 上下文,面向高难度推理与长程智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 4044 积分 ≈ ¥67.4 ≈ $10 |
+| 输出 · 每百万 token | 20220 积分 ≈ ¥337 ≈ $50 |
+| 缓存命中输入 · 每百万 token | 101.1 积分 ≈ ¥1.685 ≈ $0.25 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-fable-5-1-gf](https://model.dflop.top/models/claude-fable-5-1-gf) · [English](https://model.dflop.top/en/models/claude-fable-5-1-gf) · [Markdown](https://model.dflop.top/models/claude-fable-5-1-gf.md)
+
+> Anthropic Fable 5.1 (official line). 1M context, for hard reasoning and long-horizon agent tasks. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
+
+<a id="claude-fable-5-2-aws"></a>
+
+### Claude Fable 5.2-aws
+
+调用 ID `claude-fable-5-2-aws` · 对话大模型
+
+Anthropic Fable 5.2(AWS 线路),Anthropic 目前能力最强的通用模型,面向最高难度的推理与长程智能体任务,1M 上下文。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -148,9 +203,30 @@ Anthropic Fable 5.2(bd 线路),Anthropic 目前能力最强的通用模型,面�
 - 上下文 1M token，最大输出 64K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-fable-5-2-bd](https://model.dflop.top/models/claude-fable-5-2-bd) · [English](https://model.dflop.top/en/models/claude-fable-5-2-bd) · [Markdown](https://model.dflop.top/models/claude-fable-5-2-bd.md)
+- 模型页：[model.dflop.top/models/claude-fable-5-2-aws](https://model.dflop.top/models/claude-fable-5-2-aws) · [English](https://model.dflop.top/en/models/claude-fable-5-2-aws) · [Markdown](https://model.dflop.top/models/claude-fable-5-2-aws.md)
 
-> Anthropic Fable 5.2 (bd line). Anthropic's most capable general model, for the hardest reasoning and long-horizon agent tasks, 1M context. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Fable 5.2 (AWS line). Anthropic's most capable general model, for the hardest reasoning and long-horizon agent tasks, 1M context. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-fable-5-2-gf"></a>
+
+### Claude Fable 5.2-gf
+
+调用 ID `claude-fable-5-2-gf` · 对话大模型
+
+Anthropic Fable 5.2(官方线路),Anthropic 目前能力最强的通用模型,面向最高难度的推理与长程智能体任务,1M 上下文。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 3235.2 积分 ≈ ¥53.92 ≈ $8 |
+| 输出 · 每百万 token | 16176 积分 ≈ ¥269.6 ≈ $40 |
+| 缓存命中输入 · 每百万 token | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+
+- 上下文 1M token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-fable-5-2-gf](https://model.dflop.top/models/claude-fable-5-2-gf) · [English](https://model.dflop.top/en/models/claude-fable-5-2-gf) · [Markdown](https://model.dflop.top/models/claude-fable-5-2-gf.md)
+
+> Anthropic Fable 5.2 (official line). Anthropic's most capable general model, for the hardest reasoning and long-horizon agent tasks, 1M context. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-haiku-4-5-20251001"></a>
 
@@ -175,13 +251,13 @@ Anthropic Haiku 4.5,200K 上下文,最快最省的轻量级 Claude,适合高并�
 
 > Anthropic Haiku 4.5. 200K context, the fastest and most economical Claude, for high-concurrency and low-latency workloads. Supports all three protocols.
 
-<a id="claude-haiku-4-5-20251001-bd"></a>
+<a id="claude-haiku-4-5-20251001-aws"></a>
 
-### Claude Haiku 4.5-bd
+### Claude Haiku 4.5-aws
 
-调用 ID `claude-haiku-4-5-20251001-bd` · 对话大模型
+调用 ID `claude-haiku-4-5-20251001-aws` · 对话大模型
 
-Anthropic Haiku 4.5(bd 线路),200K 上下文,快而省,适合子任务与高并发编码辅助。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Haiku 4.5(AWS 线路),200K 上下文,快而省,适合子任务与高并发编码辅助。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -192,9 +268,30 @@ Anthropic Haiku 4.5(bd 线路),200K 上下文,快而省,适合子任务与高并
 - 上下文 200K token，最大输出 64K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-haiku-4-5-20251001-bd](https://model.dflop.top/models/claude-haiku-4-5-20251001-bd) · [English](https://model.dflop.top/en/models/claude-haiku-4-5-20251001-bd) · [Markdown](https://model.dflop.top/models/claude-haiku-4-5-20251001-bd.md)
+- 模型页：[model.dflop.top/models/claude-haiku-4-5-20251001-aws](https://model.dflop.top/models/claude-haiku-4-5-20251001-aws) · [English](https://model.dflop.top/en/models/claude-haiku-4-5-20251001-aws) · [Markdown](https://model.dflop.top/models/claude-haiku-4-5-20251001-aws.md)
 
-> Anthropic Haiku 4.5 (bd line). 200K context, fast and economical for subtasks and high-concurrency coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Haiku 4.5 (AWS line). 200K context, fast and economical for subtasks and high-concurrency coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-haiku-4-5-20251001-gf"></a>
+
+### Claude Haiku 4.5-gf
+
+调用 ID `claude-haiku-4-5-20251001-gf` · 对话大模型
+
+Anthropic Haiku 4.5(官方线路),200K 上下文,快而省,适合子任务与高并发编码辅助。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 404.4 积分 ≈ ¥6.74 ≈ $1 |
+| 输出 · 每百万 token | 2022 积分 ≈ ¥33.7 ≈ $5 |
+| 缓存命中输入 · 每百万 token | 40.44 积分 ≈ ¥0.674 ≈ $0.1 |
+
+- 上下文 200K token，最大输出 64K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-haiku-4-5-20251001-gf](https://model.dflop.top/models/claude-haiku-4-5-20251001-gf) · [English](https://model.dflop.top/en/models/claude-haiku-4-5-20251001-gf) · [Markdown](https://model.dflop.top/models/claude-haiku-4-5-20251001-gf.md)
+
+> Anthropic Haiku 4.5 (official line). 200K context, fast and economical for subtasks and high-concurrency coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-haiku-5-5"></a>
 
@@ -219,13 +316,13 @@ Anthropic Haiku 5.5,新一代轻量 Claude,1M 上下文,快而省,适合高并�
 
 > Anthropic Haiku 5.5, the new lightweight Claude. 1M context, fast and economical; good for high concurrency, classification, extraction and sub-tasks. Supports the OpenAI Chat and Anthropic Messages protocols.
 
-<a id="claude-haiku-5-5-bd"></a>
+<a id="claude-haiku-5-5-aws"></a>
 
-### Claude Haiku 5.5-bd
+### Claude Haiku 5.5-aws
 
-调用 ID `claude-haiku-5-5-bd` · 对话大模型
+调用 ID `claude-haiku-5-5-aws` · 对话大模型
 
-Anthropic Haiku 5.5(bd 线路),1M 上下文,新一代轻量 Claude,快而省,适合高并发、分类抽取与子任务;输入超过 100K token 按长上下文档计费。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Haiku 5.5(AWS 线路),1M 上下文,新一代轻量 Claude,快而省,适合高并发、分类抽取与子任务;输入超过 100K token 按长上下文档计费。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -236,9 +333,30 @@ Anthropic Haiku 5.5(bd 线路),1M 上下文,新一代轻量 Claude,快而省,适
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-haiku-5-5-bd](https://model.dflop.top/models/claude-haiku-5-5-bd) · [English](https://model.dflop.top/en/models/claude-haiku-5-5-bd) · [Markdown](https://model.dflop.top/models/claude-haiku-5-5-bd.md)
+- 模型页：[model.dflop.top/models/claude-haiku-5-5-aws](https://model.dflop.top/models/claude-haiku-5-5-aws) · [English](https://model.dflop.top/en/models/claude-haiku-5-5-aws) · [Markdown](https://model.dflop.top/models/claude-haiku-5-5-aws.md)
 
-> Anthropic Haiku 5.5 (bd line). 1M context, fast and economical for high-concurrency tasks, classification and subtasks; prompts over 100K tokens use the long-context tier. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Haiku 5.5 (AWS line). 1M context, fast and economical for high-concurrency tasks, classification and subtasks; prompts over 100K tokens use the long-context tier. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-haiku-5-5-gf"></a>
+
+### Claude Haiku 5.5-gf
+
+调用 ID `claude-haiku-5-5-gf` · 对话大模型
+
+Anthropic Haiku 5.5(官方线路),1M 上下文,新一代轻量 Claude,快而省,适合高并发、分类抽取与子任务;输入超过 100K token 按长上下文档计费。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 40.44 积分 ≈ ¥0.674 ≈ $0.1 |
+| 输出 · 每百万 token | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
+| 缓存命中输入 · 每百万 token | 4.044 积分 ≈ ¥0.0674 ≈ $0.01 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-haiku-5-5-gf](https://model.dflop.top/models/claude-haiku-5-5-gf) · [English](https://model.dflop.top/en/models/claude-haiku-5-5-gf) · [Markdown](https://model.dflop.top/models/claude-haiku-5-5-gf.md)
+
+> Anthropic Haiku 5.5 (official line). 1M context, fast and economical for high-concurrency tasks, classification and subtasks; prompts over 100K tokens use the long-context tier. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-opus-4-5-20251101"></a>
 
@@ -263,13 +381,13 @@ Anthropic Opus 4.5,200K 上下文,推理 / 编码 / 智能体任务。支持 Ope
 
 > Anthropic Opus 4.5. 200K context, for reasoning, coding and agent tasks. Supports the OpenAI Chat and Anthropic Messages protocols.
 
-<a id="claude-opus-4-5-20251101-bd"></a>
+<a id="claude-opus-4-5-20251101-gf"></a>
 
-### Claude Opus 4.5-bd
+### Claude Opus 4.5-gf
 
-调用 ID `claude-opus-4-5-20251101-bd` · 对话大模型
+调用 ID `claude-opus-4-5-20251101-gf` · 对话大模型
 
-Anthropic Opus 4.5(bd 线路),200K 上下文,深度推理与复杂编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Opus 4.5(官方线路),200K 上下文,深度推理与复杂编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -278,11 +396,11 @@ Anthropic Opus 4.5(bd 线路),200K 上下文,深度推理与复杂编码。按 A
 | 缓存命中输入 · 每百万 token | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
 
 - 上下文 200K token，最大输出 64K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-opus-4-5-20251101-bd](https://model.dflop.top/models/claude-opus-4-5-20251101-bd) · [English](https://model.dflop.top/en/models/claude-opus-4-5-20251101-bd) · [Markdown](https://model.dflop.top/models/claude-opus-4-5-20251101-bd.md)
+- 模型页：[model.dflop.top/models/claude-opus-4-5-20251101-gf](https://model.dflop.top/models/claude-opus-4-5-20251101-gf) · [English](https://model.dflop.top/en/models/claude-opus-4-5-20251101-gf) · [Markdown](https://model.dflop.top/models/claude-opus-4-5-20251101-gf.md)
 
-> Anthropic Opus 4.5 (bd line). 200K context, for deep reasoning and complex coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Opus 4.5 (official line). 200K context, for deep reasoning and complex coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-opus-4-6"></a>
 
@@ -307,13 +425,13 @@ Anthropic Opus 4.6,1M 上下文,推理 / 编码 / 多模态全能,适合最复�
 
 > Anthropic Opus 4.6. 1M context, an all-rounder for reasoning, coding and multimodal work, suited to the hardest tasks. Supports the OpenAI Chat, Anthropic Messages and OpenAI Responses protocols.
 
-<a id="claude-opus-4-6-bd"></a>
+<a id="claude-opus-4-6-aws"></a>
 
-### Claude Opus 4.6-bd
+### Claude Opus 4.6-aws
 
-调用 ID `claude-opus-4-6-bd` · 对话大模型
+调用 ID `claude-opus-4-6-aws` · 对话大模型
 
-Anthropic Opus 4.6(bd 线路),1M 上下文,复杂推理与编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Opus 4.6(AWS 线路),1M 上下文,复杂推理与编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -324,9 +442,30 @@ Anthropic Opus 4.6(bd 线路),1M 上下文,复杂推理与编码。按 Anthropic
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-opus-4-6-bd](https://model.dflop.top/models/claude-opus-4-6-bd) · [English](https://model.dflop.top/en/models/claude-opus-4-6-bd) · [Markdown](https://model.dflop.top/models/claude-opus-4-6-bd.md)
+- 模型页：[model.dflop.top/models/claude-opus-4-6-aws](https://model.dflop.top/models/claude-opus-4-6-aws) · [English](https://model.dflop.top/en/models/claude-opus-4-6-aws) · [Markdown](https://model.dflop.top/models/claude-opus-4-6-aws.md)
 
-> Anthropic Opus 4.6 (bd line). 1M context, for complex reasoning and coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Opus 4.6 (AWS line). 1M context, for complex reasoning and coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-opus-4-6-gf"></a>
+
+### Claude Opus 4.6-gf
+
+调用 ID `claude-opus-4-6-gf` · 对话大模型
+
+Anthropic Opus 4.6(官方线路),1M 上下文,复杂推理与编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 2022 积分 ≈ ¥33.7 ≈ $5 |
+| 输出 · 每百万 token | 10110 积分 ≈ ¥168.5 ≈ $25 |
+| 缓存命中输入 · 每百万 token | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-opus-4-6-gf](https://model.dflop.top/models/claude-opus-4-6-gf) · [English](https://model.dflop.top/en/models/claude-opus-4-6-gf) · [Markdown](https://model.dflop.top/models/claude-opus-4-6-gf.md)
+
+> Anthropic Opus 4.6 (official line). 1M context, for complex reasoning and coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-opus-4-7"></a>
 
@@ -351,13 +490,13 @@ Anthropic Opus 4.7,1M 上下文,推理 / 编码 / 多模态全能。支持 OpenA
 
 > Anthropic Opus 4.7. 1M context, an all-rounder for reasoning, coding and multimodal work. Supports the OpenAI Chat, Anthropic Messages and OpenAI Responses protocols.
 
-<a id="claude-opus-4-7-bd"></a>
+<a id="claude-opus-4-7-aws"></a>
 
-### Claude Opus 4.7-bd
+### Claude Opus 4.7-aws
 
-调用 ID `claude-opus-4-7-bd` · 对话大模型
+调用 ID `claude-opus-4-7-aws` · 对话大模型
 
-Anthropic Opus 4.7(bd 线路),1M 上下文,复杂推理与编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Opus 4.7(AWS 线路),1M 上下文,复杂推理与编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -368,9 +507,30 @@ Anthropic Opus 4.7(bd 线路),1M 上下文,复杂推理与编码。按 Anthropic
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-opus-4-7-bd](https://model.dflop.top/models/claude-opus-4-7-bd) · [English](https://model.dflop.top/en/models/claude-opus-4-7-bd) · [Markdown](https://model.dflop.top/models/claude-opus-4-7-bd.md)
+- 模型页：[model.dflop.top/models/claude-opus-4-7-aws](https://model.dflop.top/models/claude-opus-4-7-aws) · [English](https://model.dflop.top/en/models/claude-opus-4-7-aws) · [Markdown](https://model.dflop.top/models/claude-opus-4-7-aws.md)
 
-> Anthropic Opus 4.7 (bd line). 1M context, for complex reasoning and coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Opus 4.7 (AWS line). 1M context, for complex reasoning and coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-opus-4-7-gf"></a>
+
+### Claude Opus 4.7-gf
+
+调用 ID `claude-opus-4-7-gf` · 对话大模型
+
+Anthropic Opus 4.7(官方线路),1M 上下文,复杂推理与编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 2022 积分 ≈ ¥33.7 ≈ $5 |
+| 输出 · 每百万 token | 10110 积分 ≈ ¥168.5 ≈ $25 |
+| 缓存命中输入 · 每百万 token | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-opus-4-7-gf](https://model.dflop.top/models/claude-opus-4-7-gf) · [English](https://model.dflop.top/en/models/claude-opus-4-7-gf) · [Markdown](https://model.dflop.top/models/claude-opus-4-7-gf.md)
+
+> Anthropic Opus 4.7 (official line). 1M context, for complex reasoning and coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-opus-4-8"></a>
 
@@ -395,13 +555,13 @@ Anthropic Opus 4.8,1M 上下文,当前最强 Opus,推理 / 编码 / 多模态全
 
 > Anthropic Opus 4.8. 1M context, the strongest Opus to date, an all-rounder for reasoning, coding and multimodal work, suited to the hardest tasks. Supports all three protocols.
 
-<a id="claude-opus-4-8-bd"></a>
+<a id="claude-opus-4-8-aws"></a>
 
-### Claude Opus 4.8-bd
+### Claude Opus 4.8-aws
 
-调用 ID `claude-opus-4-8-bd` · 对话大模型
+调用 ID `claude-opus-4-8-aws` · 对话大模型
 
-Anthropic Opus 4.8(bd 线路),1M 上下文,复杂推理与编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Opus 4.8(AWS 线路),1M 上下文,复杂推理与编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -412,9 +572,30 @@ Anthropic Opus 4.8(bd 线路),1M 上下文,复杂推理与编码。按 Anthropic
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-opus-4-8-bd](https://model.dflop.top/models/claude-opus-4-8-bd) · [English](https://model.dflop.top/en/models/claude-opus-4-8-bd) · [Markdown](https://model.dflop.top/models/claude-opus-4-8-bd.md)
+- 模型页：[model.dflop.top/models/claude-opus-4-8-aws](https://model.dflop.top/models/claude-opus-4-8-aws) · [English](https://model.dflop.top/en/models/claude-opus-4-8-aws) · [Markdown](https://model.dflop.top/models/claude-opus-4-8-aws.md)
 
-> Anthropic Opus 4.8 (bd line). 1M context, for complex reasoning and coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Opus 4.8 (AWS line). 1M context, for complex reasoning and coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-opus-4-8-gf"></a>
+
+### Claude Opus 4.8-gf
+
+调用 ID `claude-opus-4-8-gf` · 对话大模型
+
+Anthropic Opus 4.8(官方线路),1M 上下文,复杂推理与编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 2022 积分 ≈ ¥33.7 ≈ $5 |
+| 输出 · 每百万 token | 10110 积分 ≈ ¥168.5 ≈ $25 |
+| 缓存命中输入 · 每百万 token | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-opus-4-8-gf](https://model.dflop.top/models/claude-opus-4-8-gf) · [English](https://model.dflop.top/en/models/claude-opus-4-8-gf) · [Markdown](https://model.dflop.top/models/claude-opus-4-8-gf.md)
+
+> Anthropic Opus 4.8 (official line). 1M context, for complex reasoning and coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-opus-5"></a>
 
@@ -439,13 +620,13 @@ Anthropic Opus 5,新一代最强 Opus,1M 上下文,推理 / 编码 / 多模态�
 
 > Anthropic Opus 5, the new strongest Opus. 1M context, an all-rounder for reasoning, coding and multimodal work, suited to the hardest tasks. Supports the OpenAI Chat and Anthropic Messages protocols.
 
-<a id="claude-opus-5-bd"></a>
+<a id="claude-opus-5-aws"></a>
 
-### Claude Opus 5-bd
+### Claude Opus 5-aws
 
-调用 ID `claude-opus-5-bd` · 对话大模型
+调用 ID `claude-opus-5-aws` · 对话大模型
 
-Anthropic Opus 5(bd 线路),1M 上下文,复杂推理与长程编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Opus 5(AWS 线路),1M 上下文,复杂推理与长程编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -456,9 +637,30 @@ Anthropic Opus 5(bd 线路),1M 上下文,复杂推理与长程编码。按 Anthr
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-opus-5-bd](https://model.dflop.top/models/claude-opus-5-bd) · [English](https://model.dflop.top/en/models/claude-opus-5-bd) · [Markdown](https://model.dflop.top/models/claude-opus-5-bd.md)
+- 模型页：[model.dflop.top/models/claude-opus-5-aws](https://model.dflop.top/models/claude-opus-5-aws) · [English](https://model.dflop.top/en/models/claude-opus-5-aws) · [Markdown](https://model.dflop.top/models/claude-opus-5-aws.md)
 
-> Anthropic Opus 5 (bd line). 1M context, for complex reasoning and long-horizon coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Opus 5 (AWS line). 1M context, for complex reasoning and long-horizon coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-opus-5-gf"></a>
+
+### Claude Opus 5-gf
+
+调用 ID `claude-opus-5-gf` · 对话大模型
+
+Anthropic Opus 5(官方线路),1M 上下文,复杂推理与长程编码。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 2022 积分 ≈ ¥33.7 ≈ $5 |
+| 输出 · 每百万 token | 10110 积分 ≈ ¥168.5 ≈ $25 |
+| 缓存命中输入 · 每百万 token | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-opus-5-gf](https://model.dflop.top/models/claude-opus-5-gf) · [English](https://model.dflop.top/en/models/claude-opus-5-gf) · [Markdown](https://model.dflop.top/models/claude-opus-5-gf.md)
+
+> Anthropic Opus 5 (official line). 1M context, for complex reasoning and long-horizon coding. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-opus-5-5"></a>
 
@@ -483,13 +685,13 @@ Anthropic Opus 5.5,Opus 5 的下一代,1M 上下文,长程智能体编码与知�
 
 > Anthropic Opus 5.5, the successor to Opus 5. 1M context, stronger at long-horizon agentic coding and knowledge work. Supports the OpenAI Chat and Anthropic Messages protocols.
 
-<a id="claude-opus-5-5-bd"></a>
+<a id="claude-opus-5-5-aws"></a>
 
-### Claude Opus 5.5-bd
+### Claude Opus 5.5-aws
 
-调用 ID `claude-opus-5-5-bd` · 对话大模型
+调用 ID `claude-opus-5-5-aws` · 对话大模型
 
-Anthropic Opus 5.5(bd 线路),1M 上下文,面向复杂推理、代码重构与自主智能体。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Opus 5.5(AWS 线路),1M 上下文,面向复杂推理、代码重构与自主智能体。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -500,9 +702,30 @@ Anthropic Opus 5.5(bd 线路),1M 上下文,面向复杂推理、代码重构与�
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-opus-5-5-bd](https://model.dflop.top/models/claude-opus-5-5-bd) · [English](https://model.dflop.top/en/models/claude-opus-5-5-bd) · [Markdown](https://model.dflop.top/models/claude-opus-5-5-bd.md)
+- 模型页：[model.dflop.top/models/claude-opus-5-5-aws](https://model.dflop.top/models/claude-opus-5-5-aws) · [English](https://model.dflop.top/en/models/claude-opus-5-5-aws) · [Markdown](https://model.dflop.top/models/claude-opus-5-5-aws.md)
 
-> Anthropic Opus 5.5 (bd line). 1M context, for complex reasoning, refactoring and autonomous agents. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Opus 5.5 (AWS line). 1M context, for complex reasoning, refactoring and autonomous agents. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-opus-5-5-gf"></a>
+
+### Claude Opus 5.5-gf
+
+调用 ID `claude-opus-5-5-gf` · 对话大模型
+
+Anthropic Opus 5.5(官方线路),1M 上下文,面向复杂推理、代码重构与自主智能体。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 1617.6 积分 ≈ ¥26.96 ≈ $4 |
+| 输出 · 每百万 token | 8088 积分 ≈ ¥134.8 ≈ $20 |
+| 缓存命中输入 · 每百万 token | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-opus-5-5-gf](https://model.dflop.top/models/claude-opus-5-5-gf) · [English](https://model.dflop.top/en/models/claude-opus-5-5-gf) · [Markdown](https://model.dflop.top/models/claude-opus-5-5-gf.md)
+
+> Anthropic Opus 5.5 (official line). 1M context, for complex reasoning, refactoring and autonomous agents. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-sonnet-4-5-20250929"></a>
 
@@ -550,13 +773,13 @@ Anthropic Sonnet 4.6,1M 上下文,性价比首选,推理 + 编码均衡。Cache 
 
 > Anthropic Sonnet 4.6. 1M context, the best value, balanced between reasoning and coding. Cached input costs 1/10 of the input price. Supports all three protocols.
 
-<a id="claude-sonnet-4-6-bd"></a>
+<a id="claude-sonnet-4-6-aws"></a>
 
-### Claude Sonnet 4.6-bd
+### Claude Sonnet 4.6-aws
 
-调用 ID `claude-sonnet-4-6-bd` · 对话大模型
+调用 ID `claude-sonnet-4-6-aws` · 对话大模型
 
-Anthropic Sonnet 4.6(bd 线路),1M 上下文,均衡旗舰,适合编码与智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Sonnet 4.6(AWS 线路),1M 上下文,均衡旗舰,适合编码与智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -567,9 +790,30 @@ Anthropic Sonnet 4.6(bd 线路),1M 上下文,均衡旗舰,适合编码与智能�
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-sonnet-4-6-bd](https://model.dflop.top/models/claude-sonnet-4-6-bd) · [English](https://model.dflop.top/en/models/claude-sonnet-4-6-bd) · [Markdown](https://model.dflop.top/models/claude-sonnet-4-6-bd.md)
+- 模型页：[model.dflop.top/models/claude-sonnet-4-6-aws](https://model.dflop.top/models/claude-sonnet-4-6-aws) · [English](https://model.dflop.top/en/models/claude-sonnet-4-6-aws) · [Markdown](https://model.dflop.top/models/claude-sonnet-4-6-aws.md)
 
-> Anthropic Sonnet 4.6 (bd line). 1M context, balanced tier for coding and agent workflows. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Sonnet 4.6 (AWS line). 1M context, balanced tier for coding and agent workflows. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-sonnet-4-6-gf"></a>
+
+### Claude Sonnet 4.6-gf
+
+调用 ID `claude-sonnet-4-6-gf` · 对话大模型
+
+Anthropic Sonnet 4.6(官方线路),1M 上下文,均衡旗舰,适合编码与智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 1213.2 积分 ≈ ¥20.22 ≈ $3 |
+| 输出 · 每百万 token | 6066 积分 ≈ ¥101.1 ≈ $15 |
+| 缓存命中输入 · 每百万 token | 121.32 积分 ≈ ¥2.022 ≈ $0.3 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-sonnet-4-6-gf](https://model.dflop.top/models/claude-sonnet-4-6-gf) · [English](https://model.dflop.top/en/models/claude-sonnet-4-6-gf) · [Markdown](https://model.dflop.top/models/claude-sonnet-4-6-gf.md)
+
+> Anthropic Sonnet 4.6 (official line). 1M context, balanced tier for coding and agent workflows. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-sonnet-5"></a>
 
@@ -594,13 +838,13 @@ Anthropic Sonnet 5,新一代性价比旗舰,1M 上下文,推理 + 编码均衡�
 
 > Anthropic Sonnet 5, the new best-value flagship. 1M context, balanced between reasoning and coding. Supports the OpenAI Chat, Anthropic Messages and OpenAI Responses protocols.
 
-<a id="claude-sonnet-5-bd"></a>
+<a id="claude-sonnet-5-aws"></a>
 
-### Claude Sonnet 5-bd
+### Claude Sonnet 5-aws
 
-调用 ID `claude-sonnet-5-bd` · 对话大模型
+调用 ID `claude-sonnet-5-aws` · 对话大模型
 
-Anthropic Sonnet 5(bd 线路),1M 上下文,速度与能力兼顾,适合日常编码与智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Sonnet 5(AWS 线路),1M 上下文,速度与能力兼顾,适合日常编码与智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -611,9 +855,30 @@ Anthropic Sonnet 5(bd 线路),1M 上下文,速度与能力兼顾,适合日常编
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-sonnet-5-bd](https://model.dflop.top/models/claude-sonnet-5-bd) · [English](https://model.dflop.top/en/models/claude-sonnet-5-bd) · [Markdown](https://model.dflop.top/models/claude-sonnet-5-bd.md)
+- 模型页：[model.dflop.top/models/claude-sonnet-5-aws](https://model.dflop.top/models/claude-sonnet-5-aws) · [English](https://model.dflop.top/en/models/claude-sonnet-5-aws) · [Markdown](https://model.dflop.top/models/claude-sonnet-5-aws.md)
 
-> Anthropic Sonnet 5 (bd line). 1M context, balancing speed and capability for everyday coding and agent tasks. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Sonnet 5 (AWS line). 1M context, balancing speed and capability for everyday coding and agent tasks. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-sonnet-5-gf"></a>
+
+### Claude Sonnet 5-gf
+
+调用 ID `claude-sonnet-5-gf` · 对话大模型
+
+Anthropic Sonnet 5(官方线路),1M 上下文,速度与能力兼顾,适合日常编码与智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 808.8 积分 ≈ ¥13.48 ≈ $2 |
+| 输出 · 每百万 token | 4044 积分 ≈ ¥67.4 ≈ $10 |
+| 缓存命中输入 · 每百万 token | 80.88 积分 ≈ ¥1.348 ≈ $0.2 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-sonnet-5-gf](https://model.dflop.top/models/claude-sonnet-5-gf) · [English](https://model.dflop.top/en/models/claude-sonnet-5-gf) · [Markdown](https://model.dflop.top/models/claude-sonnet-5-gf.md)
+
+> Anthropic Sonnet 5 (official line). 1M context, balancing speed and capability for everyday coding and agent tasks. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 <a id="claude-sonnet-5-5"></a>
 
@@ -636,13 +901,13 @@ Anthropic Sonnet 5.5,Sonnet 5 的下一代,1M 上下文,兼顾速度、成本与
 
 > Anthropic Sonnet 5.5, the successor to Sonnet 5. 1M context, balancing speed, cost and capability; strong at documents, code and agent tasks. Supports the OpenAI Chat and Anthropic Messages protocols.
 
-<a id="claude-sonnet-5-5-bd"></a>
+<a id="claude-sonnet-5-5-aws"></a>
 
-### Claude Sonnet 5.5-bd
+### Claude Sonnet 5.5-aws
 
-调用 ID `claude-sonnet-5-5-bd` · 对话大模型
+调用 ID `claude-sonnet-5-5-aws` · 对话大模型
 
-Anthropic Sonnet 5.5(bd 线路),1M 上下文,速度与能力兼顾,适合日常编码与智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
+Anthropic Sonnet 5.5(AWS 线路),1M 上下文,速度与能力兼顾,适合日常编码与智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议;不支持内置联网搜索。
 
 | 计价项 | 价格 |
 |---|---|
@@ -653,9 +918,30 @@ Anthropic Sonnet 5.5(bd 线路),1M 上下文,速度与能力兼顾,适合日常�
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
-- 模型页：[model.dflop.top/models/claude-sonnet-5-5-bd](https://model.dflop.top/models/claude-sonnet-5-5-bd) · [English](https://model.dflop.top/en/models/claude-sonnet-5-5-bd) · [Markdown](https://model.dflop.top/models/claude-sonnet-5-5-bd.md)
+- 模型页：[model.dflop.top/models/claude-sonnet-5-5-aws](https://model.dflop.top/models/claude-sonnet-5-5-aws) · [English](https://model.dflop.top/en/models/claude-sonnet-5-5-aws) · [Markdown](https://model.dflop.top/models/claude-sonnet-5-5-aws.md)
 
-> Anthropic Sonnet 5.5 (bd line). 1M context, balancing speed and capability for everyday coding and agent tasks. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+> Anthropic Sonnet 5.5 (AWS line). 1M context, balancing speed and capability for everyday coding and agent tasks. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols; no hosted web search.
+
+<a id="claude-sonnet-5-5-gf"></a>
+
+### Claude Sonnet 5.5-gf
+
+调用 ID `claude-sonnet-5-5-gf` · 对话大模型
+
+Anthropic Sonnet 5.5(官方线路),1M 上下文,速度与能力兼顾,适合日常编码与智能体任务。按 Anthropic 官方价计费,不参与限时折扣。支持 OpenAI Chat / Anthropic Messages 双协议,支持内置联网搜索。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 808.8 积分 ≈ ¥13.48 ≈ $2 |
+| 输出 · 每百万 token | 4044 积分 ≈ ¥67.4 ≈ $10 |
+| 缓存命中输入 · 每百万 token | 40.44 积分 ≈ ¥0.674 ≈ $0.1 |
+
+- 上下文 1M token，最大输出 128K token
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Anthropic Messages `POST /v1/messages`
+- 模型页：[model.dflop.top/models/claude-sonnet-5-5-gf](https://model.dflop.top/models/claude-sonnet-5-5-gf) · [English](https://model.dflop.top/en/models/claude-sonnet-5-5-gf) · [Markdown](https://model.dflop.top/models/claude-sonnet-5-5-gf.md)
+
+> Anthropic Sonnet 5.5 (official line). 1M context, balancing speed and capability for everyday coding and agent tasks. Billed at Anthropic's list price, no promotion. Supports the OpenAI Chat and Anthropic Messages protocols, with hosted web search.
 
 ## 调用示例
 
@@ -694,7 +980,7 @@ print(msg.content[0].text)
 
 ## English
 
-28 Anthropic Claude models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Claude Opus, Sonnet and Haiku). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`.
+41 Anthropic Claude models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Claude Opus, Sonnet and Haiku). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`.
 
 ---
 

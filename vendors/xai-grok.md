@@ -1,12 +1,12 @@
 # xAI Grok API 价格与调用：Grok 对话、Grok Imagine 图像与视频
 
-> xAI (Grok) API pricing on XiaoZhan AIhub: 5 models (Grok chat and Grok Imagine image and video). Updated 2026-12-21.
+> xAI (Grok) API pricing on XiaoZhan AIhub: 5 models (Grok chat and Grok Imagine image and video). Updated 2026-12-22.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 xAI Grok 模型共 5 个（对话大模型 3 个，视频生成 2 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-21 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/xai)
+数据更新于 2026-12-22 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/xai)
 
 ## 模型一览
 
@@ -38,7 +38,7 @@ xAI Grok 4.5 旗舰, 500K 上下文, 推理+多模态, 可在 playground 中直�
 
 - 上下文 500K token，最大输出 128K token
 - 能力：读图、读视频、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/grok-4.5](https://model.dflop.top/models/grok-4.5) · [English](https://model.dflop.top/en/models/grok-4.5) · [Markdown](https://model.dflop.top/models/grok-4.5.md)
 
 > xAI Grok 4.5 flagship. 500K context, reasoning and multimodal input, and video generation right in the playground.
@@ -61,7 +61,7 @@ xAI Grok 4.6 最新旗舰, 500K 上下文, 推理+多模态, 可在 playground �
 
 - 上下文 500K token，最大输出 128K token
 - 能力：读图、读视频、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/grok-4.6](https://model.dflop.top/models/grok-4.6) · [English](https://model.dflop.top/en/models/grok-4.6) · [Markdown](https://model.dflop.top/models/grok-4.6.md)
 
 > xAI Grok 4.6 flagship. 500K context, reasoning and multimodal input, and video generation right in the playground.
@@ -84,7 +84,7 @@ xAI Grok 4.7 最新旗舰, 500K 上下文, 推理 + 读图 + 读视频, 可在 p
 
 - 上下文 500K token，最大输出 128K token
 - 能力：读图、读视频、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/grok-4.7](https://model.dflop.top/models/grok-4.7) · [English](https://model.dflop.top/en/models/grok-4.7) · [Markdown](https://model.dflop.top/models/grok-4.7.md)
 
 > xAI Grok 4.7, the latest flagship. 500K context, reasoning, image and video understanding, and video generation right in the playground.

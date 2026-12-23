@@ -1,12 +1,12 @@
 # typesafe API 价格与调用：
 
-> typesafe API pricing on XiaoZhan AIhub: 2 models (). Updated 2026-12-21.
+> typesafe API pricing on XiaoZhan AIhub: 2 models (). Updated 2026-12-22.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 typesafe 模型共 2 个（），一把 `sk-gpushare-` 密钥全都能调：。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-21 · [全部厂商](../README.md) · 
+数据更新于 2026-12-22 · [全部厂商](../README.md) · 
 
 ## 模型一览
 

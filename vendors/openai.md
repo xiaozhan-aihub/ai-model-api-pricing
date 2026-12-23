@@ -1,40 +1,42 @@
 # OpenAI API 价格与调用：GPT 对话模型、GPT-Image 生图
 
-> OpenAI API pricing on XiaoZhan AIhub: 32 models (GPT chat models and GPT-Image). Updated 2026-12-21.
+> OpenAI API pricing on XiaoZhan AIhub: 34 models (GPT chat models and GPT-Image). Updated 2026-12-22.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 32 个（对话大模型 23 个，图像生成 9 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 34 个（对话大模型 25 个，图像生成 9 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-21 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/openai)
+数据更新于 2026-12-22 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/openai)
 
 ## 模型一览
 
 | 模型 | 调用 ID | 类别 | 现价 | 上下文 | 折扣 |
 |---|---|---|---|---|---|
 | [Codex Auto Review](#codex-auto-review) | `codex-auto-review` | 对话大模型 | 输入 ¥0.4044 / 输出 ¥2.426 每百万 token | 272K | 3 折 |
+| [GPT-5.5-gf](#gpt-5.5-gf) | `gpt-5.5-gf` | 对话大模型 | 输入 ¥33.7 / 输出 ¥202.2 每百万 token | 1.05M | — |
 | [GPT-5.6 Luna](#gpt-5.6-luna) | `gpt-5.6-luna` | 对话大模型 | 输入 ¥0.4044 / 输出 ¥2.426 每百万 token | 1M | 3 折 |
-| [GPT-5.6 Luna-bd](#gpt-5.6-luna-bd) | `gpt-5.6-luna-bd` | 对话大模型 | 输入 ¥1.348 / 输出 ¥8.088 每百万 token | 1.05M | — |
+| [GPT-5.6 Luna-gf](#gpt-5.6-luna-gf) | `gpt-5.6-luna-gf` | 对话大模型 | 输入 ¥1.348 / 输出 ¥8.088 每百万 token | 1.05M | — |
 | [GPT-5.6 Sol](#gpt-5.6-sol) | `gpt-5.6-sol` | 对话大模型 | 输入 ¥10.11 / 输出 ¥60.66 每百万 token | 1M | 3 折 |
-| [GPT-5.6 Sol-bd](#gpt-5.6-sol-bd) | `gpt-5.6-sol-bd` | 对话大模型 | 输入 ¥26.96 / 输出 ¥134.8 每百万 token | 1.05M | — |
+| [GPT-5.6 Sol-gf](#gpt-5.6-sol-gf) | `gpt-5.6-sol-gf` | 对话大模型 | 输入 ¥33.7 / 输出 ¥202.2 每百万 token | 1.05M | — |
 | [GPT-5.6 Terra](#gpt-5.6-terra) | `gpt-5.6-terra` | 对话大模型 | 输入 ¥10.11 / 输出 ¥60.66 每百万 token | 1M | 3 折 |
-| [GPT-5.6 Terra-bd](#gpt-5.6-terra-bd) | `gpt-5.6-terra-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥80.88 每百万 token | 1.05M | — |
+| [GPT-5.6 Terra-gf](#gpt-5.6-terra-gf) | `gpt-5.6-terra-gf` | 对话大模型 | 输入 ¥13.48 / 输出 ¥80.88 每百万 token | 1.05M | — |
 | [GPT-6](#gpt-6) | `gpt-6` | 对话大模型 | 输入 ¥20.22 / 输出 ¥101.1 每百万 token | 1.05M | 3 折 |
 | [GPT-6 Astra](#gpt-6-astra) | `gpt-6-astra` | 对话大模型 | 输入 ¥20.22 / 输出 ¥101.1 每百万 token | 1.05M | 3 折 |
-| [GPT-6 Astra-bd](#gpt-6-astra-bd) | `gpt-6-astra-bd` | 对话大模型 | 输入 ¥67.4 / 输出 ¥337 每百万 token | 1.05M | — |
+| [GPT-6 Astra-gf](#gpt-6-astra-gf) | `gpt-6-astra-gf` | 对话大模型 | 输入 ¥67.4 / 输出 ¥337 每百万 token | 1.05M | — |
 | [GPT-6 Luna](#gpt-6-luna) | `gpt-6-luna` | 对话大模型 | 输入 ¥0.2022 / 输出 ¥1.011 每百万 token | 1.05M | 3 折 |
-| [GPT-6 Luna-bd](#gpt-6-luna-bd) | `gpt-6-luna-bd` | 对话大模型 | 输入 ¥0.674 / 输出 ¥3.37 每百万 token | 1.05M | — |
+| [GPT-6 Luna-gf](#gpt-6-luna-gf) | `gpt-6-luna-gf` | 对话大模型 | 输入 ¥0.674 / 输出 ¥3.37 每百万 token | 1.05M | — |
 | [GPT-6 Sol](#gpt-6-sol) | `gpt-6-sol` | 对话大模型 | 输入 ¥4.044 / 输出 ¥20.22 每百万 token | 1.05M | 3 折 |
-| [GPT-6 Sol-bd](#gpt-6-sol-bd) | `gpt-6-sol-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
+| [GPT-6 Sol-gf](#gpt-6-sol-gf) | `gpt-6-sol-gf` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
 | [GPT-6.1 Sol](#gpt-6.1-sol) | `gpt-6.1-sol` | 对话大模型 | 输入 ¥4.044 / 输出 ¥20.22 每百万 token | 1.05M | 3 折 |
-| [GPT-6.1 Sol-bd](#gpt-6.1-sol-bd) | `gpt-6.1-sol-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
+| [GPT-6.1 Sol-gf](#gpt-6.1-sol-gf) | `gpt-6.1-sol-gf` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
 | [GPT-6.1 Terra](#gpt-6.1-terra) | `gpt-6.1-terra` | 对话大模型 | 输入 ¥2.022 / 输出 ¥10.11 每百万 token | 1.05M | 3 折 |
+| [GPT-6.1 Terra-gf](#gpt-6.1-terra-gf) | `gpt-6.1-terra-gf` | 对话大模型 | 输入 ¥6.74 / 输出 ¥33.7 每百万 token | 1.05M | — |
 | [GPT-6.2 Astra](#gpt-6.2-astra) | `gpt-6.2-astra` | 对话大模型 | 输入 ¥16.18 / 输出 ¥80.88 每百万 token | 1.05M | 3 折 |
-| [GPT-6.2 Astra-bd](#gpt-6.2-astra-bd) | `gpt-6.2-astra-bd` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1.05M | — |
+| [GPT-6.2 Astra-gf](#gpt-6.2-astra-gf) | `gpt-6.2-astra-gf` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1.05M | — |
 | [GPT-6.2 Sol](#gpt-6.2-sol) | `gpt-6.2-sol` | 对话大模型 | 输入 ¥4.044 / 输出 ¥20.22 每百万 token | 1.05M | 3 折 |
-| [GPT-6.2 Sol-bd](#gpt-6.2-sol-bd) | `gpt-6.2-sol-bd` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
+| [GPT-6.2 Sol-gf](#gpt-6.2-sol-gf) | `gpt-6.2-sol-gf` | 对话大模型 | 输入 ¥13.48 / 输出 ¥67.4 每百万 token | 1.05M | — |
 | [GPT-6.3 Astra](#gpt-6.3-astra) | `gpt-6.3-astra` | 对话大模型 | 输入 ¥16.18 / 输出 ¥80.88 每百万 token | 1.05M | 3 折 |
-| [GPT-6.3 Astra-bd](#gpt-6.3-astra-bd) | `gpt-6.3-astra-bd` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1.05M | — |
+| [GPT-6.3 Astra-gf](#gpt-6.3-astra-gf) | `gpt-6.3-astra-gf` | 对话大模型 | 输入 ¥53.92 / 输出 ¥269.6 每百万 token | 1.05M | — |
 | [GPT-Image 2](#gpt-image-2) | `gpt-image-2` | 图像生成 | ¥0.3 / 张 | — | — |
 | [GPT-Image 2-bd](#gpt-image-2-bd) | `gpt-image-2-bd` | 图像生成 | ¥1.138 / 张 | — | — |
 | [GPT-Image 2.5 Flare](#gpt-image-2.5-flare) | `gpt-image-2.5-flare` | 图像生成 | ¥0.3 / 张 | — | — |
@@ -71,6 +73,27 @@ Codex「帮我批准」(Approve for me)背后的审批复核模型 —— 内核
 
 > The review model behind Codex's "Approve for me": the kernel asks it whether each risky action is safe and only interrupts you when it judges an action dangerous. Officially marked as an internal model; 272K context, with tools, image input, web search and image generation ready to use.
 
+<a id="gpt-5.5-gf"></a>
+
+### GPT-5.5-gf
+
+调用 ID `gpt-5.5-gf` · 对话大模型 · 上架 2026-04-24
+
+OpenAI GPT-5.5(官方线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 2022 积分 ≈ ¥33.7 ≈ $5 |
+| 输出 · 每百万 token | 12132 积分 ≈ ¥202.2 ≈ $30 |
+| 缓存命中输入 · 每百万 token | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
+
+- 上下文 1.05M token，最大输出 128K token
+- 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 模型页：[model.dflop.top/models/gpt-5.5-gf](https://model.dflop.top/models/gpt-5.5-gf) · [English](https://model.dflop.top/en/models/gpt-5.5-gf) · [Markdown](https://model.dflop.top/models/gpt-5.5-gf.md)
+
+> OpenAI GPT-5.5 (official line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
+
 <a id="gpt-5.6-luna"></a>
 
 ### GPT-5.6 Luna
@@ -95,13 +118,13 @@ OpenAI GPT-5.6 系列前沿模型(Luna 档),1M 上下文。Reasoning effort 可�
 
 > OpenAI GPT-5.6 frontier model (Luna tier). 1M context, adjustable reasoning effort, with web search and image generation ready to use.
 
-<a id="gpt-5.6-luna-bd"></a>
+<a id="gpt-5.6-luna-gf"></a>
 
-### GPT-5.6 Luna-bd
+### GPT-5.6 Luna-gf
 
-调用 ID `gpt-5.6-luna-bd` · 对话大模型 · 上架 2026-10-26
+调用 ID `gpt-5.6-luna-gf` · 对话大模型 · 上架 2026-12-22
 
-OpenAI GPT-5.6 系列 Luna 档(bd 线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+OpenAI GPT-5.6 系列 Luna 档(官方线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -112,9 +135,9 @@ OpenAI GPT-5.6 系列 Luna 档(bd 线路),1.05M 上下文,按 OpenAI 官方价�
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/gpt-5.6-luna-bd](https://model.dflop.top/models/gpt-5.6-luna-bd) · [English](https://model.dflop.top/en/models/gpt-5.6-luna-bd) · [Markdown](https://model.dflop.top/models/gpt-5.6-luna-bd.md)
+- 模型页：[model.dflop.top/models/gpt-5.6-luna-gf](https://model.dflop.top/models/gpt-5.6-luna-gf) · [English](https://model.dflop.top/en/models/gpt-5.6-luna-gf) · [Markdown](https://model.dflop.top/models/gpt-5.6-luna-gf.md)
 
-> OpenAI GPT-5.6 Luna tier (bd line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
+> OpenAI GPT-5.6 Luna tier (official line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-5.6-sol"></a>
 
@@ -140,26 +163,26 @@ OpenAI GPT-5.6 系列前沿模型(Sol 档),1M 上下文。Reasoning effort 可�
 
 > OpenAI GPT-5.6 frontier model (Sol tier). 1M context, adjustable reasoning effort, with web search and image generation ready to use.
 
-<a id="gpt-5.6-sol-bd"></a>
+<a id="gpt-5.6-sol-gf"></a>
 
-### GPT-5.6 Sol-bd
+### GPT-5.6 Sol-gf
 
-调用 ID `gpt-5.6-sol-bd` · 对话大模型 · 上架 2026-10-26
+调用 ID `gpt-5.6-sol-gf` · 对话大模型 · 上架 2026-12-22
 
-OpenAI GPT-5.6 系列 Sol 档(bd 线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+OpenAI GPT-5.6 系列 Sol 档(官方线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
-| 输入 · 每百万 token | 1617.6 积分 ≈ ¥26.96 ≈ $4 |
-| 输出 · 每百万 token | 8088 积分 ≈ ¥134.8 ≈ $20 |
-| 缓存命中输入 · 每百万 token | 161.76 积分 ≈ ¥2.696 ≈ $0.4 |
+| 输入 · 每百万 token | 2022 积分 ≈ ¥33.7 ≈ $5 |
+| 输出 · 每百万 token | 12132 积分 ≈ ¥202.2 ≈ $30 |
+| 缓存命中输入 · 每百万 token | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
 
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/gpt-5.6-sol-bd](https://model.dflop.top/models/gpt-5.6-sol-bd) · [English](https://model.dflop.top/en/models/gpt-5.6-sol-bd) · [Markdown](https://model.dflop.top/models/gpt-5.6-sol-bd.md)
+- 模型页：[model.dflop.top/models/gpt-5.6-sol-gf](https://model.dflop.top/models/gpt-5.6-sol-gf) · [English](https://model.dflop.top/en/models/gpt-5.6-sol-gf) · [Markdown](https://model.dflop.top/models/gpt-5.6-sol-gf.md)
 
-> OpenAI GPT-5.6 Sol tier (bd line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
+> OpenAI GPT-5.6 Sol tier (official line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-5.6-terra"></a>
 
@@ -185,13 +208,13 @@ OpenAI GPT-5.6 系列前沿模型(Terra 档),1M 上下文。Reasoning effort 可
 
 > OpenAI GPT-5.6 frontier model (Terra tier). 1M context, adjustable reasoning effort, with web search and image generation ready to use.
 
-<a id="gpt-5.6-terra-bd"></a>
+<a id="gpt-5.6-terra-gf"></a>
 
-### GPT-5.6 Terra-bd
+### GPT-5.6 Terra-gf
 
-调用 ID `gpt-5.6-terra-bd` · 对话大模型 · 上架 2026-10-26
+调用 ID `gpt-5.6-terra-gf` · 对话大模型 · 上架 2026-12-22
 
-OpenAI GPT-5.6 系列 Terra 档(bd 线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+OpenAI GPT-5.6 系列 Terra 档(官方线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -202,9 +225,9 @@ OpenAI GPT-5.6 系列 Terra 档(bd 线路),1.05M 上下文,按 OpenAI 官方价�
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/gpt-5.6-terra-bd](https://model.dflop.top/models/gpt-5.6-terra-bd) · [English](https://model.dflop.top/en/models/gpt-5.6-terra-bd) · [Markdown](https://model.dflop.top/models/gpt-5.6-terra-bd.md)
+- 模型页：[model.dflop.top/models/gpt-5.6-terra-gf](https://model.dflop.top/models/gpt-5.6-terra-gf) · [English](https://model.dflop.top/en/models/gpt-5.6-terra-gf) · [Markdown](https://model.dflop.top/models/gpt-5.6-terra-gf.md)
 
-> OpenAI GPT-5.6 Terra tier (bd line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
+> OpenAI GPT-5.6 Terra tier (official line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-6"></a>
 
@@ -254,13 +277,13 @@ OpenAI GPT-6 系列旗舰(Astra 档),1.05M 上下文。Reasoning effort 可调,W
 
 > OpenAI GPT-6 flagship (Astra tier). 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
 
-<a id="gpt-6-astra-bd"></a>
+<a id="gpt-6-astra-gf"></a>
 
-### GPT-6 Astra-bd
+### GPT-6 Astra-gf
 
-调用 ID `gpt-6-astra-bd` · 对话大模型 · 上架 2026-10-26
+调用 ID `gpt-6-astra-gf` · 对话大模型 · 上架 2026-12-22
 
-OpenAI GPT-6 系列旗舰 Astra 档(bd 线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+OpenAI GPT-6 系列旗舰 Astra 档(官方线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -271,9 +294,9 @@ OpenAI GPT-6 系列旗舰 Astra 档(bd 线路),1.05M 上下文,按 OpenAI 官方
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/gpt-6-astra-bd](https://model.dflop.top/models/gpt-6-astra-bd) · [English](https://model.dflop.top/en/models/gpt-6-astra-bd) · [Markdown](https://model.dflop.top/models/gpt-6-astra-bd.md)
+- 模型页：[model.dflop.top/models/gpt-6-astra-gf](https://model.dflop.top/models/gpt-6-astra-gf) · [English](https://model.dflop.top/en/models/gpt-6-astra-gf) · [Markdown](https://model.dflop.top/models/gpt-6-astra-gf.md)
 
-> OpenAI GPT-6 flagship Astra tier (bd line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
+> OpenAI GPT-6 flagship Astra tier (official line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-6-luna"></a>
 
@@ -299,13 +322,13 @@ OpenAI GPT-6 系列 Luna 档,全系最省、面向高并发的专注型任务,1.
 
 > OpenAI GPT-6 Luna tier, the most economical of the series, for focused high-concurrency tasks. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
 
-<a id="gpt-6-luna-bd"></a>
+<a id="gpt-6-luna-gf"></a>
 
-### GPT-6 Luna-bd
+### GPT-6 Luna-gf
 
-调用 ID `gpt-6-luna-bd` · 对话大模型 · 上架 2026-10-26
+调用 ID `gpt-6-luna-gf` · 对话大模型 · 上架 2026-12-22
 
-OpenAI GPT-6 系列 Luna 档,全系最省(bd 线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+OpenAI GPT-6 系列 Luna 档,全系最省(官方线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -316,9 +339,9 @@ OpenAI GPT-6 系列 Luna 档,全系最省(bd 线路),1.05M 上下文,按 OpenAI 
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/gpt-6-luna-bd](https://model.dflop.top/models/gpt-6-luna-bd) · [English](https://model.dflop.top/en/models/gpt-6-luna-bd) · [Markdown](https://model.dflop.top/models/gpt-6-luna-bd.md)
+- 模型页：[model.dflop.top/models/gpt-6-luna-gf](https://model.dflop.top/models/gpt-6-luna-gf) · [English](https://model.dflop.top/en/models/gpt-6-luna-gf) · [Markdown](https://model.dflop.top/models/gpt-6-luna-gf.md)
 
-> OpenAI GPT-6 Luna tier, the most economical of the series (bd line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
+> OpenAI GPT-6 Luna tier, the most economical of the series (official line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-6-sol"></a>
 
@@ -344,13 +367,13 @@ OpenAI GPT-6 系列 Sol 档,面向复杂编码与智能体工作流,1.05M 上下
 
 > OpenAI GPT-6 Sol tier, for complex coding and agent workflows. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
 
-<a id="gpt-6-sol-bd"></a>
+<a id="gpt-6-sol-gf"></a>
 
-### GPT-6 Sol-bd
+### GPT-6 Sol-gf
 
-调用 ID `gpt-6-sol-bd` · 对话大模型 · 上架 2026-10-26
+调用 ID `gpt-6-sol-gf` · 对话大模型 · 上架 2026-12-22
 
-OpenAI GPT-6 系列 Sol 档,面向复杂编码与智能体工作流(bd 线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+OpenAI GPT-6 系列 Sol 档,面向复杂编码与智能体工作流(官方线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -361,9 +384,9 @@ OpenAI GPT-6 系列 Sol 档,面向复杂编码与智能体工作流(bd 线路),1
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/gpt-6-sol-bd](https://model.dflop.top/models/gpt-6-sol-bd) · [English](https://model.dflop.top/en/models/gpt-6-sol-bd) · [Markdown](https://model.dflop.top/models/gpt-6-sol-bd.md)
+- 模型页：[model.dflop.top/models/gpt-6-sol-gf](https://model.dflop.top/models/gpt-6-sol-gf) · [English](https://model.dflop.top/en/models/gpt-6-sol-gf) · [Markdown](https://model.dflop.top/models/gpt-6-sol-gf.md)
 
-> OpenAI GPT-6 Sol tier, for complex coding and agent workflows (bd line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
+> OpenAI GPT-6 Sol tier, for complex coding and agent workflows (official line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-6.1-sol"></a>
 
@@ -389,13 +412,13 @@ OpenAI GPT-6.1 Sol,以低于 GPT-6 Astra 的价格提供接近 Astra 的复杂�
 
 > OpenAI GPT-6.1 Sol: close to GPT-6 Astra on complex coding, computer use and professional work at a lower price. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
 
-<a id="gpt-6.1-sol-bd"></a>
+<a id="gpt-6.1-sol-gf"></a>
 
-### GPT-6.1 Sol-bd
+### GPT-6.1 Sol-gf
 
-调用 ID `gpt-6.1-sol-bd` · 对话大模型 · 上架 2026-10-26
+调用 ID `gpt-6.1-sol-gf` · 对话大模型 · 上架 2026-12-22
 
-OpenAI GPT-6.1 Sol(bd 线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+OpenAI GPT-6.1 Sol(官方线路),1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -406,9 +429,9 @@ OpenAI GPT-6.1 Sol(bd 线路),1.05M 上下文,按 OpenAI 官方价计费。推�
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/gpt-6.1-sol-bd](https://model.dflop.top/models/gpt-6.1-sol-bd) · [English](https://model.dflop.top/en/models/gpt-6.1-sol-bd) · [Markdown](https://model.dflop.top/models/gpt-6.1-sol-bd.md)
+- 模型页：[model.dflop.top/models/gpt-6.1-sol-gf](https://model.dflop.top/models/gpt-6.1-sol-gf) · [English](https://model.dflop.top/en/models/gpt-6.1-sol-gf) · [Markdown](https://model.dflop.top/models/gpt-6.1-sol-gf.md)
 
-> OpenAI GPT-6.1 Sol (bd line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
+> OpenAI GPT-6.1 Sol (official line). 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-6.1-terra"></a>
 
@@ -434,6 +457,27 @@ OpenAI GPT-6.1 Terra,快速高效的新一代模型,擅长视觉推理、精确�
 
 > OpenAI GPT-6.1 Terra, a fast and efficient new-generation model, strong at visual reasoning, precise computer use and clear, natural writing. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
 
+<a id="gpt-6.1-terra-gf"></a>
+
+### GPT-6.1 Terra-gf
+
+调用 ID `gpt-6.1-terra-gf` · 对话大模型 · 上架 2026-12-22
+
+OpenAI GPT-6.1 Terra(官方线路),1.05M 上下文,按 OpenAI 官方价计费。快速高效,擅长视觉推理与清晰自然的写作;推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+
+| 计价项 | 价格 |
+|---|---|
+| 输入 · 每百万 token | 404.4 积分 ≈ ¥6.74 ≈ $1 |
+| 输出 · 每百万 token | 2022 积分 ≈ ¥33.7 ≈ $5 |
+| 缓存命中输入 · 每百万 token | 20.22 积分 ≈ ¥0.337 ≈ $0.05 |
+
+- 上下文 1.05M token，最大输出 128K token
+- 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
+- 模型页：[model.dflop.top/models/gpt-6.1-terra-gf](https://model.dflop.top/models/gpt-6.1-terra-gf) · [English](https://model.dflop.top/en/models/gpt-6.1-terra-gf) · [Markdown](https://model.dflop.top/models/gpt-6.1-terra-gf.md)
+
+> OpenAI GPT-6.1 Terra (official line). 1.05M context, billed at OpenAI's list price. Fast and efficient, strong at visual reasoning and clear, natural writing; adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts are priced in a separate tier. OpenAI Chat and Responses protocols.
+
 <a id="gpt-6.2-astra"></a>
 
 ### GPT-6.2 Astra
@@ -458,13 +502,13 @@ OpenAI GPT-6.2 Astra,GPT-6.2 系列中能力最强的一档,面向高难度推�
 
 > OpenAI GPT-6.2 Astra, the most capable tier of GPT-6.2, built for demanding reasoning and coding. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
 
-<a id="gpt-6.2-astra-bd"></a>
+<a id="gpt-6.2-astra-gf"></a>
 
-### GPT-6.2 Astra-bd
+### GPT-6.2 Astra-gf
 
-调用 ID `gpt-6.2-astra-bd` · 对话大模型 · 上架 2026-11-24
+调用 ID `gpt-6.2-astra-gf` · 对话大模型 · 上架 2026-12-22
 
-OpenAI GPT-6.2 Astra(bd 线路),GPT-6.2 系列中能力最强的一档,面向高难度推理与编码,1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+OpenAI GPT-6.2 Astra(官方线路),GPT-6.2 系列中能力最强的一档,面向高难度推理与编码,1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -475,9 +519,9 @@ OpenAI GPT-6.2 Astra(bd 线路),GPT-6.2 系列中能力最强的一档,面向高
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/gpt-6.2-astra-bd](https://model.dflop.top/models/gpt-6.2-astra-bd) · [English](https://model.dflop.top/en/models/gpt-6.2-astra-bd) · [Markdown](https://model.dflop.top/models/gpt-6.2-astra-bd.md)
+- 模型页：[model.dflop.top/models/gpt-6.2-astra-gf](https://model.dflop.top/models/gpt-6.2-astra-gf) · [English](https://model.dflop.top/en/models/gpt-6.2-astra-gf) · [Markdown](https://model.dflop.top/models/gpt-6.2-astra-gf.md)
 
-> OpenAI GPT-6.2 Astra (bd line), the most capable GPT-6.2 tier, for hard reasoning and coding. 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts have their own price tier. OpenAI Chat and Responses protocols.
+> OpenAI GPT-6.2 Astra (official line), the most capable GPT-6.2 tier, for hard reasoning and coding. 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts have their own price tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-6.2-sol"></a>
 
@@ -503,13 +547,13 @@ OpenAI GPT-6.2 Sol,面向日常编码与智能体工作流的主力档,1.05M 上
 
 > OpenAI GPT-6.2 Sol, the everyday tier for coding and agent workflows. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
 
-<a id="gpt-6.2-sol-bd"></a>
+<a id="gpt-6.2-sol-gf"></a>
 
-### GPT-6.2 Sol-bd
+### GPT-6.2 Sol-gf
 
-调用 ID `gpt-6.2-sol-bd` · 对话大模型 · 上架 2026-11-24
+调用 ID `gpt-6.2-sol-gf` · 对话大模型 · 上架 2026-12-22
 
-OpenAI GPT-6.2 Sol(bd 线路),面向日常编码与智能体工作流的主力档,1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+OpenAI GPT-6.2 Sol(官方线路),面向日常编码与智能体工作流的主力档,1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -520,9 +564,9 @@ OpenAI GPT-6.2 Sol(bd 线路),面向日常编码与智能体工作流的主力�
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/gpt-6.2-sol-bd](https://model.dflop.top/models/gpt-6.2-sol-bd) · [English](https://model.dflop.top/en/models/gpt-6.2-sol-bd) · [Markdown](https://model.dflop.top/models/gpt-6.2-sol-bd.md)
+- 模型页：[model.dflop.top/models/gpt-6.2-sol-gf](https://model.dflop.top/models/gpt-6.2-sol-gf) · [English](https://model.dflop.top/en/models/gpt-6.2-sol-gf) · [Markdown](https://model.dflop.top/models/gpt-6.2-sol-gf.md)
 
-> OpenAI GPT-6.2 Sol (bd line), the everyday tier for coding and agent workflows. 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts have their own price tier. OpenAI Chat and Responses protocols.
+> OpenAI GPT-6.2 Sol (official line), the everyday tier for coding and agent workflows. 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts have their own price tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-6.3-astra"></a>
 
@@ -548,13 +592,13 @@ OpenAI GPT-6.3 Astra,OpenAI 当前旗舰,面向最难的推理、编码与专业
 
 > OpenAI GPT-6.3 Astra, OpenAI's current flagship for the hardest reasoning, coding and professional work. 1.05M context, adjustable reasoning effort, with web search and image generation ready to use; very long prompts are priced in a separate tier.
 
-<a id="gpt-6.3-astra-bd"></a>
+<a id="gpt-6.3-astra-gf"></a>
 
-### GPT-6.3 Astra-bd
+### GPT-6.3 Astra-gf
 
-调用 ID `gpt-6.3-astra-bd` · 对话大模型 · 上架 2026-12-17
+调用 ID `gpt-6.3-astra-gf` · 对话大模型 · 上架 2026-12-22
 
-OpenAI GPT-6.3 Astra(bd 线路),OpenAI 当前旗舰,面向最难的推理、编码与专业工作,1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
+OpenAI GPT-6.3 Astra(官方线路),OpenAI 当前旗舰,面向最难的推理、编码与专业工作,1.05M 上下文,按 OpenAI 官方价计费。推理强度可调,支持联网搜索、读图、文件输入与工具调用;超长 prompt 另有分档价。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -565,9 +609,9 @@ OpenAI GPT-6.3 Astra(bd 线路),OpenAI 当前旗舰,面向最难的推理、编�
 - 上下文 1.05M token，最大输出 128K token
 - 能力：读图、文件输入、工具调用、思考模式（推理强度 low / medium / high / xhigh / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/gpt-6.3-astra-bd](https://model.dflop.top/models/gpt-6.3-astra-bd) · [English](https://model.dflop.top/en/models/gpt-6.3-astra-bd) · [Markdown](https://model.dflop.top/models/gpt-6.3-astra-bd.md)
+- 模型页：[model.dflop.top/models/gpt-6.3-astra-gf](https://model.dflop.top/models/gpt-6.3-astra-gf) · [English](https://model.dflop.top/en/models/gpt-6.3-astra-gf) · [Markdown](https://model.dflop.top/models/gpt-6.3-astra-gf.md)
 
-> OpenAI GPT-6.3 Astra (bd line), OpenAI's current flagship for the hardest reasoning, coding and professional work. 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts have their own price tier. OpenAI Chat and Responses protocols.
+> OpenAI GPT-6.3 Astra (official line), OpenAI's current flagship for the hardest reasoning, coding and professional work. 1.05M context, billed at OpenAI's list price. Adjustable reasoning effort; web search, image input, file input and tool calling; very long prompts have their own price tier. OpenAI Chat and Responses protocols.
 
 <a id="gpt-image-2"></a>
 
@@ -783,7 +827,7 @@ print(result.data[0].url)  # 临时链接（约 24 小时），请转存
 
 ## English
 
-32 OpenAI models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (GPT chat models and GPT-Image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`).
+34 OpenAI models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (GPT chat models and GPT-Image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`).
 
 ---
 

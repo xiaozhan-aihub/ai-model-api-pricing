@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-21T19:26:21Z",
+  "updated_at": "2026-12-22T23:12:03Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 187,
+  "count": 201,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -240,8 +240,8 @@
       "promotion_factor": null
     },
     {
-      "id": "gpt-5.6-luna-bd",
-      "name": "GPT-5.6 Luna-bd",
+      "id": "gpt-5.5-gf",
+      "name": "GPT-5.5-gf",
       "vendor": "openai",
       "category": "text",
       "category_label": "文本对话",
@@ -254,9 +254,47 @@
         "Web search",
         "JSON mode"
       ],
-      "released_at": "2026-10-26",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gpt-5.6-luna-bd",
+      "released_at": "2026-04-24",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-5.5-gf",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "output_per_1m_tokens": {
+          "credits": 12132,
+          "cny": 202.2,
+          "usd": 30
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "gpt-5.6-luna-gf",
+      "name": "GPT-5.6 Luna-gf",
+      "vendor": "openai",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1050000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-5.6-luna-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 80.88,
@@ -278,8 +316,8 @@
       "promotion_factor": null
     },
     {
-      "id": "gpt-5.6-sol-bd",
-      "name": "GPT-5.6 Sol-bd",
+      "id": "gpt-5.6-sol-gf",
+      "name": "GPT-5.6 Sol-gf",
       "vendor": "openai",
       "category": "text",
       "category_label": "文本对话",
@@ -292,32 +330,32 @@
         "Web search",
         "JSON mode"
       ],
-      "released_at": "2026-10-26",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gpt-5.6-sol-bd",
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-5.6-sol-gf",
       "price": {
         "input_per_1m_tokens": {
-          "credits": 1617.6,
-          "cny": 26.96,
-          "usd": 4
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
         },
         "output_per_1m_tokens": {
-          "credits": 8088,
-          "cny": 134.8,
-          "usd": 20
+          "credits": 12132,
+          "cny": 202.2,
+          "usd": 30
         },
         "cached_input_per_1m_tokens": {
-          "credits": 161.76,
-          "cny": 2.696,
-          "usd": 0.4
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
         }
       },
       "list_price": null,
       "promotion_factor": null
     },
     {
-      "id": "gpt-5.6-terra-bd",
-      "name": "GPT-5.6 Terra-bd",
+      "id": "gpt-5.6-terra-gf",
+      "name": "GPT-5.6 Terra-gf",
       "vendor": "openai",
       "category": "text",
       "category_label": "文本对话",
@@ -330,9 +368,9 @@
         "Web search",
         "JSON mode"
       ],
-      "released_at": "2026-10-26",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gpt-5.6-terra-bd",
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-5.6-terra-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 808.8,
@@ -484,8 +522,8 @@
       "promotion_factor": 0.3
     },
     {
-      "id": "gpt-6-astra-bd",
-      "name": "GPT-6 Astra-bd",
+      "id": "gpt-6-astra-gf",
+      "name": "GPT-6 Astra-gf",
       "vendor": "openai",
       "category": "text",
       "category_label": "文本对话",
@@ -498,9 +536,9 @@
         "Web search",
         "JSON mode"
       ],
-      "released_at": "2026-10-26",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gpt-6-astra-bd",
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-6-astra-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 4044,
@@ -587,8 +625,8 @@
       "promotion_factor": 0.3
     },
     {
-      "id": "gpt-6-luna-bd",
-      "name": "GPT-6 Luna-bd",
+      "id": "gpt-6-luna-gf",
+      "name": "GPT-6 Luna-gf",
       "vendor": "openai",
       "category": "text",
       "category_label": "文本对话",
@@ -601,9 +639,9 @@
         "Web search",
         "JSON mode"
       ],
-      "released_at": "2026-10-26",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gpt-6-luna-bd",
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-6-luna-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 40.44,
@@ -690,8 +728,8 @@
       "promotion_factor": 0.3
     },
     {
-      "id": "gpt-6-sol-bd",
-      "name": "GPT-6 Sol-bd",
+      "id": "gpt-6-sol-gf",
+      "name": "GPT-6 Sol-gf",
       "vendor": "openai",
       "category": "text",
       "category_label": "文本对话",
@@ -704,9 +742,9 @@
         "Web search",
         "JSON mode"
       ],
-      "released_at": "2026-10-26",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gpt-6-sol-bd",
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-6-sol-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 808.8,
@@ -793,8 +831,8 @@
       "promotion_factor": 0.3
     },
     {
-      "id": "gpt-6.1-sol-bd",
-      "name": "GPT-6.1 Sol-bd",
+      "id": "gpt-6.1-sol-gf",
+      "name": "GPT-6.1 Sol-gf",
       "vendor": "openai",
       "category": "text",
       "category_label": "文本对话",
@@ -807,9 +845,9 @@
         "Web search",
         "JSON mode"
       ],
-      "released_at": "2026-10-26",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gpt-6.1-sol-bd",
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-6.1-sol-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 808.8,
@@ -896,6 +934,44 @@
       "promotion_factor": 0.3
     },
     {
+      "id": "gpt-6.1-terra-gf",
+      "name": "GPT-6.1 Terra-gf",
+      "vendor": "openai",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1050000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-6.1-terra-gf",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 404.4,
+          "cny": 6.74,
+          "usd": 1
+        },
+        "output_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 20.22,
+          "cny": 0.337,
+          "usd": 0.05
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "gpt-6.2-astra",
       "name": "GPT-6.2 Astra",
       "vendor": "openai",
@@ -961,8 +1037,8 @@
       "promotion_factor": 0.3
     },
     {
-      "id": "gpt-6.2-astra-bd",
-      "name": "GPT-6.2 Astra-bd",
+      "id": "gpt-6.2-astra-gf",
+      "name": "GPT-6.2 Astra-gf",
       "vendor": "openai",
       "category": "text",
       "category_label": "文本对话",
@@ -975,9 +1051,9 @@
         "Web search",
         "JSON mode"
       ],
-      "released_at": "2026-11-24",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gpt-6.2-astra-bd",
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-6.2-astra-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 3235.2,
@@ -1064,8 +1140,8 @@
       "promotion_factor": 0.3
     },
     {
-      "id": "gpt-6.2-sol-bd",
-      "name": "GPT-6.2 Sol-bd",
+      "id": "gpt-6.2-sol-gf",
+      "name": "GPT-6.2 Sol-gf",
       "vendor": "openai",
       "category": "text",
       "category_label": "文本对话",
@@ -1078,9 +1154,9 @@
         "Web search",
         "JSON mode"
       ],
-      "released_at": "2026-11-24",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gpt-6.2-sol-bd",
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-6.2-sol-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 808.8,
@@ -1167,8 +1243,8 @@
       "promotion_factor": 0.3
     },
     {
-      "id": "gpt-6.3-astra-bd",
-      "name": "GPT-6.3 Astra-bd",
+      "id": "gpt-6.3-astra-gf",
+      "name": "GPT-6.3 Astra-gf",
       "vendor": "openai",
       "category": "text",
       "category_label": "文本对话",
@@ -1181,9 +1257,9 @@
         "Web search",
         "JSON mode"
       ],
-      "released_at": "2026-12-17",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gpt-6.3-astra-bd",
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/gpt-6.3-astra-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 3235.2,
@@ -1240,7 +1316,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-08",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/gpt-image-2.5-flare",
       "price": {
         "per_image": {
@@ -1505,8 +1581,8 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-fable-5-1-bd",
-      "name": "Claude Fable 5.1-bd",
+      "id": "claude-fable-5-1-aws",
+      "name": "Claude Fable 5.1-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -1519,8 +1595,8 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-fable-5-1-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-fable-5-1-aws",
       "price": {
         "input_per_1m_tokens": {
           "credits": 4044,
@@ -1542,8 +1618,46 @@
       "promotion_factor": null
     },
     {
-      "id": "claude-fable-5-2-bd",
-      "name": "Claude Fable 5.2-bd",
+      "id": "claude-fable-5-1-gf",
+      "name": "Claude Fable 5.1-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-fable-5-1-gf",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 4044,
+          "cny": 67.4,
+          "usd": 10
+        },
+        "output_per_1m_tokens": {
+          "credits": 20220,
+          "cny": 337,
+          "usd": 50
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 101.1,
+          "cny": 1.685,
+          "usd": 0.25
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-fable-5-2-aws",
+      "name": "Claude Fable 5.2-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -1556,8 +1670,8 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-fable-5-2-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-fable-5-2-aws",
       "price": {
         "input_per_1m_tokens": {
           "credits": 3235.2,
@@ -1579,8 +1693,46 @@
       "promotion_factor": null
     },
     {
-      "id": "claude-fable-5-bd",
-      "name": "Claude Fable 5-bd",
+      "id": "claude-fable-5-2-gf",
+      "name": "Claude Fable 5.2-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-fable-5-2-gf",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 3235.2,
+          "cny": 53.92,
+          "usd": 8
+        },
+        "output_per_1m_tokens": {
+          "credits": 16176,
+          "cny": 269.6,
+          "usd": 40
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 80.88,
+          "cny": 1.348,
+          "usd": 0.2
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-fable-5-aws",
+      "name": "Claude Fable 5-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -1593,8 +1745,46 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-fable-5-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-fable-5-aws",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 4044,
+          "cny": 67.4,
+          "usd": 10
+        },
+        "output_per_1m_tokens": {
+          "credits": 20220,
+          "cny": 337,
+          "usd": 50
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 404.4,
+          "cny": 6.74,
+          "usd": 1
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-fable-5-gf",
+      "name": "Claude Fable 5-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 200000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-fable-5-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 4044,
@@ -1670,8 +1860,8 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-haiku-4-5-20251001-bd",
-      "name": "Claude Haiku 4.5-bd",
+      "id": "claude-haiku-4-5-20251001-aws",
+      "name": "Claude Haiku 4.5-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -1684,8 +1874,46 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-haiku-4-5-20251001-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-haiku-4-5-20251001-aws",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 404.4,
+          "cny": 6.74,
+          "usd": 1
+        },
+        "output_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 40.44,
+          "cny": 0.674,
+          "usd": 0.1
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-haiku-4-5-20251001-gf",
+      "name": "Claude Haiku 4.5-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 200000,
+      "max_output_tokens": 64000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-haiku-4-5-20251001-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 404.4,
@@ -1721,7 +1949,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/claude-haiku-5-5",
       "price": {
         "input_per_1m_tokens": {
@@ -1760,8 +1988,8 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-haiku-5-5-bd",
-      "name": "Claude Haiku 5.5-bd",
+      "id": "claude-haiku-5-5-aws",
+      "name": "Claude Haiku 5.5-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -1774,8 +2002,46 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-haiku-5-5-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-haiku-5-5-aws",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 40.44,
+          "cny": 0.674,
+          "usd": 0.1
+        },
+        "output_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 4.044,
+          "cny": 0.0674,
+          "usd": 0.01
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-haiku-5-5-gf",
+      "name": "Claude Haiku 5.5-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-haiku-5-5-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 40.44,
@@ -1851,8 +2117,8 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-opus-4-5-20251101-bd",
-      "name": "Claude Opus 4.5-bd",
+      "id": "claude-opus-4-5-20251101-gf",
+      "name": "Claude Opus 4.5-gf",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -1862,11 +2128,12 @@
         "Image input",
         "Tool calling",
         "Thinking mode",
+        "Web search",
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-opus-4-5-20251101-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-5-20251101-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 2022,
@@ -1942,8 +2209,8 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-opus-4-6-bd",
-      "name": "Claude Opus 4.6-bd",
+      "id": "claude-opus-4-6-aws",
+      "name": "Claude Opus 4.6-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -1956,8 +2223,46 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-opus-4-6-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-6-aws",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "output_per_1m_tokens": {
+          "credits": 10110,
+          "cny": 168.5,
+          "usd": 25
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-opus-4-6-gf",
+      "name": "Claude Opus 4.6-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-6-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 2022,
@@ -2033,8 +2338,8 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-opus-4-7-bd",
-      "name": "Claude Opus 4.7-bd",
+      "id": "claude-opus-4-7-aws",
+      "name": "Claude Opus 4.7-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -2047,8 +2352,46 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-opus-4-7-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-7-aws",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "output_per_1m_tokens": {
+          "credits": 10110,
+          "cny": 168.5,
+          "usd": 25
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-opus-4-7-gf",
+      "name": "Claude Opus 4.7-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-7-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 2022,
@@ -2124,8 +2467,8 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-opus-4-8-bd",
-      "name": "Claude Opus 4.8-bd",
+      "id": "claude-opus-4-8-aws",
+      "name": "Claude Opus 4.8-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -2138,8 +2481,46 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-opus-4-8-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-8-aws",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "output_per_1m_tokens": {
+          "credits": 10110,
+          "cny": 168.5,
+          "usd": 25
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-opus-4-8-gf",
+      "name": "Claude Opus 4.8-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-4-8-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 2022,
@@ -2269,8 +2650,8 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-opus-5-5-bd",
-      "name": "Claude Opus 5.5-bd",
+      "id": "claude-opus-5-5-aws",
+      "name": "Claude Opus 5.5-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -2283,8 +2664,8 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-opus-5-5-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-5-5-aws",
       "price": {
         "input_per_1m_tokens": {
           "credits": 1617.6,
@@ -2306,8 +2687,46 @@
       "promotion_factor": null
     },
     {
-      "id": "claude-opus-5-bd",
-      "name": "Claude Opus 5-bd",
+      "id": "claude-opus-5-5-gf",
+      "name": "Claude Opus 5.5-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-5-5-gf",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 1617.6,
+          "cny": 26.96,
+          "usd": 4
+        },
+        "output_per_1m_tokens": {
+          "credits": 8088,
+          "cny": 134.8,
+          "usd": 20
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 80.88,
+          "cny": 1.348,
+          "usd": 0.2
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-opus-5-aws",
+      "name": "Claude Opus 5-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -2320,8 +2739,46 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-opus-5-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-5-aws",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 2022,
+          "cny": 33.7,
+          "usd": 5
+        },
+        "output_per_1m_tokens": {
+          "credits": 10110,
+          "cny": 168.5,
+          "usd": 25
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 202.2,
+          "cny": 3.37,
+          "usd": 0.5
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-opus-5-gf",
+      "name": "Claude Opus 5-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-opus-5-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 2022,
@@ -2451,8 +2908,8 @@
       "promotion_factor": 0.6
     },
     {
-      "id": "claude-sonnet-4-6-bd",
-      "name": "Claude Sonnet 4.6-bd",
+      "id": "claude-sonnet-4-6-aws",
+      "name": "Claude Sonnet 4.6-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -2465,8 +2922,46 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-sonnet-4-6-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-sonnet-4-6-aws",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 1213.2,
+          "cny": 20.22,
+          "usd": 3
+        },
+        "output_per_1m_tokens": {
+          "credits": 6066,
+          "cny": 101.1,
+          "usd": 15
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 121.32,
+          "cny": 2.022,
+          "usd": 0.3
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-sonnet-4-6-gf",
+      "name": "Claude Sonnet 4.6-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-sonnet-4-6-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 1213.2,
@@ -2580,8 +3075,8 @@
       "promotion_factor": null
     },
     {
-      "id": "claude-sonnet-5-5-bd",
-      "name": "Claude Sonnet 5.5-bd",
+      "id": "claude-sonnet-5-5-aws",
+      "name": "Claude Sonnet 5.5-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -2594,8 +3089,8 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-sonnet-5-5-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-sonnet-5-5-aws",
       "price": {
         "input_per_1m_tokens": {
           "credits": 808.8,
@@ -2617,8 +3112,46 @@
       "promotion_factor": null
     },
     {
-      "id": "claude-sonnet-5-bd",
-      "name": "Claude Sonnet 5-bd",
+      "id": "claude-sonnet-5-5-gf",
+      "name": "Claude Sonnet 5.5-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-sonnet-5-5-gf",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 808.8,
+          "cny": 13.48,
+          "usd": 2
+        },
+        "output_per_1m_tokens": {
+          "credits": 4044,
+          "cny": 67.4,
+          "usd": 10
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 40.44,
+          "cny": 0.674,
+          "usd": 0.1
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-sonnet-5-aws",
+      "name": "Claude Sonnet 5-aws",
       "vendor": "anthropic",
       "category": "text",
       "category_label": "文本对话",
@@ -2631,8 +3164,46 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/claude-sonnet-5-bd",
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-sonnet-5-aws",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 808.8,
+          "cny": 13.48,
+          "usd": 2
+        },
+        "output_per_1m_tokens": {
+          "credits": 4044,
+          "cny": 67.4,
+          "usd": 10
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 80.88,
+          "cny": 1.348,
+          "usd": 0.2
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "claude-sonnet-5-gf",
+      "name": "Claude Sonnet 5-gf",
+      "vendor": "anthropic",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 128000,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search",
+        "JSON mode"
+      ],
+      "released_at": null,
+      "updated_at": "2026-12-22T12:04:33Z",
+      "url": "https://model.dflop.top/models/claude-sonnet-5-gf",
       "price": {
         "input_per_1m_tokens": {
           "credits": 808.8,
@@ -2699,7 +3270,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-01-28",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.0",
       "price": {
         "per_video_second": {
@@ -2867,7 +3438,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-28",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/doubao-seedance-2.5",
       "price": {
         "per_video_second": {
@@ -3017,7 +3588,7 @@
         "Image generation"
       ],
       "released_at": "2026-01-28",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/doubao-seedream-5-0-260128",
       "price": {
         "per_image": {
@@ -3041,7 +3612,7 @@
         "Image generation"
       ],
       "released_at": "2026-06-28",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/doubao-seedream-5-0-pro-260628",
       "price": {
         "per_image": {
@@ -3579,7 +4150,7 @@
         "JSON mode"
       ],
       "released_at": "2026-02-01",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/gemini-3.1-pro-low",
       "price": {
         "input_per_1m_tokens": {
@@ -3878,43 +4449,6 @@
       "released_at": "2026-09-02",
       "updated_at": "2026-12-21T19:26:21Z",
       "url": "https://model.dflop.top/models/gemini-3.8-flash-bd",
-      "price": {
-        "input_per_1m_tokens": {
-          "credits": 303.3,
-          "cny": 5.055,
-          "usd": 0.75
-        },
-        "output_per_1m_tokens": {
-          "credits": 1516.5,
-          "cny": 25.275,
-          "usd": 3.75
-        },
-        "cached_input_per_1m_tokens": {
-          "credits": 30.33,
-          "cny": 0.5055,
-          "usd": 0.075
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "gemini-3.8-flash-nx",
-      "name": "Gemini 3.8 Flash-nx",
-      "vendor": "google",
-      "category": "text",
-      "category_label": "文本对话",
-      "context_window": 1000000,
-      "max_output_tokens": 65536,
-      "capabilities": [
-        "Image input",
-        "Tool calling",
-        "Thinking mode",
-        "JSON mode"
-      ],
-      "released_at": "2026-09-02",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/gemini-3.8-flash-nx",
       "price": {
         "input_per_1m_tokens": {
           "credits": 303.3,
@@ -4367,7 +4901,7 @@
         "Image generation"
       ],
       "released_at": "2026-10-06",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/nano-banana-2.1",
       "price": {
         "per_image": {
@@ -4833,7 +5367,7 @@
         "JSON mode"
       ],
       "released_at": "2026-10-19",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/MiniMax-M3.1-Flash",
       "price": {
         "input_per_1m_tokens": {
@@ -4870,7 +5404,7 @@
         "JSON mode"
       ],
       "released_at": "2026-12-03",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/MiniMax-M4",
       "price": {
         "input_per_1m_tokens": {
@@ -4902,7 +5436,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-09-24",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/minimax-h3",
       "price": {
         "per_video_second": {
@@ -5474,7 +6008,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-07-24",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T14:50:40Z",
       "url": "https://model.dflop.top/models/voice-clone-pro",
       "price": {},
       "list_price": null,
@@ -5640,7 +6174,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-12-07",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/happywan",
       "price": {
         "per_video_second": {
@@ -5754,7 +6288,7 @@
         "Image generation"
       ],
       "released_at": "2026-09-04",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/qwen-image-3.0-pro",
       "price": {
         "per_image": {
@@ -5904,7 +6438,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-09-04",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/wan3.0-video",
       "price": {
         "per_video_second": {
@@ -6181,7 +6715,7 @@
         "JSON mode"
       ],
       "released_at": "2026-11-04",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/hy4",
       "price": {
         "input_per_1m_tokens": {
@@ -6218,7 +6752,7 @@
         "JSON mode"
       ],
       "released_at": "2026-11-16",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/hy4-flash",
       "price": {
         "input_per_1m_tokens": {
@@ -6292,7 +6826,7 @@
         "JSON mode"
       ],
       "released_at": "2026-07-09",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T23:12:03Z",
       "url": "https://model.dflop.top/models/grok-4.5",
       "price": {
         "input_per_1m_tokens": {
@@ -6346,7 +6880,7 @@
         "JSON mode"
       ],
       "released_at": "2026-08-12",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T23:12:03Z",
       "url": "https://model.dflop.top/models/grok-4.6",
       "price": {
         "input_per_1m_tokens": {
@@ -6400,7 +6934,7 @@
         "JSON mode"
       ],
       "released_at": "2026-09-21",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T23:12:03Z",
       "url": "https://model.dflop.top/models/grok-4.7",
       "price": {
         "input_per_1m_tokens": {
@@ -6679,7 +7213,7 @@
         "JSON mode"
       ],
       "released_at": "2026-11-23",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-22T18:30:24Z",
       "url": "https://model.dflop.top/models/glm-5.4",
       "price": {
         "input_per_1m_tokens": {

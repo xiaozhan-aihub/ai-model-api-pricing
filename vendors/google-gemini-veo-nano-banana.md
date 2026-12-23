@@ -1,12 +1,12 @@
 # Google API 价格与调用：Gemini 对话、Nano Banana 生图、Veo 视频
 
-> Google API pricing on XiaoZhan AIhub: 36 models (Gemini, Nano Banana image and Veo video). Updated 2026-12-21.
+> Google API pricing on XiaoZhan AIhub: 35 models (Gemini, Nano Banana image and Veo video). Updated 2026-12-22.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 Google 模型共 36 个（对话大模型 20 个，图像生成 13 个，视频生成 3 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 Google 模型共 35 个（对话大模型 19 个，图像生成 13 个，视频生成 3 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-21 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/google)
+数据更新于 2026-12-22 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/google)
 
 ## 模型一览
 
@@ -25,7 +25,6 @@
 | [Gemini 3.7 Flash-bd](#gemini-3.7-flash-bd) | `gemini-3.7-flash-bd` | 对话大模型 | 输入 ¥5.055 / 输出 ¥25.27 每百万 token | 1M | — |
 | [Gemini 3.8 Flash](#gemini-3.8-flash) | `gemini-3.8-flash` | 对话大模型 | 输入 ¥2.527 / 输出 ¥12.64 每百万 token | 1M | 5 折 |
 | [Gemini 3.8 Flash-bd](#gemini-3.8-flash-bd) | `gemini-3.8-flash-bd` | 对话大模型 | 输入 ¥5.055 / 输出 ¥25.27 每百万 token | 1M | — |
-| [Gemini 3.8 Flash-nx](#gemini-3.8-flash-nx) | `gemini-3.8-flash-nx` | 对话大模型 | 输入 ¥5.055 / 输出 ¥25.27 每百万 token | 1M | — |
 | [Gemini 4 Argon](#gemini-4-argon) | `gemini-4-argon` | 对话大模型 | 输入 ¥6.74 / 输出 ¥33.7 每百万 token | 1M | 5 折 |
 | [Gemini 4 Argon-bd](#gemini-4-argon-bd) | `gemini-4-argon-bd` | 对话大模型 | 输入 ¥26.96 / 输出 ¥134.8 每百万 token | 1M | — |
 | [Gemini 4 Carbon](#gemini-4-carbon) | `gemini-4-carbon` | 对话大模型 | 输入 ¥6.74 / 输出 ¥33.7 每百万 token | 1M | 5 折 |
@@ -327,27 +326,6 @@ Google Gemini 3.8 Flash(bd 线路),1M 上下文,当前最强的 Flash 档,面向
 - 模型页：[model.dflop.top/models/gemini-3.8-flash-bd](https://model.dflop.top/models/gemini-3.8-flash-bd) · [English](https://model.dflop.top/en/models/gemini-3.8-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-3.8-flash-bd.md)
 
 > Google Gemini 3.8 Flash (bd line). 1M context, the strongest Flash tier for long-horizon coding and autonomous agents with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
-
-<a id="gemini-3.8-flash-nx"></a>
-
-### Gemini 3.8 Flash-nx
-
-调用 ID `gemini-3.8-flash-nx` · 对话大模型 · 上架 2026-09-02
-
-Google Gemini 3.8 Flash(nx 线路),1M 上下文,当前最强的 Flash 档,面向长程编码与自主智能体,默认带思考,按 Google 官方价计费。OpenAI 兼容 + Gemini 原生双协议。
-
-| 计价项 | 价格 |
-|---|---|
-| 输入 · 每百万 token | 303.3 积分 ≈ ¥5.055 ≈ $0.75 |
-| 输出 · 每百万 token | 1516.5 积分 ≈ ¥25.27 ≈ $3.75 |
-| 缓存命中输入 · 每百万 token | 30.33 积分 ≈ ¥0.5055 ≈ $0.075 |
-
-- 上下文 1M token，最大输出 64K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.8-flash-nx:generateContent`
-- 模型页：[model.dflop.top/models/gemini-3.8-flash-nx](https://model.dflop.top/models/gemini-3.8-flash-nx) · [English](https://model.dflop.top/en/models/gemini-3.8-flash-nx) · [Markdown](https://model.dflop.top/models/gemini-3.8-flash-nx.md)
-
-> Google Gemini 3.8 Flash (nx line). 1M context, the strongest Flash tier to date, for long-horizon coding and autonomous agents, thinking on by default, billed at Google's list price. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-4-argon"></a>
 
@@ -869,7 +847,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-36 Google models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Gemini, Nano Banana image and Veo video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
+35 Google models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Gemini, Nano Banana image and Veo video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 
