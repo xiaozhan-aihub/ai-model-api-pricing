@@ -1,20 +1,17 @@
 # 字节跳动 豆包 API 价格与调用：Seedance 视频、Seedream 生图
 
-> ByteDance (Doubao) API pricing on XiaoZhan AIhub: 14 models (Seedance video and Seedream image). Updated 2026-12-22.
+> ByteDance (Doubao) API pricing on XiaoZhan AIhub: 11 models (Seedance video and Seedream image). Updated 2026-12-23.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 字节跳动 豆包 模型共 14 个（图像生成 4 个，视频生成 10 个），一把 `sk-gpushare-` 密钥全都能调：生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 字节跳动 豆包 模型共 11 个（图像生成 1 个，视频生成 10 个），一把 `sk-gpushare-` 密钥全都能调：生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-22 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/bytedance)
+数据更新于 2026-12-23 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/bytedance)
 
 ## 模型一览
 
 | 模型 | 调用 ID | 类别 | 现价 | 上下文 | 折扣 |
 |---|---|---|---|---|---|
-| [Seedream 4.0](#doubao-seedream-4-0-250828) | `doubao-seedream-4-0-250828` | 图像生成 | ¥0.18 / 张 | — | — |
-| [Seedream 4.5](#doubao-seedream-4-5-251128) | `doubao-seedream-4-5-251128` | 图像生成 | ¥0.225 / 张 | — | — |
-| [Seedream 5.0](#doubao-seedream-5-0-260128) | `doubao-seedream-5-0-260128` | 图像生成 | ¥0.198 / 张 | — | — |
 | [Seedream 5.0 Pro](#doubao-seedream-5-0-pro-260628) | `doubao-seedream-5-0-pro-260628` | 图像生成 | ¥0.27 / 张 | — | — |
 | [Seedance 2.0](#doubao-seedance-2.0) | `doubao-seedance-2.0` | 视频生成 | ¥2.231 / 秒 | — | 9 折 |
 | [Seedance 2.0 Fast](#doubao-seedance-2.0-fast) | `doubao-seedance-2.0-fast` | 视频生成 | ¥0.7193 / 秒 | — | 9 折 |
@@ -28,66 +25,6 @@
 | [Seedance 2.5 Lite](#doubao-seedance-2.5-lite) | `doubao-seedance-2.5-lite` | 视频生成 | ¥1.21 / 秒 | — | 8 折 |
 
 ## 各模型详情
-
-<a id="doubao-seedream-4-0-250828"></a>
-
-### Seedream 4.0
-
-调用 ID `doubao-seedream-4-0-250828` · 图像生成 · 上架 2025-08-28
-
-字节跳动 Seedream 4.0,图片生成模型(经典档)。
-
-| 计价项 | 价格 |
-|---|---|
-| 出图 · 每张 | 10.8 积分 ≈ ¥0.18 ≈ $0.02671 |
-
-- 尺寸：尺寸档 1K / 2K / 4K，默认 `1024x1024`，尺寸下限约 960×960
-- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
-- 单次最多 15 张、图生图最多 14 张参考图
-- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
-- 模型页：[model.dflop.top/models/doubao-seedream-4-0-250828](https://model.dflop.top/models/doubao-seedream-4-0-250828) · [English](https://model.dflop.top/en/models/doubao-seedream-4-0-250828) · [Markdown](https://model.dflop.top/models/doubao-seedream-4-0-250828.md)
-
-> ByteDance Seedream 4.0 image generation (classic tier).
-
-<a id="doubao-seedream-4-5-251128"></a>
-
-### Seedream 4.5
-
-调用 ID `doubao-seedream-4-5-251128` · 图像生成 · 上架 2025-11-28
-
-字节跳动 Seedream 4.5,图片生成模型。
-
-| 计价项 | 价格 |
-|---|---|
-| 出图 · 每张 | 13.5 积分 ≈ ¥0.225 ≈ $0.03338 |
-
-- 尺寸：尺寸档 2K / 4K，默认 `2048x2048`，尺寸下限约 1920×1920
-- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
-- 单次最多 15 张、图生图最多 14 张参考图
-- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
-- 模型页：[model.dflop.top/models/doubao-seedream-4-5-251128](https://model.dflop.top/models/doubao-seedream-4-5-251128) · [English](https://model.dflop.top/en/models/doubao-seedream-4-5-251128) · [Markdown](https://model.dflop.top/models/doubao-seedream-4-5-251128.md)
-
-> ByteDance Seedream 4.5 image generation.
-
-<a id="doubao-seedream-5-0-260128"></a>
-
-### Seedream 5.0
-
-调用 ID `doubao-seedream-5-0-260128` · 图像生成 · 上架 2026-01-28
-
-字节跳动 Seedream 5.0,图片生成旗舰。
-
-| 计价项 | 价格 |
-|---|---|
-| 出图 · 每张 | 11.88 积分 ≈ ¥0.198 ≈ $0.02938 |
-
-- 尺寸：尺寸档 2K / 4K，默认 `2048x2048`，尺寸下限约 1920×1920
-- 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
-- 单次最多 15 张、图生图最多 14 张参考图
-- 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
-- 模型页：[model.dflop.top/models/doubao-seedream-5-0-260128](https://model.dflop.top/models/doubao-seedream-5-0-260128) · [English](https://model.dflop.top/en/models/doubao-seedream-5-0-260128) · [Markdown](https://model.dflop.top/models/doubao-seedream-5-0-260128.md)
-
-> ByteDance Seedream 5.0, the image generation flagship.
 
 <a id="doubao-seedream-5-0-pro-260628"></a>
 
@@ -359,7 +296,7 @@
 
 先在 [小战AIhub](https://model.dflop.top) 控制台创建 API Key（`sk-gpushare-` 开头），然后 `export PLATFORM_API_KEY=sk-gpushare-...`。更多示例：[api-examples](https://github.com/xiaozhan-aihub/api-examples)。
 
-生图（Seedream 5.0）：
+生图（Seedream 5.0 Pro）：
 
 ```python
 import os
@@ -368,9 +305,9 @@ from openai import OpenAI
 client = OpenAI(base_url="https://api.dflop.top/v1", api_key=os.environ["PLATFORM_API_KEY"], timeout=300)
 
 result = client.images.generate(
-    model="doubao-seedream-5-0-260128",
+    model="doubao-seedream-5-0-pro-260628",
     prompt="一只在竹林里喝茶的熊猫，水彩风格",
-    size="2048x2048",
+    size="1536x1536",
 )
 print(result.data[0].url)  # 临时链接（约 24 小时），请转存
 ```
@@ -408,7 +345,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-14 ByteDance (Doubao) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Seedance video and Seedream image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
+11 ByteDance (Doubao) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Seedance video and Seedream image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 

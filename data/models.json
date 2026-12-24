@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-22T23:12:03Z",
+  "updated_at": "2026-12-23T14:10:42Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 201,
+  "count": 198,
   "models": [
     {
       "id": "gpt-5.6-luna",
@@ -3529,78 +3529,6 @@
       "promotion_factor": 0.8
     },
     {
-      "id": "doubao-seedream-4-0-250828",
-      "name": "Seedream 4.0",
-      "vendor": "bytedance",
-      "category": "image",
-      "category_label": "图像生成",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [
-        "Image generation"
-      ],
-      "released_at": "2025-08-28",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/doubao-seedream-4-0-250828",
-      "price": {
-        "per_image": {
-          "credits": 10.8,
-          "cny": 0.18,
-          "usd": 0.026706
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "doubao-seedream-4-5-251128",
-      "name": "Seedream 4.5",
-      "vendor": "bytedance",
-      "category": "image",
-      "category_label": "图像生成",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [
-        "Image generation"
-      ],
-      "released_at": "2025-11-28",
-      "updated_at": "2026-12-21T19:26:21Z",
-      "url": "https://model.dflop.top/models/doubao-seedream-4-5-251128",
-      "price": {
-        "per_image": {
-          "credits": 13.5,
-          "cny": 0.225,
-          "usd": 0.033383
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
-      "id": "doubao-seedream-5-0-260128",
-      "name": "Seedream 5.0",
-      "vendor": "bytedance",
-      "category": "image",
-      "category_label": "图像生成",
-      "context_window": null,
-      "max_output_tokens": 0,
-      "capabilities": [
-        "Image generation"
-      ],
-      "released_at": "2026-01-28",
-      "updated_at": "2026-12-22T18:30:24Z",
-      "url": "https://model.dflop.top/models/doubao-seedream-5-0-260128",
-      "price": {
-        "per_image": {
-          "credits": 11.88,
-          "cny": 0.198,
-          "usd": 0.029377
-        }
-      },
-      "list_price": null,
-      "promotion_factor": null
-    },
-    {
       "id": "doubao-seedream-5-0-pro-260628",
       "name": "Seedream 5.0 Pro",
       "vendor": "bytedance",
@@ -3841,7 +3769,7 @@
         "JSON mode"
       ],
       "released_at": "2025-06-17",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-2.5-flash-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -3908,7 +3836,7 @@
         "JSON mode"
       ],
       "released_at": "2025-07-22",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-2.5-flash-lite-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -3946,7 +3874,7 @@
         "JSON mode"
       ],
       "released_at": "2025-06-17",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-2.5-pro-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -3984,7 +3912,7 @@
         "JSON mode"
       ],
       "released_at": "2025-11-01",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-3-flash-preview-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -4082,7 +4010,7 @@
         "JSON mode"
       ],
       "released_at": "2026-02-01",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-3.1-flash-lite-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -4204,7 +4132,7 @@
         "JSON mode"
       ],
       "released_at": "2026-02-01",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-3.1-pro-preview-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -4242,7 +4170,7 @@
         "JSON mode"
       ],
       "released_at": "2026-05-19",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-3.5-flash-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -4280,7 +4208,7 @@
         "JSON mode"
       ],
       "released_at": "2026-07-21",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-3.5-flash-lite-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -4318,7 +4246,7 @@
         "JSON mode"
       ],
       "released_at": "2026-07-21",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-3.6-flash-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -4356,7 +4284,7 @@
         "JSON mode"
       ],
       "released_at": "2026-08-13",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-3.7-flash-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -4447,7 +4375,7 @@
         "JSON mode"
       ],
       "released_at": "2026-09-02",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-3.8-flash-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -4538,7 +4466,7 @@
         "JSON mode"
       ],
       "released_at": "2026-10-13",
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-4-argon-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -4682,7 +4610,7 @@
         "JSON mode"
       ],
       "released_at": null,
-      "updated_at": "2026-12-21T19:26:21Z",
+      "updated_at": "2026-12-23T14:10:42Z",
       "url": "https://model.dflop.top/models/gemini-4-hydrogen-bd",
       "price": {
         "input_per_1m_tokens": {
@@ -6008,7 +5936,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-07-24",
-      "updated_at": "2026-12-22T14:50:40Z",
+      "updated_at": "2026-12-23T09:13:54Z",
       "url": "https://model.dflop.top/models/voice-clone-pro",
       "price": {},
       "list_price": null,

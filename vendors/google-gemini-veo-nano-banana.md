@@ -1,12 +1,12 @@
 # Google API 价格与调用：Gemini 对话、Nano Banana 生图、Veo 视频
 
-> Google API pricing on XiaoZhan AIhub: 35 models (Gemini, Nano Banana image and Veo video). Updated 2026-12-22.
+> Google API pricing on XiaoZhan AIhub: 35 models (Gemini, Nano Banana image and Veo video). Updated 2026-12-23.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 Google 模型共 35 个（对话大模型 19 个，图像生成 13 个，视频生成 3 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-22 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/google)
+数据更新于 2026-12-23 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/google)
 
 ## 模型一览
 
@@ -56,7 +56,7 @@
 
 调用 ID `gemini-2.5-flash-bd` · 对话大模型 · 上架 2025-06-17
 
-Google Gemini 2.5 Flash(bd 线路),1M 上下文,高性价比多模态思考模型,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 2.5 Flash(bd 线路),1M 上下文,高性价比多模态思考模型,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -69,7 +69,7 @@ Google Gemini 2.5 Flash(bd 线路),1M 上下文,高性价比多模态思考模�
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-2.5-flash-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-2.5-flash-bd](https://model.dflop.top/models/gemini-2.5-flash-bd) · [English](https://model.dflop.top/en/models/gemini-2.5-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-2.5-flash-bd.md)
 
-> Google Gemini 2.5 Flash (bd line). 1M context, cost-efficient multimodal thinking model with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 2.5 Flash (bd line). 1M context, cost-efficient multimodal thinking model with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-2.5-flash-lite-bd"></a>
 
@@ -77,7 +77,7 @@ Google Gemini 2.5 Flash(bd 线路),1M 上下文,高性价比多模态思考模�
 
 调用 ID `gemini-2.5-flash-lite-bd` · 对话大模型 · 上架 2025-07-22
 
-Google Gemini 2.5 Flash-Lite(bd 线路),1M 上下文,轻量极速档,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 2.5 Flash-Lite(bd 线路),1M 上下文,轻量极速档,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -90,7 +90,7 @@ Google Gemini 2.5 Flash-Lite(bd 线路),1M 上下文,轻量极速档,支持 Goog
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-2.5-flash-lite-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-2.5-flash-lite-bd](https://model.dflop.top/models/gemini-2.5-flash-lite-bd) · [English](https://model.dflop.top/en/models/gemini-2.5-flash-lite-bd) · [Markdown](https://model.dflop.top/models/gemini-2.5-flash-lite-bd.md)
 
-> Google Gemini 2.5 Flash-Lite (bd line). 1M context, lightweight high-speed tier with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 2.5 Flash-Lite (bd line). 1M context, lightweight high-speed tier with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-2.5-pro-bd"></a>
 
@@ -119,7 +119,7 @@ Google Gemini 2.5 Pro(bd 线路),1M 上下文,经典 Pro 推理档,支持 Google
 
 调用 ID `gemini-3-flash-preview-bd` · 对话大模型 · 上架 2025-11-01
 
-Google Gemini 3 Flash Preview(bd 线路),1M 上下文,Gemini 3 代高速思考模型,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 3 Flash Preview(bd 线路),1M 上下文,Gemini 3 代高速思考模型,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -132,7 +132,7 @@ Google Gemini 3 Flash Preview(bd 线路),1M 上下文,Gemini 3 代高速思考�
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3-flash-preview-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-3-flash-preview-bd](https://model.dflop.top/models/gemini-3-flash-preview-bd) · [English](https://model.dflop.top/en/models/gemini-3-flash-preview-bd) · [Markdown](https://model.dflop.top/models/gemini-3-flash-preview-bd.md)
 
-> Google Gemini 3 Flash Preview (bd line). 1M context, fast Gemini 3 thinking model with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 3 Flash Preview (bd line). 1M context, fast Gemini 3 thinking model with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-3.1-flash-lite-bd"></a>
 
@@ -140,7 +140,7 @@ Google Gemini 3 Flash Preview(bd 线路),1M 上下文,Gemini 3 代高速思考�
 
 调用 ID `gemini-3.1-flash-lite-bd` · 对话大模型 · 上架 2026-02-01
 
-Google Gemini 3.1 Flash-Lite(bd 线路),1M 上下文,轻量高速档,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 3.1 Flash-Lite(bd 线路),1M 上下文,轻量高速档,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -153,7 +153,7 @@ Google Gemini 3.1 Flash-Lite(bd 线路),1M 上下文,轻量高速档,支持 Goog
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.1-flash-lite-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-3.1-flash-lite-bd](https://model.dflop.top/models/gemini-3.1-flash-lite-bd) · [English](https://model.dflop.top/en/models/gemini-3.1-flash-lite-bd) · [Markdown](https://model.dflop.top/models/gemini-3.1-flash-lite-bd.md)
 
-> Google Gemini 3.1 Flash-Lite (bd line). 1M context, lightweight high-speed tier with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 3.1 Flash-Lite (bd line). 1M context, lightweight high-speed tier with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-3.1-pro-low"></a>
 
@@ -205,7 +205,7 @@ Google Gemini 3.1 Pro Preview(bd 线路),1M 上下文,Gemini 3.1 旗舰推理档
 
 调用 ID `gemini-3.5-flash-bd` · 对话大模型 · 上架 2026-05-19
 
-Google Gemini 3.5 Flash(bd 线路),1M 上下文,Gemini 3.5 Flash 多模态推理模型,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 3.5 Flash(bd 线路),1M 上下文,Gemini 3.5 Flash 多模态推理模型,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -218,7 +218,7 @@ Google Gemini 3.5 Flash(bd 线路),1M 上下文,Gemini 3.5 Flash 多模态推理
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.5-flash-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-3.5-flash-bd](https://model.dflop.top/models/gemini-3.5-flash-bd) · [English](https://model.dflop.top/en/models/gemini-3.5-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-3.5-flash-bd.md)
 
-> Google Gemini 3.5 Flash (bd line). 1M context, Gemini 3.5 Flash multimodal reasoning model with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 3.5 Flash (bd line). 1M context, Gemini 3.5 Flash multimodal reasoning model with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-3.5-flash-lite-bd"></a>
 
@@ -226,7 +226,7 @@ Google Gemini 3.5 Flash(bd 线路),1M 上下文,Gemini 3.5 Flash 多模态推理
 
 调用 ID `gemini-3.5-flash-lite-bd` · 对话大模型 · 上架 2026-07-21
 
-Google Gemini 3.5 Flash-Lite(bd 线路),1M 上下文,3.5 代高吞吐轻量档,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 3.5 Flash-Lite(bd 线路),1M 上下文,3.5 代高吞吐轻量档,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -239,7 +239,7 @@ Google Gemini 3.5 Flash-Lite(bd 线路),1M 上下文,3.5 代高吞吐轻量档,�
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.5-flash-lite-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-3.5-flash-lite-bd](https://model.dflop.top/models/gemini-3.5-flash-lite-bd) · [English](https://model.dflop.top/en/models/gemini-3.5-flash-lite-bd) · [Markdown](https://model.dflop.top/models/gemini-3.5-flash-lite-bd.md)
 
-> Google Gemini 3.5 Flash-Lite (bd line). 1M context, high-throughput Gemini 3.5 Lite tier with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 3.5 Flash-Lite (bd line). 1M context, high-throughput Gemini 3.5 Lite tier with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-3.6-flash-bd"></a>
 
@@ -247,7 +247,7 @@ Google Gemini 3.5 Flash-Lite(bd 线路),1M 上下文,3.5 代高吞吐轻量档,�
 
 调用 ID `gemini-3.6-flash-bd` · 对话大模型 · 上架 2026-07-21
 
-Google Gemini 3.6 Flash(bd 线路),1M 上下文,Gemini 3.6 Flash 思考模型,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 3.6 Flash(bd 线路),1M 上下文,Gemini 3.6 Flash 思考模型,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -260,7 +260,7 @@ Google Gemini 3.6 Flash(bd 线路),1M 上下文,Gemini 3.6 Flash 思考模型,�
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.6-flash-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-3.6-flash-bd](https://model.dflop.top/models/gemini-3.6-flash-bd) · [English](https://model.dflop.top/en/models/gemini-3.6-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-3.6-flash-bd.md)
 
-> Google Gemini 3.6 Flash (bd line). 1M context, Gemini 3.6 Flash thinking model with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 3.6 Flash (bd line). 1M context, Gemini 3.6 Flash thinking model with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-3.7-flash-bd"></a>
 
@@ -268,7 +268,7 @@ Google Gemini 3.6 Flash(bd 线路),1M 上下文,Gemini 3.6 Flash 思考模型,�
 
 调用 ID `gemini-3.7-flash-bd` · 对话大模型 · 上架 2026-08-13
 
-Google Gemini 3.7 Flash(bd 线路),1M 上下文,面向编码与智能体多步执行的 Gemini 3.7 Flash,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 3.7 Flash(bd 线路),1M 上下文,面向编码与智能体多步执行的 Gemini 3.7 Flash,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -281,7 +281,7 @@ Google Gemini 3.7 Flash(bd 线路),1M 上下文,面向编码与智能体多步�
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.7-flash-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-3.7-flash-bd](https://model.dflop.top/models/gemini-3.7-flash-bd) · [English](https://model.dflop.top/en/models/gemini-3.7-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-3.7-flash-bd.md)
 
-> Google Gemini 3.7 Flash (bd line). 1M context, Gemini 3.7 Flash for coding and multi-step agents with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 3.7 Flash (bd line). 1M context, Gemini 3.7 Flash for coding and multi-step agents with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-3.8-flash"></a>
 
@@ -312,7 +312,7 @@ Google Gemini 3.8 Flash,1M 上下文,当前最强的 Flash 档,面向长程编�
 
 调用 ID `gemini-3.8-flash-bd` · 对话大模型 · 上架 2026-09-02
 
-Google Gemini 3.8 Flash(bd 线路),1M 上下文,当前最强的 Flash 档,面向长程编码与自主智能体,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 3.8 Flash(bd 线路),1M 上下文,当前最强的 Flash 档,面向长程编码与自主智能体,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -325,7 +325,7 @@ Google Gemini 3.8 Flash(bd 线路),1M 上下文,当前最强的 Flash 档,面向
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-3.8-flash-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-3.8-flash-bd](https://model.dflop.top/models/gemini-3.8-flash-bd) · [English](https://model.dflop.top/en/models/gemini-3.8-flash-bd) · [Markdown](https://model.dflop.top/models/gemini-3.8-flash-bd.md)
 
-> Google Gemini 3.8 Flash (bd line). 1M context, the strongest Flash tier for long-horizon coding and autonomous agents with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 3.8 Flash (bd line). 1M context, the strongest Flash tier for long-horizon coding and autonomous agents with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-4-argon"></a>
 
@@ -356,7 +356,7 @@ Google Gemini 4 Argon,1M 上下文,Gemini 4 代旗舰推理模型,面向复杂�
 
 调用 ID `gemini-4-argon-bd` · 对话大模型 · 上架 2026-10-13
 
-Google Gemini 4 Argon(bd 线路),1M 上下文,Gemini 4 代旗舰推理模型,面向复杂编码、智能体、数学与科学任务,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 4 Argon(bd 线路),1M 上下文,Gemini 4 代旗舰推理模型,面向复杂编码、智能体、数学与科学任务,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -369,7 +369,7 @@ Google Gemini 4 Argon(bd 线路),1M 上下文,Gemini 4 代旗舰推理模型,面
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-4-argon-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-4-argon-bd](https://model.dflop.top/models/gemini-4-argon-bd) · [English](https://model.dflop.top/en/models/gemini-4-argon-bd) · [Markdown](https://model.dflop.top/models/gemini-4-argon-bd.md)
 
-> Google Gemini 4 Argon (bd line). 1M context, Gemini 4 flagship reasoning model for complex coding, agents, maths and science with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 4 Argon (bd line). 1M context, Gemini 4 flagship reasoning model for complex coding, agents, maths and science with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-4-carbon"></a>
 
@@ -423,7 +423,7 @@ Google Gemini 4 Hydrogen,1M 上下文,Gemini 4 代里单价最低的一档,支�
 
 调用 ID `gemini-4-hydrogen-bd` · 对话大模型
 
-Google Gemini 4 Hydrogen(bd 线路),1M 上下文,Gemini 4 代高性价比档,支持 Google 搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
+Google Gemini 4 Hydrogen(bd 线路),1M 上下文,Gemini 4 代高性价比档,支持联网搜索、工具调用、读图与结构化输出,按 Google 官方价计费,不参与限时折扣。OpenAI 兼容 + Gemini 原生双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -436,7 +436,7 @@ Google Gemini 4 Hydrogen(bd 线路),1M 上下文,Gemini 4 代高性价比档,支
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · Gemini generateContent `POST /v1beta/models/gemini-4-hydrogen-bd:generateContent`
 - 模型页：[model.dflop.top/models/gemini-4-hydrogen-bd](https://model.dflop.top/models/gemini-4-hydrogen-bd) · [English](https://model.dflop.top/en/models/gemini-4-hydrogen-bd) · [Markdown](https://model.dflop.top/models/gemini-4-hydrogen-bd.md)
 
-> Google Gemini 4 Hydrogen (bd line). 1M context, the lowest-priced Gemini 4 tier with Google Search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
+> Google Gemini 4 Hydrogen (bd line). 1M context, the lowest-priced Gemini 4 tier with web search, tool calling, vision and structured output. Billed at Google's list price, no promotion. OpenAI-compatible and native Gemini protocols.
 
 <a id="gemini-4-neon"></a>
 
