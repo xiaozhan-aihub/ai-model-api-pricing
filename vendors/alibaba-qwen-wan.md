@@ -1,20 +1,20 @@
 # 阿里巴巴 通义 API 价格与调用：通义千问 Qwen、Qwen Image、通义万相 Wan 视频、快乐马视频
 
-> Alibaba (Qwen, Wan) API pricing on XiaoZhan AIhub: 11 models (Qwen, Qwen Image, Wan video and HappyHorse video). Updated 2026-12-23.
+> Alibaba (Qwen, Wan) API pricing on XiaoZhan AIhub: 11 models (Qwen, Qwen Image, Wan video and HappyHorse video). Updated 2026-12-25.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 阿里巴巴 通义 模型共 11 个（对话大模型 3 个，图像生成 2 个，视频生成 6 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-23 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/alibaba)
+数据更新于 2026-12-25 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/alibaba)
 
 ## 模型一览
 
 | 模型 | 调用 ID | 类别 | 现价 | 上下文 | 折扣 |
 |---|---|---|---|---|---|
-| [Qwen3.8-Max-cjx](#qwen3.8-max-cjx) | `qwen3.8-max-cjx` | 对话大模型 | 输入 ¥8.4 / 输出 ¥25.2 每百万 token | 1M | 7 折 |
+| [Qwen3.8-Max](#qwen3.8-max) | `qwen3.8-max` | 对话大模型 | 输入 ¥8.4 / 输出 ¥25.2 每百万 token | 1M | 7 折 |
 | [Qwen3.8-Omni-Flash](#qwen3.8-omni-flash) | `qwen3.8-omni-flash` | 对话大模型 | 输入 ¥0.8 / 输出 ¥2.7 每百万 token | 1M | — |
-| [Qwen4-Max-cjx](#qwen4-max-cjx) | `qwen4-max-cjx` | 对话大模型 | 输入 ¥10 / 输出 ¥30 每百万 token | 1M | — |
+| [Qwen4-Max](#qwen4-max) | `qwen4-max` | 对话大模型 | 输入 ¥10 / 输出 ¥30 每百万 token | 1M | — |
 | [Qwen Image 3.0](#qwen-image-3.0) | `qwen-image-3.0` | 图像生成 | ¥0.18 / 张 | — | — |
 | [Qwen Image 3.0 Pro](#qwen-image-3.0-pro) | `qwen-image-3.0-pro` | 图像生成 | ¥0.25 / 张 | — | — |
 | [HappyWan 视频生成](#happywan) | `happywan` | 视频生成 | ¥1.2 / 秒 | — | — |
@@ -26,13 +26,13 @@
 
 ## 各模型详情
 
-<a id="qwen3.8-max-cjx"></a>
+<a id="qwen3.8-max"></a>
 
-### Qwen3.8-Max-cjx
+### Qwen3.8-Max
 
-调用 ID `qwen3.8-max-cjx` · 对话大模型 · 上架 2026-08-03
+调用 ID `qwen3.8-max` · 对话大模型 · 上架 2026-08-03
 
-通义千问 Qwen3.8-Max(cjx 线路)—— 1M 上下文,默认思考,支持读图与工具调用,按阿里云百炼官方价计费。OpenAI Chat / Responses 双协议。
+通义千问 Qwen3.8-Max—— 1M 上下文,默认思考,支持读图与工具调用,按阿里云百炼官方价计费。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 现价（实际扣费） | 原价 |
 |---|---|---|
@@ -45,9 +45,9 @@
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/qwen3.8-max-cjx](https://model.dflop.top/models/qwen3.8-max-cjx) · [English](https://model.dflop.top/en/models/qwen3.8-max-cjx) · [Markdown](https://model.dflop.top/models/qwen3.8-max-cjx.md)
+- 模型页：[model.dflop.top/models/qwen3.8-max](https://model.dflop.top/models/qwen3.8-max) · [English](https://model.dflop.top/en/models/qwen3.8-max) · [Markdown](https://model.dflop.top/models/qwen3.8-max.md)
 
-> Alibaba Qwen3.8-Max (cjx line). 1M context, thinking on by default, image input and tool calling, billed at Alibaba Cloud Model Studio's list price. OpenAI Chat and Responses protocols.
+> Alibaba Qwen3.8-Max. 1M context, thinking on by default, image input and tool calling, billed at Alibaba Cloud Model Studio's list price. OpenAI Chat and Responses protocols.
 
 <a id="qwen3.8-omni-flash"></a>
 
@@ -70,13 +70,13 @@
 
 > Alibaba Qwen3.8-Omni-Flash: the natively omni-modal Flash tier with 1M context. Takes text, images, audio and video directly at one flat price, with a thinking chain.
 
-<a id="qwen4-max-cjx"></a>
+<a id="qwen4-max"></a>
 
-### Qwen4-Max-cjx
+### Qwen4-Max
 
-调用 ID `qwen4-max-cjx` · 对话大模型 · 上架 2026-11-16
+调用 ID `qwen4-max` · 对话大模型 · 上架 2026-11-16
 
-通义千问 Qwen4-Max(cjx 线路)—— 1M 上下文,默认思考,支持读图与工具调用,按阿里云百炼官方价计费。OpenAI Chat / Responses 双协议。
+通义千问 Qwen4-Max—— 1M 上下文,默认思考,支持读图与工具调用,按阿里云百炼官方价计费。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -87,9 +87,9 @@
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
-- 模型页：[model.dflop.top/models/qwen4-max-cjx](https://model.dflop.top/models/qwen4-max-cjx) · [English](https://model.dflop.top/en/models/qwen4-max-cjx) · [Markdown](https://model.dflop.top/models/qwen4-max-cjx.md)
+- 模型页：[model.dflop.top/models/qwen4-max](https://model.dflop.top/models/qwen4-max) · [English](https://model.dflop.top/en/models/qwen4-max) · [Markdown](https://model.dflop.top/models/qwen4-max.md)
 
-> Alibaba Qwen4-Max (cjx line). 1M context, thinking on by default, image input and tool calling, billed at Alibaba Cloud Model Studio's list price. OpenAI Chat and Responses protocols.
+> Alibaba Qwen4-Max. 1M context, thinking on by default, image input and tool calling, billed at Alibaba Cloud Model Studio's list price. OpenAI Chat and Responses protocols.
 
 <a id="qwen-image-3.0"></a>
 
@@ -103,7 +103,7 @@
 |---|---|
 | 出图 · 每张 | 10.8 积分 ≈ ¥0.18 ≈ $0.02671 |
 
-- 尺寸：尺寸档 1K / 2K / 4K，尺寸下限约 1920×1920
+- 尺寸：尺寸档 1K / 2K，尺寸下限约 512×512
 - 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
 - 单次最多 9 张、图生图最多 50 张参考图
 - 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
@@ -123,7 +123,7 @@
 |---|---|
 | 出图 · 每张 | 15 积分 ≈ ¥0.25 ≈ $0.03709 |
 
-- 尺寸：尺寸档 1K / 2K / 4K，尺寸下限约 1920×1920
+- 尺寸：尺寸档 1K / 2K，尺寸下限约 512×512
 - 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
 - 单次最多 9 张、图生图最多 50 张参考图
 - 接口：`POST /v1/images/generations`（文生图、图生图），`POST /v1/images/edits`（上传图片改图）
@@ -301,7 +301,7 @@ client = OpenAI(base_url="https://api.dflop.top/v1", api_key=os.environ["PLATFOR
 result = client.images.generate(
     model="qwen-image-3.0",
     prompt="一只在竹林里喝茶的熊猫，水彩风格",
-    size="2048x2048",
+    size="1024x1024",
 )
 print(result.data[0].url)  # 临时链接（约 24 小时），请转存
 ```

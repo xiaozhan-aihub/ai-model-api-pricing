@@ -1,12 +1,12 @@
 # MiniMax 海螺 API 价格与调用：MiniMax 对话、海螺 H3 视频
 
-> MiniMax (Hailuo) API pricing on XiaoZhan AIhub: 10 models (MiniMax chat and Hailuo H3 video). Updated 2026-12-23.
+> MiniMax (Hailuo) API pricing on XiaoZhan AIhub: 9 models (MiniMax chat and Hailuo H3 video). Updated 2026-12-25.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 MiniMax 海螺 模型共 10 个（对话大模型 3 个，视频生成 7 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 MiniMax 海螺 模型共 9 个（对话大模型 3 个，视频生成 6 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-23 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/minimax)
+数据更新于 2026-12-25 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/minimax)
 
 ## 模型一览
 
@@ -15,13 +15,12 @@
 | [MiniMax M2.7](#MiniMax-M2.7) | `MiniMax-M2.7` | 对话大模型 | 输入 ¥2.022 / 输出 ¥10.11 每百万 token | 200K | — |
 | [MiniMax M3.1 Flash](#MiniMax-M3.1-Flash) | `MiniMax-M3.1-Flash` | 对话大模型 | 输入 ¥1 / 输出 ¥4 每百万 token | 1M | — |
 | [MiniMax M4](#MiniMax-M4) | `MiniMax-M4` | 对话大模型 | 输入 ¥5 / 输出 ¥20 每百万 token | 1M | — |
-| [海螺 H3](#minimax-h3) | `minimax-h3` | 视频生成 | ¥0.8 / 秒 | — | — |
+| [海螺 H3](#minimax-h3) | `minimax-h3` | 视频生成 | ¥0.5 / 秒 | — | — |
 | [海螺 H3 Max](#minimax-h3-max) | `minimax-h3-max` | 视频生成 | ¥0.5 / 秒 | — | — |
-| [海螺 H3 tx](#minimax-h3-tx) | `minimax-h3-tx` | 视频生成 | ¥0.5 / 秒 | — | — |
-| [海螺 H3 提速版 tx](#minimax-h3-fast-tx) | `minimax-h3-fast-tx` | 视频生成 | ¥0.4 / 秒 | — | — |
-| [海螺 H3 提速版带IR tx](#minimax-h3-fast-ir-tx) | `minimax-h3-fast-ir-tx` | 视频生成 | ¥0.4 / 秒 | — | — |
-| [海螺 H3 满血版 tx](#minimax-h3-medium-tx) | `minimax-h3-medium-tx` | 视频生成 | ¥0.5 / 秒 | — | — |
-| [海螺 H3 满血版带IR tx](#minimax-h3-medium-ir-tx) | `minimax-h3-medium-ir-tx` | 视频生成 | ¥0.5 / 秒 | — | — |
+| [海螺 H3 提速版](#minimax-h3-fast) | `minimax-h3-fast` | 视频生成 | ¥0.4 / 秒 | — | — |
+| [海螺 H3 提速版带IR](#minimax-h3-fast-ir) | `minimax-h3-fast-ir` | 视频生成 | ¥0.4 / 秒 | — | — |
+| [海螺 H3 满血版](#minimax-h3-medium) | `minimax-h3-medium` | 视频生成 | ¥0.5 / 秒 | — | — |
+| [海螺 H3 满血版带IR](#minimax-h3-medium-ir) | `minimax-h3-medium-ir` | 视频生成 | ¥0.5 / 秒 | — | — |
 
 ## 各模型详情
 
@@ -94,21 +93,22 @@ MiniMax M4,MiniMax 新一代原生多模态旗舰模型,1M 上下文,默认思�
 
 调用 ID `minimax-h3` · 视频生成 · 上架 2026-09-24
 
-MiniMax 海螺 H3 视频生成(异步任务),原生立体声音频。4-15 秒,768P / 2K,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive。支持文生视频、首帧 / 首尾帧图生视频、全能参考(参考图 ≤9 张、参考视频 ≤3 段、参考音频 ≤3 段)。
+MiniMax 海螺 H3 视频生成(异步任务),原生音频可关闭。4-15 秒,768P / 720P / 2K,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive。支持文生视频、首帧 / 尾帧 / 首尾帧图生视频、全能参考(参考图 ≤9 张、参考视频 ≤3 段、参考音频 ≤3 段)。
 
 | 计价项 | 价格 |
 |---|---|
-| 视频 · 每秒 | 48 积分 ≈ ¥0.8 ≈ $0.1187 |
+| 视频 · 每秒 | 30 积分 ≈ ¥0.5 ≈ $0.07418 |
 
 - 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
-- 分辨率：768p（默认） / 2k
+- 分辨率：720p / 768p（默认） / 2k
 - 时长：4–15 秒
 - 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9 / 自适应
 - 参考素材：图片最多 9 张、视频 3 段、音频 3 段
+- 可生成带声音的视频（可开关）
 - 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
 - 模型页：[model.dflop.top/models/minimax-h3](https://model.dflop.top/models/minimax-h3) · [English](https://model.dflop.top/en/models/minimax-h3) · [Markdown](https://model.dflop.top/models/minimax-h3.md)
 
-> MiniMax Hailuo H3 video generation (asynchronous task) with native stereo audio. 4-15 seconds, 768P / 2K, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive. Text-to-video, first-frame and first-and-last-frame image-to-video, and all-round reference (up to 9 reference images, 3 reference videos and 3 reference audio clips).
+> MiniMax Hailuo H3 video generation (asynchronous task); native audio can be turned off. 4-15 seconds, 768P / 720P / 2K, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive. Text-to-video, first-frame, last-frame and first-and-last-frame image-to-video, and all-round reference (up to 9 reference images, 3 reference videos and 3 reference audio clips).
 
 <a id="minimax-h3-max"></a>
 
@@ -123,7 +123,7 @@ MiniMax 海螺 H3 Max 极速视频生成(异步任务),原生立体声音频。5
 | 视频 · 每秒 | 30 积分 ≈ ¥0.5 ≈ $0.07418 |
 
 - 生成方式：文生视频、图生视频、首尾帧
-- 分辨率：480p（默认） / 768p
+- 分辨率：480p / 768p（默认）
 - 时长：5–15 秒
 - 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9 / 自适应
 - 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
@@ -131,34 +131,11 @@ MiniMax 海螺 H3 Max 极速视频生成(异步任务),原生立体声音频。5
 
 > MiniMax Hailuo H3 Max, express video generation (asynchronous task) with native stereo audio. 5-15 seconds, 480P / 768P, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive. Text-to-video and first-frame or first-and-last-frame image-to-video (no all-round reference).
 
-<a id="minimax-h3-tx"></a>
+<a id="minimax-h3-fast"></a>
 
-### 海螺 H3 tx
+### 海螺 H3 提速版
 
-调用 ID `minimax-h3-tx` · 视频生成 · 上架 2026-10-14
-
-MiniMax 海螺 H3 视频生成(异步任务),原生音频可关闭。4-15 秒,768P / 720P,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive。支持文生视频、首帧 / 尾帧 / 首尾帧图生视频、全能参考(参考图 ≤9 张、参考视频 ≤3 段、参考音频 ≤3 段)。
-
-| 计价项 | 价格 |
-|---|---|
-| 视频 · 每秒 | 30 积分 ≈ ¥0.5 ≈ $0.07418 |
-
-- 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
-- 分辨率：720p / 768p（默认）
-- 时长：4–15 秒
-- 画幅：16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9 / 自适应
-- 参考素材：图片最多 9 张、视频 3 段、音频 3 段
-- 可生成带声音的视频（可开关）
-- 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
-- 模型页：[model.dflop.top/models/minimax-h3-tx](https://model.dflop.top/models/minimax-h3-tx) · [English](https://model.dflop.top/en/models/minimax-h3-tx) · [Markdown](https://model.dflop.top/models/minimax-h3-tx.md)
-
-> MiniMax Hailuo H3 video generation (asynchronous task); native audio can be turned off. 4-15 seconds, 768P / 720P, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive. Text-to-video, first-frame, last-frame and first-and-last-frame image-to-video, and all-round reference (up to 9 reference images, 3 reference videos and 3 reference audio clips).
-
-<a id="minimax-h3-fast-tx"></a>
-
-### 海螺 H3 提速版 tx
-
-调用 ID `minimax-h3-fast-tx` · 视频生成 · 上架 2026-10-27
+调用 ID `minimax-h3-fast` · 视频生成 · 上架 2026-10-27
 
 MiniMax 海螺 H3 视频生成(异步任务),原生音频可关闭。4-15 秒,768P / 720P / 480P,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive。支持文生视频、首帧 / 尾帧 / 首尾帧图生视频、全能参考(参考图 ≤9 张、参考视频 ≤3 段、参考音频 ≤3 段)。
 
@@ -173,15 +150,15 @@ MiniMax 海螺 H3 视频生成(异步任务),原生音频可关闭。4-15 秒,76
 - 参考素材：图片最多 9 张、视频 3 段、音频 3 段
 - 可生成带声音的视频（可开关）
 - 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
-- 模型页：[model.dflop.top/models/minimax-h3-fast-tx](https://model.dflop.top/models/minimax-h3-fast-tx) · [English](https://model.dflop.top/en/models/minimax-h3-fast-tx) · [Markdown](https://model.dflop.top/models/minimax-h3-fast-tx.md)
+- 模型页：[model.dflop.top/models/minimax-h3-fast](https://model.dflop.top/models/minimax-h3-fast) · [English](https://model.dflop.top/en/models/minimax-h3-fast) · [Markdown](https://model.dflop.top/models/minimax-h3-fast.md)
 
 > MiniMax Hailuo H3 video generation (asynchronous task); native audio can be turned off. 4-15 seconds, 768P / 720P / 480P, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive. Text-to-video, first-frame, last-frame and first-and-last-frame image-to-video, and all-round reference (up to 9 reference images, 3 reference videos and 3 reference audio clips).
 
-<a id="minimax-h3-fast-ir-tx"></a>
+<a id="minimax-h3-fast-ir"></a>
 
-### 海螺 H3 提速版带IR tx
+### 海螺 H3 提速版带IR
 
-调用 ID `minimax-h3-fast-ir-tx` · 视频生成 · 上架 2026-10-27
+调用 ID `minimax-h3-fast-ir` · 视频生成 · 上架 2026-10-27
 
 MiniMax 海螺 H3 视频生成(异步任务),原生音频可关闭。4-15 秒,768P / 720P / 480P,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive。支持文生视频、首帧 / 尾帧 / 首尾帧图生视频、全能参考(参考图 ≤9 张、参考视频 ≤3 段、参考音频 ≤3 段)。
 
@@ -196,15 +173,15 @@ MiniMax 海螺 H3 视频生成(异步任务),原生音频可关闭。4-15 秒,76
 - 参考素材：图片最多 9 张、视频 3 段、音频 3 段
 - 可生成带声音的视频（可开关）
 - 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
-- 模型页：[model.dflop.top/models/minimax-h3-fast-ir-tx](https://model.dflop.top/models/minimax-h3-fast-ir-tx) · [English](https://model.dflop.top/en/models/minimax-h3-fast-ir-tx) · [Markdown](https://model.dflop.top/models/minimax-h3-fast-ir-tx.md)
+- 模型页：[model.dflop.top/models/minimax-h3-fast-ir](https://model.dflop.top/models/minimax-h3-fast-ir) · [English](https://model.dflop.top/en/models/minimax-h3-fast-ir) · [Markdown](https://model.dflop.top/models/minimax-h3-fast-ir.md)
 
 > MiniMax Hailuo H3 video generation (asynchronous task); native audio can be turned off. 4-15 seconds, 768P / 720P / 480P, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive. Text-to-video, first-frame, last-frame and first-and-last-frame image-to-video, and all-round reference (up to 9 reference images, 3 reference videos and 3 reference audio clips).
 
-<a id="minimax-h3-medium-tx"></a>
+<a id="minimax-h3-medium"></a>
 
-### 海螺 H3 满血版 tx
+### 海螺 H3 满血版
 
-调用 ID `minimax-h3-medium-tx` · 视频生成 · 上架 2026-10-27
+调用 ID `minimax-h3-medium` · 视频生成 · 上架 2026-10-27
 
 MiniMax 海螺 H3 视频生成(异步任务),原生音频可关闭。4-15 秒,768P / 720P,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive。支持文生视频、首帧 / 尾帧 / 首尾帧图生视频、全能参考(参考图 ≤9 张、参考视频 ≤3 段、参考音频 ≤3 段)。
 
@@ -219,15 +196,15 @@ MiniMax 海螺 H3 视频生成(异步任务),原生音频可关闭。4-15 秒,76
 - 参考素材：图片最多 9 张、视频 3 段、音频 3 段
 - 可生成带声音的视频（可开关）
 - 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
-- 模型页：[model.dflop.top/models/minimax-h3-medium-tx](https://model.dflop.top/models/minimax-h3-medium-tx) · [English](https://model.dflop.top/en/models/minimax-h3-medium-tx) · [Markdown](https://model.dflop.top/models/minimax-h3-medium-tx.md)
+- 模型页：[model.dflop.top/models/minimax-h3-medium](https://model.dflop.top/models/minimax-h3-medium) · [English](https://model.dflop.top/en/models/minimax-h3-medium) · [Markdown](https://model.dflop.top/models/minimax-h3-medium.md)
 
 > MiniMax Hailuo H3 video generation (asynchronous task); native audio can be turned off. 4-15 seconds, 768P / 720P, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive. Text-to-video, first-frame, last-frame and first-and-last-frame image-to-video, and all-round reference (up to 9 reference images, 3 reference videos and 3 reference audio clips).
 
-<a id="minimax-h3-medium-ir-tx"></a>
+<a id="minimax-h3-medium-ir"></a>
 
-### 海螺 H3 满血版带IR tx
+### 海螺 H3 满血版带IR
 
-调用 ID `minimax-h3-medium-ir-tx` · 视频生成 · 上架 2026-10-27
+调用 ID `minimax-h3-medium-ir` · 视频生成 · 上架 2026-10-27
 
 MiniMax 海螺 H3 视频生成(异步任务),原生音频可关闭。4-15 秒,768P / 720P,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive。支持文生视频、首帧 / 尾帧 / 首尾帧图生视频、全能参考(参考图 ≤9 张、参考视频 ≤3 段、参考音频 ≤3 段)。
 
@@ -242,7 +219,7 @@ MiniMax 海螺 H3 视频生成(异步任务),原生音频可关闭。4-15 秒,76
 - 参考素材：图片最多 9 张、视频 3 段、音频 3 段
 - 可生成带声音的视频（可开关）
 - 接口：`POST /v1/videos/generations`（异步任务，轮询 `GET /v1/videos/generations/{id}`）
-- 模型页：[model.dflop.top/models/minimax-h3-medium-ir-tx](https://model.dflop.top/models/minimax-h3-medium-ir-tx) · [English](https://model.dflop.top/en/models/minimax-h3-medium-ir-tx) · [Markdown](https://model.dflop.top/models/minimax-h3-medium-ir-tx.md)
+- 模型页：[model.dflop.top/models/minimax-h3-medium-ir](https://model.dflop.top/models/minimax-h3-medium-ir) · [English](https://model.dflop.top/en/models/minimax-h3-medium-ir) · [Markdown](https://model.dflop.top/models/minimax-h3-medium-ir.md)
 
 > MiniMax Hailuo H3 video generation (asynchronous task); native audio can be turned off. 4-15 seconds, 768P / 720P, aspect ratios 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16 / adaptive. Text-to-video, first-frame, last-frame and first-and-last-frame image-to-video, and all-round reference (up to 9 reference images, 3 reference videos and 3 reference audio clips).
 
@@ -298,7 +275,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-10 MiniMax (Hailuo) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (MiniMax chat and Hailuo H3 video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; video models as asynchronous tasks (`/v1/videos/generations`).
+9 MiniMax (Hailuo) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (MiniMax chat and Hailuo H3 video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 

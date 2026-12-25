@@ -1,12 +1,12 @@
 # DeepSeek 深度求索 API 价格与调用：DeepSeek V4 系列
 
-> DeepSeek API pricing on XiaoZhan AIhub: 4 models (the DeepSeek V4 series). Updated 2026-12-23.
+> DeepSeek API pricing on XiaoZhan AIhub: 4 models (the DeepSeek V4 series). Updated 2026-12-25.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 DeepSeek 深度求索 模型共 4 个（对话大模型 4 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-23 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/deepseek)
+数据更新于 2026-12-25 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/deepseek)
 
 ## 模型一览
 
@@ -37,7 +37,7 @@ DeepSeek V4 Pro — 128K 上下文,reasoning_content 流。按 DeepSeek 官方�
 
 - 上下文 128K token，最大输出 128K token
 - 能力：工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式、前缀续写
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions`
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
 - 模型页：[model.dflop.top/models/deepseek-v4-pro](https://model.dflop.top/models/deepseek-v4-pro) · [English](https://model.dflop.top/en/models/deepseek-v4-pro) · [Markdown](https://model.dflop.top/models/deepseek-v4-pro.md)
 
 > DeepSeek V4 Pro. 128K context, reasoning_content stream. Billed at DeepSeek's official peak / off-peak prices: full price on weekdays 9:00-12:00 and 14:00-18:00 Beijing time, half price at all other times, including weekends and public holidays.
@@ -48,7 +48,7 @@ DeepSeek V4 Pro — 128K 上下文,reasoning_content 流。按 DeepSeek 官方�
 
 调用 ID `deepseek-v4.1-flash` · 对话大模型 · 上架 2026-09-10
 
-DeepSeek V4.1 Flash —— 552B 参数 MoE(Causal-Encoder-Decoder 非对称结构),原生多模态视觉理解,1M 上下文 / 最大输出 384K,默认思考模式,官方直连。按 DeepSeek 官方峰谷价计费(北京时间工作日 9:00-12:00、14:00-18:00 为原价,其余时段含周末与法定节假日半价)。
+DeepSeek V4.1 Flash —— 552B 参数 MoE(Causal-Encoder-Decoder 非对称结构),原生多模态视觉理解,1M 上下文 / 最大输出 384K,默认思考模式。按 DeepSeek 官方峰谷价计费(北京时间工作日 9:00-12:00、14:00-18:00 为原价,其余时段含周末与法定节假日半价)。
 
 | 计价项 | 现价（实际扣费） | 原价 |
 |---|---|---|
@@ -60,10 +60,10 @@ DeepSeek V4.1 Flash —— 552B 参数 MoE(Causal-Encoder-Decoder 非对称结�
 
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式、前缀续写、开源权重
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions`
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
 - 模型页：[model.dflop.top/models/deepseek-v4.1-flash](https://model.dflop.top/models/deepseek-v4.1-flash) · [English](https://model.dflop.top/en/models/deepseek-v4.1-flash) · [Markdown](https://model.dflop.top/models/deepseek-v4.1-flash.md)
 
-> DeepSeek V4.1 Flash: a 552B-parameter MoE (asymmetric causal encoder-decoder) with native multimodal vision, 1M context and up to 384K output, thinking mode on by default, connected to DeepSeek directly. Billed at DeepSeek's official peak / off-peak prices: full price on weekdays 9:00-12:00 and 14:00-18:00 Beijing time, half price at all other times, including weekends and public holidays.
+> DeepSeek V4.1 Flash: a 552B-parameter MoE (asymmetric causal encoder-decoder) with native multimodal vision, 1M context and up to 384K output, thinking mode on by default. Billed at DeepSeek's official peak / off-peak prices: full price on weekdays 9:00-12:00 and 14:00-18:00 Beijing time, half price at all other times, including weekends and public holidays.
 
 <a id="deepseek-v4.1-flash-1017"></a>
 
