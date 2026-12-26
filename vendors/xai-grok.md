@@ -1,12 +1,12 @@
 # xAI Grok API 价格与调用：Grok 对话、Grok Imagine 图像与视频
 
-> xAI (Grok) API pricing on XiaoZhan AIhub: 5 models (Grok chat and Grok Imagine image and video). Updated 2026-12-25.
+> xAI (Grok) API pricing on XiaoZhan AIhub: 5 models (Grok chat and Grok Imagine image and video). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 xAI Grok 模型共 5 个（对话大模型 3 个，视频生成 2 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/xai)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/xai)
 
 ## 模型一览
 
@@ -24,7 +24,7 @@
 
 ### Grok 4.5
 
-调用 ID `grok-4.5` · 对话大模型 · 上架 2026-07-09
+调用 ID `grok-4.5` · 对话大模型 · 上架 2026-07-08
 
 xAI Grok 4.5 旗舰, 500K 上下文, 推理+多模态, 可在 playground 中直接生成视频..
 
@@ -33,11 +33,12 @@ xAI Grok 4.5 旗舰, 500K 上下文, 推理+多模态, 可在 playground 中直�
 | 输入 · 每百万 token | 242.64 积分 ≈ ¥4.044 ≈ $0.6 | 808.8 积分 ≈ ¥13.48 ≈ $2 |
 | 输出 · 每百万 token | 727.92 积分 ≈ ¥12.13 ≈ $1.8 | 2426.4 积分 ≈ ¥40.44 ≈ $6 |
 | 缓存命中输入 · 每百万 token | 36.4 积分 ≈ ¥0.6066 ≈ $0.09 | 121.32 积分 ≈ ¥2.022 ≈ $0.3 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 现在是限时 3 折。
 
 - 上下文 500K token，最大输出 128K token
-- 能力：读图、读视频、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 能力：读图、读视频、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/grok-4.5](https://model.dflop.top/models/grok-4.5) · [English](https://model.dflop.top/en/models/grok-4.5) · [Markdown](https://model.dflop.top/models/grok-4.5.md)
 
@@ -56,11 +57,12 @@ xAI Grok 4.6 最新旗舰, 500K 上下文, 推理+多模态, 可在 playground �
 | 输入 · 每百万 token | 242.64 积分 ≈ ¥4.044 ≈ $0.6 | 808.8 积分 ≈ ¥13.48 ≈ $2 |
 | 输出 · 每百万 token | 727.92 积分 ≈ ¥12.13 ≈ $1.8 | 2426.4 积分 ≈ ¥40.44 ≈ $6 |
 | 缓存命中输入 · 每百万 token | 60.66 积分 ≈ ¥1.011 ≈ $0.15 | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 现在是限时 3 折。
 
 - 上下文 500K token，最大输出 128K token
-- 能力：读图、读视频、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 能力：读图、读视频、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/grok-4.6](https://model.dflop.top/models/grok-4.6) · [English](https://model.dflop.top/en/models/grok-4.6) · [Markdown](https://model.dflop.top/models/grok-4.6.md)
 
@@ -79,11 +81,12 @@ xAI Grok 4.7 最新旗舰, 500K 上下文, 推理 + 读图 + 读视频, 可在 p
 | 输入 · 每百万 token | 242.64 积分 ≈ ¥4.044 ≈ $0.6 | 808.8 积分 ≈ ¥13.48 ≈ $2 |
 | 输出 · 每百万 token | 727.92 积分 ≈ ¥12.13 ≈ $1.8 | 2426.4 积分 ≈ ¥40.44 ≈ $6 |
 | 缓存命中输入 · 每百万 token | 60.66 积分 ≈ ¥1.011 ≈ $0.15 | 202.2 积分 ≈ ¥3.37 ≈ $0.5 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 现在是限时 3 折。
 
 - 上下文 500K token，最大输出 128K token
-- 能力：读图、读视频、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 能力：读图、读视频、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/grok-4.7](https://model.dflop.top/models/grok-4.7) · [English](https://model.dflop.top/en/models/grok-4.7) · [Markdown](https://model.dflop.top/models/grok-4.7.md)
 
@@ -93,7 +96,7 @@ xAI Grok 4.7 最新旗舰, 500K 上下文, 推理 + 读图 + 读视频, 可在 p
 
 ### Grok Imagine Video
 
-调用 ID `grok-imagine-video` · 视频生成 · 上架 2025-01-01
+调用 ID `grok-imagine-video` · 视频生成 · 上架 2026-01-28
 
 xAI Grok Imagine 文生视频 (异步任务).
 
@@ -115,7 +118,7 @@ xAI Grok Imagine 文生视频 (异步任务).
 
 ### Grok Imagine Video 1.5
 
-调用 ID `grok-imagine-video-1.5-preview` · 视频生成 · 上架 2025-01-01
+调用 ID `grok-imagine-video-1.5-preview` · 视频生成 · 上架 2026-06-03
 
 xAI Grok Imagine 1.5 视频生成 (异步任务, 支持文生 / 图生 / 多图参考).
 

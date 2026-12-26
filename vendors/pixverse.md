@@ -1,12 +1,12 @@
 # pixverse API 价格与调用：
 
-> pixverse API pricing on XiaoZhan AIhub: 3 models (). Updated 2026-12-25.
+> pixverse API pricing on XiaoZhan AIhub: 3 models (). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 pixverse 模型共 3 个（视频生成 3 个），一把 `sk-gpushare-` 密钥全都能调：视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md)
 
 ## 模型一览
 
@@ -67,7 +67,7 @@
 
 ### PixVerse V6 视频
 
-调用 ID `pixverse-v6` · 视频生成 · 上架 2026-03-31
+调用 ID `pixverse-v6` · 视频生成 · 上架 2026-03-30
 
 爱诗 PixVerse V6 视频生成(异步任务)。1-15 秒,360P / 540P / 720P / 1080P,画幅 16:9 / 9:16 / 1:1 / 4:3 / 3:4 / 21:9 / 3:2 / 2:3;文生视频、首帧与首尾帧图生视频、最多 7 张参考图生视频,可选是否带声音(无声更便宜)。
 

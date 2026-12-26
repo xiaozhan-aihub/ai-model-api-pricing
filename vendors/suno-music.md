@@ -1,12 +1,12 @@
 # Suno API 价格与调用：Suno V6 AI 音乐
 
-> Suno API pricing on XiaoZhan AIhub: 3 models (Suno V6 music). Updated 2026-12-25.
+> Suno API pricing on XiaoZhan AIhub: 3 models (Suno V6 music). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 Suno 模型共 3 个（音乐与语音 3 个），一把 `sk-gpushare-` 密钥全都能调：音乐和语音各有专门的接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [AI 音乐生成与语音合成 API](../pricing/music-and-speech-api.md) · [官网厂商页](https://model.dflop.top/vendors/suno)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [AI 音乐生成与语音合成 API](../pricing/music-and-speech-api.md) · [官网厂商页](https://model.dflop.top/vendors/suno)
 
 ## 模型一览
 
@@ -22,7 +22,7 @@
 
 ### Suno V6 (最新)
 
-调用 ID `suno-v6` · 音乐与语音 · 上架 2026-11-12
+调用 ID `suno-v6` · 音乐与语音 · 上架 2026-09-09
 
 Suno AI 音乐生成 V6 旗舰引擎,稳定、精致,各类曲风都拿得住。一次生成 2 首完整歌曲(含歌词与封面);支持灵感模式(一句描述成歌)与自定义歌词/曲风/纯音乐。POST /v1/music/generations 异步任务。
 
@@ -38,7 +38,7 @@ Suno AI 音乐生成 V6 旗舰引擎,稳定、精致,各类曲风都拿得住。
 
 ### Suno V6 Mini
 
-调用 ID `suno-v6-mini` · 音乐与语音 · 上架 2026-11-12
+调用 ID `suno-v6-mini` · 音乐与语音 · 上架 2026-09-09
 
 Suno AI 音乐生成 V6 Mini 引擎,更快、更省,适合先打个样。一次生成 2 首完整歌曲(含歌词与封面);支持灵感模式(一句描述成歌)与自定义歌词/曲风/纯音乐。POST /v1/music/generations 异步任务。
 
@@ -54,7 +54,7 @@ Suno AI 音乐生成 V6 Mini 引擎,更快、更省,适合先打个样。一次�
 
 ### Suno V6 Wild
 
-调用 ID `suno-v6-wild` · 音乐与语音 · 上架 2026-11-12
+调用 ID `suno-v6-wild` · 音乐与语音 · 上架 2026-09-09
 
 Suno AI 音乐生成 V6 Wild 引擎,更大胆、更多变,适合探索意料之外的效果。一次生成 2 首完整歌曲(含歌词与封面);支持灵感模式(一句描述成歌)与自定义歌词/曲风/纯音乐。POST /v1/music/generations 异步任务。
 

@@ -1,21 +1,21 @@
 # midjourney API 价格与调用：
 
-> midjourney API pricing on XiaoZhan AIhub: 4 models (). Updated 2026-12-25.
+> midjourney API pricing on XiaoZhan AIhub: 4 models (). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 midjourney 模型共 4 个（图像生成 4 个），一把 `sk-gpushare-` 密钥全都能调：生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md)
 
 ## 模型一览
 
 | 模型 | 调用 ID | 类别 | 现价 | 上下文 | 折扣 |
 |---|---|---|---|---|---|
-| [Midjourney V7](#midjourney-v7) | `midjourney-v7` | 图像生成 | ¥0.125 / 张 | — | — |
-| [Midjourney V8](#midjourney-v8) | `midjourney-v8` | 图像生成 | ¥0.125 / 张 | — | — |
-| [Midjourney V8.1](#midjourney-v8.1) | `midjourney-v8.1` | 图像生成 | ¥0.125 / 张 | — | — |
-| [Niji 7](#midjourney-niji-7) | `midjourney-niji-7` | 图像生成 | ¥0.125 / 张 | — | — |
+| [Midjourney V7](#midjourney-v7) | `midjourney-v7` | 图像生成 | ¥0.6 / 张 | — | — |
+| [Midjourney V8](#midjourney-v8) | `midjourney-v8` | 图像生成 | ¥0.6 / 张 | — | — |
+| [Midjourney V8.1](#midjourney-v8.1) | `midjourney-v8.1` | 图像生成 | ¥0.6 / 张 | — | — |
+| [Niji 7](#midjourney-niji-7) | `midjourney-niji-7` | 图像生成 | ¥0.6 / 张 | — | — |
 
 ## 各模型详情
 
@@ -23,13 +23,13 @@
 
 ### Midjourney V7
 
-调用 ID `midjourney-v7` · 图像生成 · 上架 2026-12-11
+调用 ID `midjourney-v7` · 图像生成 · 上架 2025-04-03
 
 Midjourney V7。一次请求固定返回 4 张单图(n 不控制张数),size / aspect_ratio 只取宽高比;支持中文提示词、参考图(垫图或 --sref 风格参考,最多 5 张)和提示词里的 MJ 参数(--s / --c / --no 等,版本由卡决定);对 4 张中任一张可做变体(V1–V4,每次同价)。
 
 | 计价项 | 价格 |
 |---|---|
-| 出图 · 每张 | 7.5 积分 ≈ ¥0.125 ≈ $0.01855 |
+| 出图 · 每张 | 36 积分 ≈ ¥0.6 ≈ $0.08902 |
 
 - 尺寸：尺寸档 1K，尺寸下限约 1920×1920
 - 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
@@ -43,13 +43,13 @@ Midjourney V7。一次请求固定返回 4 张单图(n 不控制张数),size / a
 
 ### Midjourney V8
 
-调用 ID `midjourney-v8` · 图像生成 · 上架 2026-12-11
+调用 ID `midjourney-v8` · 图像生成 · 上架 2026-03-17
 
 Midjourney V8。一次请求固定返回 4 张单图(n 不控制张数),size / aspect_ratio 只取宽高比;支持中文提示词、参考图(垫图或 --sref 风格参考,最多 5 张)和提示词里的 MJ 参数(--s / --c / --no 等,版本由卡决定);对 4 张中任一张可做变体(V1–V4,每次同价)。
 
 | 计价项 | 价格 |
 |---|---|
-| 出图 · 每张 | 7.5 积分 ≈ ¥0.125 ≈ $0.01855 |
+| 出图 · 每张 | 36 积分 ≈ ¥0.6 ≈ $0.08902 |
 
 - 尺寸：尺寸档 1K，尺寸下限约 1920×1920
 - 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
@@ -63,13 +63,13 @@ Midjourney V8。一次请求固定返回 4 张单图(n 不控制张数),size / a
 
 ### Midjourney V8.1
 
-调用 ID `midjourney-v8.1` · 图像生成 · 上架 2026-12-11
+调用 ID `midjourney-v8.1` · 图像生成 · 上架 2026-04-14
 
 Midjourney V8.1(多米目前支持的最新版)。一次请求固定返回 4 张单图(n 不控制张数),size / aspect_ratio 只取宽高比;支持中文提示词、参考图(垫图或 --sref 风格参考,最多 5 张)和提示词里的 MJ 参数(--s / --c / --no 等,版本由卡决定);对 4 张中任一张可做变体(V1–V4,每次同价)。
 
 | 计价项 | 价格 |
 |---|---|
-| 出图 · 每张 | 7.5 积分 ≈ ¥0.125 ≈ $0.01855 |
+| 出图 · 每张 | 36 积分 ≈ ¥0.6 ≈ $0.08902 |
 
 - 尺寸：尺寸档 1K，尺寸下限约 1920×1920
 - 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
@@ -83,13 +83,13 @@ Midjourney V8.1(多米目前支持的最新版)。一次请求固定返回 4 张
 
 ### Niji 7
 
-调用 ID `midjourney-niji-7` · 图像生成 · 上架 2026-12-11
+调用 ID `midjourney-niji-7` · 图像生成 · 上架 2026-01-09
 
 Niji 7(Midjourney 的动漫 / 二次元模型)。一次请求固定返回 4 张单图(n 不控制张数),size / aspect_ratio 只取宽高比;支持中文提示词、参考图(垫图或 --sref 风格参考,最多 5 张)和提示词里的 MJ 参数(--s / --c / --no 等,版本由卡决定);对 4 张中任一张可做变体(V1–V4,每次同价)。
 
 | 计价项 | 价格 |
 |---|---|
-| 出图 · 每张 | 7.5 积分 ≈ ¥0.125 ≈ $0.01855 |
+| 出图 · 每张 | 36 积分 ≈ ¥0.6 ≈ $0.08902 |
 
 - 尺寸：尺寸档 1K，尺寸下限约 1920×1920
 - 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动

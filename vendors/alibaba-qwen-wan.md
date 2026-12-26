@@ -1,12 +1,12 @@
 # 阿里巴巴 通义 API 价格与调用：通义千问 Qwen、Qwen Image、通义万相 Wan 视频、快乐马视频
 
-> Alibaba (Qwen, Wan) API pricing on XiaoZhan AIhub: 11 models (Qwen, Qwen Image, Wan video and HappyHorse video). Updated 2026-12-25.
+> Alibaba (Qwen, Wan) API pricing on XiaoZhan AIhub: 11 models (Qwen, Qwen Image, Wan video and HappyHorse video). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 阿里巴巴 通义 模型共 11 个（对话大模型 3 个，图像生成 2 个，视频生成 6 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/alibaba)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/alibaba)
 
 ## 模型一览
 
@@ -17,10 +17,10 @@
 | [Qwen4-Max](#qwen4-max) | `qwen4-max` | 对话大模型 | 输入 ¥10 / 输出 ¥30 每百万 token | 1M | — |
 | [Qwen Image 3.0](#qwen-image-3.0) | `qwen-image-3.0` | 图像生成 | ¥0.18 / 张 | — | — |
 | [Qwen Image 3.0 Pro](#qwen-image-3.0-pro) | `qwen-image-3.0-pro` | 图像生成 | ¥0.25 / 张 | — | — |
-| [HappyWan 视频生成](#happywan) | `happywan` | 视频生成 | ¥1.2 / 秒 | — | — |
-| [HappyWan 视频生成 Lite](#happywan-lite) | `happywan-lite` | 视频生成 | ¥1.2 / 秒 | — | — |
-| [HappyWan 视频生成 Prime](#happywan-prime) | `happywan-prime` | 视频生成 | ¥1.8 / 秒 | — | — |
-| [HappyWan 视频生成 Prime Lite](#happywan-prime-lite) | `happywan-prime-lite` | 视频生成 | ¥1.8 / 秒 | — | — |
+| [HappyWan 视频生成](#happywan) | `happywan` | 视频生成 | ¥1.02 / 秒 | — | 8.5 折 |
+| [HappyWan 视频生成 Lite](#happywan-lite) | `happywan-lite` | 视频生成 | ¥0.96 / 秒 | — | 8 折 |
+| [HappyWan 视频生成 Prime](#happywan-prime) | `happywan-prime` | 视频生成 | ¥1.53 / 秒 | — | 8.5 折 |
+| [HappyWan 视频生成 Prime Lite](#happywan-prime-lite) | `happywan-prime-lite` | 视频生成 | ¥1.44 / 秒 | — | 8 折 |
 | [万相 3.0 视频生成](#wan3.0-video) | `wan3.0-video` | 视频生成 | ¥1.08 / 秒 | — | 9 折 |
 | [万相 3.0 视频生成 Prime](#wan3.0-video-prime) | `wan3.0-video-prime` | 视频生成 | ¥1.62 / 秒 | — | 9 折 |
 
@@ -30,7 +30,7 @@
 
 ### Qwen3.8-Max
 
-调用 ID `qwen3.8-max` · 对话大模型 · 上架 2026-08-03
+调用 ID `qwen3.8-max` · 对话大模型 · 上架 2026-08-02
 
 通义千问 Qwen3.8-Max—— 1M 上下文,默认思考,支持读图与工具调用,按阿里云百炼官方价计费。OpenAI Chat / Responses 双协议。
 
@@ -39,11 +39,12 @@
 | 输入 · 每百万 token | 504 积分 ≈ ¥8.4 ≈ $1.246 | 720 积分 ≈ ¥12 ≈ $1.78 |
 | 输出 · 每百万 token | 1512 积分 ≈ ¥25.2 ≈ $3.739 | 2160 积分 ≈ ¥36 ≈ $5.341 |
 | 缓存命中输入 · 每百万 token | 63 积分 ≈ ¥1.05 ≈ $0.1558 | 90 积分 ≈ ¥1.5 ≈ $0.2226 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 现在是限时 7 折。
 
 - 上下文 1M token，最大输出 128K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
 - 模型页：[model.dflop.top/models/qwen3.8-max](https://model.dflop.top/models/qwen3.8-max) · [English](https://model.dflop.top/en/models/qwen3.8-max) · [Markdown](https://model.dflop.top/models/qwen3.8-max.md)
 
@@ -53,7 +54,7 @@
 
 ### Qwen3.8-Omni-Flash
 
-调用 ID `qwen3.8-omni-flash` · 对话大模型 · 上架 2026-09-09
+调用 ID `qwen3.8-omni-flash` · 对话大模型 · 上架 2026-09-17
 
 通义千问 Qwen3.8-Omni-Flash —— 原生全模态 Flash 档,1M 上下文,可直接输入文本/图像/音频/视频并按统一的一口价计费,带思考链路。
 
@@ -62,9 +63,10 @@
 | 输入 · 每百万 token | 48 积分 ≈ ¥0.8 ≈ $0.1187 |
 | 输出 · 每百万 token | 162 积分 ≈ ¥2.7 ≈ $0.4006 |
 | 缓存命中输入 · 每百万 token | 6 积分 ≈ ¥0.1 ≈ $0.01484 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 - 上下文 1M token，最大输出 32K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式、前缀续写
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式、前缀续写
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/qwen3.8-omni-flash](https://model.dflop.top/models/qwen3.8-omni-flash) · [English](https://model.dflop.top/en/models/qwen3.8-omni-flash) · [Markdown](https://model.dflop.top/models/qwen3.8-omni-flash.md)
 
@@ -83,9 +85,10 @@
 | 输入 · 每百万 token | 600 积分 ≈ ¥10 ≈ $1.484 |
 | 输出 · 每百万 token | 1800 积分 ≈ ¥30 ≈ $4.451 |
 | 缓存命中输入 · 每百万 token | 30 积分 ≈ ¥0.5 ≈ $0.07418 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 - 上下文 1M token，最大输出 128K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
 - 模型页：[model.dflop.top/models/qwen4-max](https://model.dflop.top/models/qwen4-max) · [English](https://model.dflop.top/en/models/qwen4-max) · [Markdown](https://model.dflop.top/models/qwen4-max.md)
 
@@ -95,7 +98,7 @@
 
 ### Qwen Image 3.0
 
-调用 ID `qwen-image-3.0` · 图像生成 · 上架 2026-09-04
+调用 ID `qwen-image-3.0` · 图像生成 · 上架 2026-08-04
 
 阿里通义千问 Qwen Image 3.0 图像生成(同步)。文生图 / 图生图(参考图改图),尺寸 512×512 ~ 2560×2560 任意长宽,单次最多 6 张。1K/2K 同价。
 
@@ -115,7 +118,7 @@
 
 ### Qwen Image 3.0 Pro
 
-调用 ID `qwen-image-3.0-pro` · 图像生成 · 上架 2026-09-04
+调用 ID `qwen-image-3.0-pro` · 图像生成 · 上架 2026-07-20
 
 阿里通义千问 Qwen Image 3.0 Pro 图像生成(同步),复杂版式与文字渲染更强。文生图 / 图生图,单次最多 6 张。按输出总像素分 1K / 2K 两档计价。
 
@@ -139,9 +142,11 @@
 
 阿里通义 HappyWan 全能视频生成(异步任务),单次最长 45 秒,480P/720P/1080P,支持 16:9/9:16/1:1/4:3/3:4/21:9/adaptive。文生视频、首帧 / 首尾帧图生视频、多模态参考生视频(最多 70 个参考素材:50 张图、10 段视频、10 段音频),可选是否带声音(同价)。参考视频的秒数与成片同价计费。
 
-| 计价项 | 价格 |
-|---|---|
-| 视频 · 每秒 | 72 积分 ≈ ¥1.2 ≈ $0.178 |
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 视频 · 每秒 | 61.2 积分 ≈ ¥1.02 ≈ $0.1513 | 72 积分 ≈ ¥1.2 ≈ $0.178 |
+
+现在是限时 8.5 折。
 
 - 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
 - 分辨率：480p / 720p（默认） / 1080p
@@ -158,13 +163,15 @@
 
 ### HappyWan 视频生成 Lite
 
-调用 ID `happywan-lite` · 视频生成 · 上架 2026-12-09
+调用 ID `happywan-lite` · 视频生成 · 上架 2026-12-07
 
 阿里通义 HappyWan 轻量档,高性价比出片(异步任务)。单次最长 45 秒,720P/1080P,支持 16:9/9:16/1:1/4:3/3:4/21:9/adaptive;文生视频、首帧 / 首尾帧图生视频、多模态参考生视频(最多 70 个参考素材:50 张图、10 段视频、10 段音频),可选是否带声音(同价)。参考视频的秒数与成片同价计费。
 
-| 计价项 | 价格 |
-|---|---|
-| 视频 · 每秒 | 72 积分 ≈ ¥1.2 ≈ $0.178 |
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 视频 · 每秒 | 57.6 积分 ≈ ¥0.96 ≈ $0.1424 | 72 积分 ≈ ¥1.2 ≈ $0.178 |
+
+现在是限时 8 折。
 
 - 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
 - 分辨率：720p（默认） / 1080p
@@ -185,9 +192,11 @@
 
 HappyWan Prime 加速版(异步任务):与标准版同能力,出片明显更快。单次最长 45 秒,480P/720P/1080P,支持 16:9/9:16/1:1/4:3/3:4/21:9/adaptive;文生、首帧 / 首尾帧图生、多模态参考生视频(最多 70 个参考素材),可选是否带声音(同价)。参考视频按输入单价计费(成片单价的 0.6 倍)。
 
-| 计价项 | 价格 |
-|---|---|
-| 视频 · 每秒 | 108 积分 ≈ ¥1.8 ≈ $0.2671 |
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 视频 · 每秒 | 91.8 积分 ≈ ¥1.53 ≈ $0.227 | 108 积分 ≈ ¥1.8 ≈ $0.2671 |
+
+现在是限时 8.5 折。
 
 - 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
 - 分辨率：480p / 720p（默认） / 1080p
@@ -204,13 +213,15 @@ HappyWan Prime 加速版(异步任务):与标准版同能力,出片明显更快�
 
 ### HappyWan 视频生成 Prime Lite
 
-调用 ID `happywan-prime-lite` · 视频生成 · 上架 2026-12-09
+调用 ID `happywan-prime-lite` · 视频生成 · 上架 2026-12-07
 
 HappyWan Prime 轻量档(异步任务):与 Prime 同能力,高性价比出片。单次最长 45 秒,720P/1080P,支持 16:9/9:16/1:1/4:3/3:4/21:9/adaptive;文生、首帧 / 首尾帧图生、多模态参考生视频(最多 70 个参考素材),可选是否带声音(同价)。参考视频按输入单价计费(成片单价的 0.6 倍)。
 
-| 计价项 | 价格 |
-|---|---|
-| 视频 · 每秒 | 108 积分 ≈ ¥1.8 ≈ $0.2671 |
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 视频 · 每秒 | 86.4 积分 ≈ ¥1.44 ≈ $0.2137 | 108 积分 ≈ ¥1.8 ≈ $0.2671 |
+
+现在是限时 8 折。
 
 - 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
 - 分辨率：720p（默认） / 1080p
@@ -227,7 +238,7 @@ HappyWan Prime 轻量档(异步任务):与 Prime 同能力,高性价比出片。
 
 ### 万相 3.0 视频生成
 
-调用 ID `wan3.0-video` · 视频生成 · 上架 2026-09-04
+调用 ID `wan3.0-video` · 视频生成 · 上架 2026-08-06
 
 通义万相 3.0 视频生成(异步任务),2-30 秒,480P/720P/1080P,30fps,支持 16:9/9:16/1:1/4:3/3:4/adaptive。单卡双态:带首帧参考图时自动转为图生视频(同价)。
 
@@ -251,7 +262,7 @@ HappyWan Prime 轻量档(异步任务):与 Prime 同能力,高性价比出片。
 
 ### 万相 3.0 视频生成 Prime
 
-调用 ID `wan3.0-video-prime` · 视频生成 · 上架 2026-09-04
+调用 ID `wan3.0-video-prime` · 视频生成 · 上架 2026-08-20
 
 通义万相 3.0 视频生成 Prime 加速版(异步任务),与标准版同能力但出片显著更快。2-30 秒,480P/720P/1080P,30fps,支持 16:9/9:16/1:1/4:3/3:4/adaptive。
 

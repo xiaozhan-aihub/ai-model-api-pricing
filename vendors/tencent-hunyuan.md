@@ -1,12 +1,12 @@
 # 腾讯混元 API 价格与调用：混元 Hy 对话模型
 
-> Tencent Hunyuan API pricing on XiaoZhan AIhub: 2 models (Hunyuan Hy chat models). Updated 2026-12-25.
+> Tencent Hunyuan API pricing on XiaoZhan AIhub: 2 models (Hunyuan Hy chat models). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 腾讯混元 模型共 2 个（对话大模型 2 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/tencent)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/tencent)
 
 ## 模型一览
 
@@ -23,20 +23,21 @@
 
 调用 ID `hy4` · 对话大模型 · 上架 2026-11-04
 
-腾讯混元 Hy4,1M 上下文 / 64K 最大输出,默认思考,支持图片输入、工具调用与 JSON 输出,按腾讯云官方价计费。OpenAI Chat 协议;不支持联网搜索。
+腾讯混元 Hy4,1M 上下文 / 64K 最大输出,默认思考,支持图片输入、工具调用与 JSON 输出,按腾讯云官方价计费。OpenAI Chat 协议。
 
 | 计价项 | 价格 |
 |---|---|
 | 输入 · 每百万 token | 360 积分 ≈ ¥6 ≈ $0.8902 |
 | 输出 · 每百万 token | 1080 积分 ≈ ¥18 ≈ $2.671 |
 | 缓存命中输入 · 每百万 token | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 - 上下文 1M token，最大输出 64K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/hy4](https://model.dflop.top/models/hy4) · [English](https://model.dflop.top/en/models/hy4) · [Markdown](https://model.dflop.top/models/hy4.md)
 
-> Tencent Hunyuan Hy4: 1M context, 64K max output, thinking, image input, function calling and JSON output, billed at Tencent Cloud's list price. OpenAI Chat only; no web search.
+> Tencent Hunyuan Hy4: 1M context, 64K max output, thinking, image input, function calling and JSON output, billed at Tencent Cloud's list price. OpenAI Chat only.
 
 <a id="hy4-flash"></a>
 
@@ -44,20 +45,21 @@
 
 调用 ID `hy4-flash` · 对话大模型 · 上架 2026-11-16
 
-腾讯混元 Hy4 Flash,1M 上下文 / 64K 最大输出,默认思考,支持图片输入、工具调用与 JSON 输出,按腾讯云官方价计费。OpenAI Chat 协议;不支持联网搜索。
+腾讯混元 Hy4 Flash,1M 上下文 / 64K 最大输出,默认思考,支持图片输入、工具调用与 JSON 输出,按腾讯云官方价计费。OpenAI Chat 协议。
 
 | 计价项 | 价格 |
 |---|---|
 | 输入 · 每百万 token | 30 积分 ≈ ¥0.5 ≈ $0.07418 |
 | 输出 · 每百万 token | 120 积分 ≈ ¥2 ≈ $0.2967 |
 | 缓存命中输入 · 每百万 token | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 - 上下文 1M token，最大输出 64K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/hy4-flash](https://model.dflop.top/models/hy4-flash) · [English](https://model.dflop.top/en/models/hy4-flash) · [Markdown](https://model.dflop.top/models/hy4-flash.md)
 
-> Tencent Hunyuan Hy4 Flash: 1M context, 64K max output, thinking, image input, function calling and JSON output, billed at Tencent Cloud's list price. OpenAI Chat only; no web search.
+> Tencent Hunyuan Hy4 Flash: 1M context, 64K max output, thinking, image input, function calling and JSON output, billed at Tencent Cloud's list price. OpenAI Chat only.
 
 ## 调用示例
 

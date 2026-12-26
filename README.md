@@ -1,10 +1,10 @@
 # AI 大模型 API 价格表（每日更新）· AI model API pricing
 
-[小战AIhub](https://model.dflop.top) 上全部 158 款可调用模型的 API 价格、上下文和能力：GPT、Claude、Gemini、DeepSeek、Kimi、GLM、通义千问 Qwen、Grok 等对话大模型，GPT-Image、Seedream、Nano Banana、可灵、Qwen Image 等生图模型，Seedance、Veo、可灵 Kling、Vidu、海螺、通义万相等视频模型，以及 Suno 音乐和语音合成。每天从平台自动同步，按 CC BY 4.0 开放，可以自由使用（包括商用和 AI 训练）。
+[小战AIhub](https://model.dflop.top) 上全部 133 款可调用模型的 API 价格、上下文和能力：GPT、Claude、Gemini、DeepSeek、Kimi、GLM、通义千问 Qwen、Grok 等对话大模型，GPT-Image、Seedream、Nano Banana、可灵、Qwen Image 等生图模型，Seedance、Veo、可灵 Kling、Vidu、海螺、通义万相等视频模型，以及 Suno 音乐和语音合成。每天从平台自动同步，按 CC BY 4.0 开放，可以自由使用（包括商用和 AI 训练）。
 
-Prices, context windows and capabilities of all 158 AI models callable through [XiaoZhan AIhub](https://model.dflop.top/en): chat models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok), image models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image), video models (Seedance, Veo, Kling, Vidu, Hailuo, Wan) and Suno music. Synced from the platform every day; open data under CC BY 4.0. [English](#english)
+Prices, context windows and capabilities of all 133 AI models callable through [XiaoZhan AIhub](https://model.dflop.top/en): chat models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok), image models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image), video models (Seedance, Veo, Kling, Vidu, Hailuo, Wan) and Suno music. Synced from the platform every day; open data under CC BY 4.0. [English](#english)
 
-共 158 个模型：对话大模型 92 个，图像生成 27 个，视频生成 32 个，音乐与语音 5 个；数据更新于 2026-12-25（UTC）。
+共 133 个模型：对话大模型 70 个，图像生成 27 个，视频生成 29 个，音乐与语音 5 个；数据更新于 2026-12-26（UTC）。
 
 - 按类别：[大模型 API 价格对比](pricing/llm-api.md) · [AI 生图 API 价格对比](pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](pricing/video-generation-api.md) · [AI 音乐生成与语音合成 API](pricing/music-and-speech-api.md)
 - 按厂商：[OpenAI](vendors/openai.md) · [Anthropic Claude](vendors/anthropic-claude.md) · [Google](vendors/google-gemini-veo-nano-banana.md) · [DeepSeek 深度求索](vendors/deepseek.md) · [月之暗面 Kimi](vendors/moonshot-kimi.md) · [智谱 GLM](vendors/zhipu-glm.md) · [阿里巴巴 通义](vendors/alibaba-qwen-wan.md) · [xAI Grok](vendors/xai-grok.md) · [MiniMax 海螺](vendors/minimax-hailuo.md) · [字节跳动 豆包](vendors/bytedance-seedance-seedream.md) · [快手 可灵](vendors/kuaishou-kling.md) · [Suno](vendors/suno-music.md) · [ERNIE](vendors/ernie.md) · [腾讯混元](vendors/tencent-hunyuan.md) · [小战AIhub 自有能力](vendors/xiaozhan-platform.md) · [midjourney](vendors/midjourney.md) · [pixverse](vendors/pixverse.md) · [typesafe](vendors/typesafe.md)
@@ -13,14 +13,13 @@ Prices, context windows and capabilities of all 158 AI models callable through [
 
 价格是实际扣费的**现价**（含限时折扣），点模型名看原价、能力和调用示例。平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-## 对话大模型（92）
+## 对话大模型（70）
 
 价格单位：每百万 token。
 
 | 模型 | 调用 ID | 厂商 | 上下文 | 输入 ¥ | 输出 ¥ | 输入 $ | 输出 $ | 折扣 |
 |---|---|---|---|---|---|---|---|---|
 | [Codex Auto Review](vendors/openai.md#codex-auto-review) | `codex-auto-review` | OpenAI | 272K | ¥0.4044 | ¥2.426 | $0.06 | $0.36 | 3 折 |
-| [GPT-5.5-gf](vendors/openai.md#gpt-5.5-gf) | `gpt-5.5-gf` | OpenAI | 1.05M | ¥33.7 | ¥202.2 | $5 | $30 | — |
 | [GPT-6](vendors/openai.md#gpt-6) | `gpt-6` | OpenAI | 1.05M | ¥20.22 | ¥101.1 | $3 | $15 | 3 折 |
 | [GPT-6 Astra](vendors/openai.md#gpt-6-astra) | `gpt-6-astra` | OpenAI | 1.05M | ¥20.22 | ¥101.1 | $3 | $15 | 3 折 |
 | [GPT-6 Astra-gf](vendors/openai.md#gpt-6-astra-gf) | `gpt-6-astra-gf` | OpenAI | 1.05M | ¥67.4 | ¥337 | $10 | $50 | — |
@@ -44,39 +43,20 @@ Prices, context windows and capabilities of all 158 AI models callable through [
 | [Claude Fable 5.1-gf](vendors/anthropic-claude.md#claude-fable-5-1-gf) | `claude-fable-5-1-gf` | Anthropic Claude | 1M | ¥67.4 | ¥337 | $10 | $50 | — |
 | [Claude Fable 5.2](vendors/anthropic-claude.md#claude-fable-5-2) | `claude-fable-5-2` | Anthropic Claude | 1M | ¥32.35 | ¥161.76 | $4.8 | $24 | 6 折 |
 | [Claude Fable 5.2-gf](vendors/anthropic-claude.md#claude-fable-5-2-gf) | `claude-fable-5-2-gf` | Anthropic Claude | 1M | ¥53.92 | ¥269.6 | $8 | $40 | — |
-| [Claude Haiku 4.5](vendors/anthropic-claude.md#claude-haiku-4-5-20251001) | `claude-haiku-4-5-20251001` | Anthropic Claude | 200K | ¥4.044 | ¥20.22 | $0.6 | $3 | 6 折 |
-| [Claude Haiku 4.5-gf](vendors/anthropic-claude.md#claude-haiku-4-5-20251001-gf) | `claude-haiku-4-5-20251001-gf` | Anthropic Claude | 200K | ¥6.74 | ¥33.7 | $1 | $5 | — |
 | [Claude Haiku 5.5](vendors/anthropic-claude.md#claude-haiku-5-5) | `claude-haiku-5-5` | Anthropic Claude | 1M | ¥0.4044 | ¥2.022 | $0.06 | $0.3 | 6 折 |
 | [Claude Haiku 5.5-gf](vendors/anthropic-claude.md#claude-haiku-5-5-gf) | `claude-haiku-5-5-gf` | Anthropic Claude | 1M | ¥0.674 | ¥3.37 | $0.1 | $0.5 | — |
-| [Claude Opus 4.5-gf](vendors/anthropic-claude.md#claude-opus-4-5-20251101-gf) | `claude-opus-4-5-20251101-gf` | Anthropic Claude | 200K | ¥33.7 | ¥168.5 | $5 | $25 | — |
 | [Claude Opus 4.6](vendors/anthropic-claude.md#claude-opus-4-6) | `claude-opus-4-6` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
-| [Claude Opus 4.6-gf](vendors/anthropic-claude.md#claude-opus-4-6-gf) | `claude-opus-4-6-gf` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
-| [Claude Opus 4.7](vendors/anthropic-claude.md#claude-opus-4-7) | `claude-opus-4-7` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
-| [Claude Opus 4.7-gf](vendors/anthropic-claude.md#claude-opus-4-7-gf) | `claude-opus-4-7-gf` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
-| [Claude Opus 4.8](vendors/anthropic-claude.md#claude-opus-4-8) | `claude-opus-4-8` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
-| [Claude Opus 4.8-gf](vendors/anthropic-claude.md#claude-opus-4-8-gf) | `claude-opus-4-8-gf` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
-| [Claude Opus 5](vendors/anthropic-claude.md#claude-opus-5) | `claude-opus-5` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | 6 折 |
-| [Claude Opus 5-gf](vendors/anthropic-claude.md#claude-opus-5-gf) | `claude-opus-5-gf` | Anthropic Claude | 1M | ¥33.7 | ¥168.5 | $5 | $25 | — |
 | [Claude Opus 5.5](vendors/anthropic-claude.md#claude-opus-5-5) | `claude-opus-5-5` | Anthropic Claude | 1M | ¥16.18 | ¥80.88 | $2.4 | $12 | 6 折 |
 | [Claude Opus 5.5-gf](vendors/anthropic-claude.md#claude-opus-5-5-gf) | `claude-opus-5-5-gf` | Anthropic Claude | 1M | ¥26.96 | ¥134.8 | $4 | $20 | — |
 | [Claude Opus 5.6](vendors/anthropic-claude.md#claude-opus-5-6) | `claude-opus-5-6` | Anthropic Claude | 1M | ¥16.18 | ¥80.88 | $2.4 | $12 | 6 折 |
 | [Claude Opus 5.6-gf](vendors/anthropic-claude.md#claude-opus-5-6-gf) | `claude-opus-5-6-gf` | Anthropic Claude | 1M | ¥26.96 | ¥134.8 | $4 | $20 | — |
-| [Claude Sonnet 4.6](vendors/anthropic-claude.md#claude-sonnet-4-6) | `claude-sonnet-4-6` | Anthropic Claude | 1M | ¥12.13 | ¥60.66 | $1.8 | $9 | 6 折 |
-| [Claude Sonnet 4.6-gf](vendors/anthropic-claude.md#claude-sonnet-4-6-gf) | `claude-sonnet-4-6-gf` | Anthropic Claude | 1M | ¥20.22 | ¥101.1 | $3 | $15 | — |
 | [Claude Sonnet 5](vendors/anthropic-claude.md#claude-sonnet-5) | `claude-sonnet-5` | Anthropic Claude | 1M | ¥8.088 | ¥40.44 | $1.2 | $6 | 6 折 |
-| [Claude Sonnet 5-gf](vendors/anthropic-claude.md#claude-sonnet-5-gf) | `claude-sonnet-5-gf` | Anthropic Claude | 1M | ¥13.48 | ¥67.4 | $2 | $10 | — |
-| [Claude Sonnet 5.5](vendors/anthropic-claude.md#claude-sonnet-5-5) | `claude-sonnet-5-5` | Anthropic Claude | 1M | ¥1.855 | ¥9.277 | $0.2753 | $1.376 | — |
+| [Claude Sonnet 5.5](vendors/anthropic-claude.md#claude-sonnet-5-5) | `claude-sonnet-5-5` | Anthropic Claude | 1M | ¥1.113 | ¥5.566 | $0.1652 | $0.8258 | 6 折 |
 | [Claude Sonnet 5.5-gf](vendors/anthropic-claude.md#claude-sonnet-5-5-gf) | `claude-sonnet-5-5-gf` | Anthropic Claude | 1M | ¥13.48 | ¥67.4 | $2 | $10 | — |
 | [Claude Sonnet 5.6](vendors/anthropic-claude.md#claude-sonnet-5-6) | `claude-sonnet-5-6` | Anthropic Claude | 1M | ¥8.088 | ¥40.44 | $1.2 | $6 | 6 折 |
 | [Claude Sonnet 5.6-gf](vendors/anthropic-claude.md#claude-sonnet-5-6-gf) | `claude-sonnet-5-6-gf` | Anthropic Claude | 1M | ¥13.48 | ¥67.4 | $2 | $10 | — |
-| [Gemini 3 Flash Preview-gf](vendors/google-gemini-veo-nano-banana.md#gemini-3-flash-preview-gf) | `gemini-3-flash-preview-gf` | Google | 1M | ¥3.37 | ¥20.22 | $0.5 | $3 | — |
-| [Gemini 3.1 Flash-Lite-gf](vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-lite-gf) | `gemini-3.1-flash-lite-gf` | Google | 1M | ¥1.685 | ¥10.11 | $0.25 | $1.5 | — |
 | [Gemini 3.1 Pro](vendors/google-gemini-veo-nano-banana.md#gemini-3.1-pro-low) | `gemini-3.1-pro-low` | Google | 2M | ¥6.74 | ¥40.44 | $1 | $6 | 5 折 |
 | [Gemini 3.1 Pro Preview-gf](vendors/google-gemini-veo-nano-banana.md#gemini-3.1-pro-preview-gf) | `gemini-3.1-pro-preview-gf` | Google | 1M | ¥13.48 | ¥80.88 | $2 | $12 | — |
-| [Gemini 3.5 Flash-gf](vendors/google-gemini-veo-nano-banana.md#gemini-3.5-flash-gf) | `gemini-3.5-flash-gf` | Google | 1M | ¥10.11 | ¥60.66 | $1.5 | $9 | — |
-| [Gemini 3.5 Flash-Lite-gf](vendors/google-gemini-veo-nano-banana.md#gemini-3.5-flash-lite-gf) | `gemini-3.5-flash-lite-gf` | Google | 1M | ¥2.022 | ¥16.85 | $0.3 | $2.5 | — |
-| [Gemini 3.6 Flash-gf](vendors/google-gemini-veo-nano-banana.md#gemini-3.6-flash-gf) | `gemini-3.6-flash-gf` | Google | 1M | ¥5.055 | ¥25.27 | $0.75 | $3.75 | — |
-| [Gemini 3.7 Flash-gf](vendors/google-gemini-veo-nano-banana.md#gemini-3.7-flash-gf) | `gemini-3.7-flash-gf` | Google | 1M | ¥5.055 | ¥25.27 | $0.75 | $3.75 | — |
 | [Gemini 3.8 Flash](vendors/google-gemini-veo-nano-banana.md#gemini-3.8-flash) | `gemini-3.8-flash` | Google | 1M | ¥2.527 | ¥12.64 | $0.375 | $1.875 | 5 折 |
 | [Gemini 3.8 Flash-gf](vendors/google-gemini-veo-nano-banana.md#gemini-3.8-flash-gf) | `gemini-3.8-flash-gf` | Google | 1M | ¥5.055 | ¥25.27 | $0.75 | $3.75 | — |
 | [Gemini 4 Carbon](vendors/google-gemini-veo-nano-banana.md#gemini-4-carbon) | `gemini-4-carbon` | Google | 1M | ¥13.48 | ¥67.4 | $2 | $10 | 5 折 |
@@ -86,13 +66,11 @@ Prices, context windows and capabilities of all 158 AI models callable through [
 | [Gemini 4 Neon](vendors/google-gemini-veo-nano-banana.md#gemini-4-neon) | `gemini-4-neon` | Google | 1M | ¥10.11 | ¥50.55 | $1.5 | $7.5 | 5 折 |
 | [Gemini 4 Neon-gf](vendors/google-gemini-veo-nano-banana.md#gemini-4-neon-gf) | `gemini-4-neon-gf` | Google | 1M | ¥20.22 | ¥101.1 | $3 | $15 | — |
 | [Gemini Helium](vendors/google-gemini-veo-nano-banana.md#gemini-helium) | `gemini-helium` | Google | 1M | ¥10.11 | ¥50.55 | $1.5 | $7.5 | — |
+| [Gemini Helium-gf](vendors/google-gemini-veo-nano-banana.md#gemini-helium-gf) | `gemini-helium-gf` | Google | 1M | ¥10.11 | ¥50.55 | $1.5 | $7.5 | — |
 | [DeepSeek V4 Pro](vendors/deepseek.md#deepseek-v4-pro) | `deepseek-v4-pro` | DeepSeek 深度求索 | 128K | ¥6.3 | ¥18.9 | $0.9347 | $2.804 | 7 折 |
 | [DeepSeek V4.1 Flash](vendors/deepseek.md#deepseek-v4.1-flash) | `deepseek-v4.1-flash` | DeepSeek 深度求索 | 1M | ¥1.4 | ¥5.6 | $0.2077 | $0.8309 | 7 折 |
 | [DeepSeek V4.1 Flash-1017](vendors/deepseek.md#deepseek-v4.1-flash-1017) | `deepseek-v4.1-flash-1017` | DeepSeek 深度求索 | 1M | ¥2 | ¥8 | $0.2967 | $1.187 | — |
 | [DeepSeek V4.1 Flash-1214](vendors/deepseek.md#deepseek-v4.1-flash-1214) | `deepseek-v4.1-flash-1214` | DeepSeek 深度求索 | 1M | ¥1.4 | ¥5.6 | $0.2077 | $0.8309 | 7 折 |
-| [Kimi K2.5](vendors/moonshot-kimi.md#kimi-k2.5) | `kimi-k2.5` | 月之暗面 Kimi | 256K | ¥4.044 | ¥16.85 | $0.6 | $2.5 | — |
-| [Kimi K2.6](vendors/moonshot-kimi.md#kimi-k2.6) | `kimi-k2.6` | 月之暗面 Kimi | 256K | ¥4.044 | ¥16.85 | $0.6 | $2.5 | — |
-| [Kimi K2.7 Code](vendors/moonshot-kimi.md#kimi-k2.7-code) | `kimi-k2.7-code` | 月之暗面 Kimi | 256K | ¥4.044 | ¥16.85 | $0.6 | $2.5 | — |
 | [Kimi K3](vendors/moonshot-kimi.md#kimi-k3) | `kimi-k3` | 月之暗面 Kimi | 256K | ¥15 | ¥75 | $2.226 | $11.13 | 7.5 折 |
 | [Kimi K3.1 Pro](vendors/moonshot-kimi.md#kimi-k3.1-pro) | `kimi-k3.1-pro` | 月之暗面 Kimi | 1.05M | ¥9.75 | ¥51 | $1.447 | $7.567 | 7.5 折 |
 | [GLM-5.3](vendors/zhipu-glm.md#glm-5.3) | `glm-5.3` | 智谱 GLM | 1M | ¥5.6 | ¥19.6 | $0.8309 | $2.908 | 7 折 |
@@ -135,35 +113,32 @@ Prices, context windows and capabilities of all 158 AI models callable through [
 | [Nano Banana Pro](vendors/google-gemini-veo-nano-banana.md#nano-banana-pro) | `nano-banana-pro` | Google | ¥0.3 / 张 | $0.04451 / 张 | — |
 | [Qwen Image 3.0](vendors/alibaba-qwen-wan.md#qwen-image-3.0) | `qwen-image-3.0` | 阿里巴巴 通义 | ¥0.18 / 张 | $0.02671 / 张 | — |
 | [Qwen Image 3.0 Pro](vendors/alibaba-qwen-wan.md#qwen-image-3.0-pro) | `qwen-image-3.0-pro` | 阿里巴巴 通义 | ¥0.25 / 张 | $0.03709 / 张 | — |
-| [Seedream 5.0 Pro](vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-pro-260628) | `doubao-seedream-5-0-pro-260628` | 字节跳动 豆包 | ¥0.27 / 张 | $0.04006 / 张 | — |
+| [Seedream 5.0 Pro](vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-pro-260628) | `doubao-seedream-5-0-pro-260628` | 字节跳动 豆包 | ¥0.3 / 张 | $0.04451 / 张 | — |
 | [可灵图像 3.0 Omni](vendors/kuaishou-kling.md#tvod-kling-image-3.0-omni) | `tvod-kling-image-3.0-omni` | 快手 可灵 | ¥0.4044 / 张 | $0.06 / 张 | — |
 | [xiaozhanimage](vendors/xiaozhan-platform.md#xiaozhanimage) | `xiaozhanimage` | 小战AIhub 自有能力 | ¥0.5 / 张 | $0.07418 / 张 | — |
 | [图片超分](vendors/xiaozhan-platform.md#image-upscale-4k) | `image-upscale-4k` | 小战AIhub 自有能力 | ¥0.2 / 张 | $0.02967 / 张 | — |
-| [Midjourney V7](vendors/midjourney.md#midjourney-v7) | `midjourney-v7` | midjourney | ¥0.125 / 张 | $0.01855 / 张 | — |
-| [Midjourney V8](vendors/midjourney.md#midjourney-v8) | `midjourney-v8` | midjourney | ¥0.125 / 张 | $0.01855 / 张 | — |
-| [Midjourney V8.1](vendors/midjourney.md#midjourney-v8.1) | `midjourney-v8.1` | midjourney | ¥0.125 / 张 | $0.01855 / 张 | — |
-| [Niji 7](vendors/midjourney.md#midjourney-niji-7) | `midjourney-niji-7` | midjourney | ¥0.125 / 张 | $0.01855 / 张 | — |
+| [Midjourney V7](vendors/midjourney.md#midjourney-v7) | `midjourney-v7` | midjourney | ¥0.6 / 张 | $0.08902 / 张 | — |
+| [Midjourney V8](vendors/midjourney.md#midjourney-v8) | `midjourney-v8` | midjourney | ¥0.6 / 张 | $0.08902 / 张 | — |
+| [Midjourney V8.1](vendors/midjourney.md#midjourney-v8.1) | `midjourney-v8.1` | midjourney | ¥0.6 / 张 | $0.08902 / 张 | — |
+| [Niji 7](vendors/midjourney.md#midjourney-niji-7) | `midjourney-niji-7` | midjourney | ¥0.6 / 张 | $0.08902 / 张 | — |
 
-## 视频生成（32）
+## 视频生成（29）
 
 视频按秒计价的是平台目录上的标价；多数视频模型按分辨率分档，具体见模型页。
 
 | 模型 | 调用 ID | 厂商 | 价格 ¥ | 价格 $ | 折扣 |
 |---|---|---|---|---|---|
-| [HappyWan 视频生成](vendors/alibaba-qwen-wan.md#happywan) | `happywan` | 阿里巴巴 通义 | ¥1.2 / 秒 | $0.178 / 秒 | — |
-| [HappyWan 视频生成 Lite](vendors/alibaba-qwen-wan.md#happywan-lite) | `happywan-lite` | 阿里巴巴 通义 | ¥1.2 / 秒 | $0.178 / 秒 | — |
-| [HappyWan 视频生成 Prime](vendors/alibaba-qwen-wan.md#happywan-prime) | `happywan-prime` | 阿里巴巴 通义 | ¥1.8 / 秒 | $0.2671 / 秒 | — |
-| [HappyWan 视频生成 Prime Lite](vendors/alibaba-qwen-wan.md#happywan-prime-lite) | `happywan-prime-lite` | 阿里巴巴 通义 | ¥1.8 / 秒 | $0.2671 / 秒 | — |
+| [HappyWan 视频生成](vendors/alibaba-qwen-wan.md#happywan) | `happywan` | 阿里巴巴 通义 | ¥1.02 / 秒 | $0.1513 / 秒 | 8.5 折 |
+| [HappyWan 视频生成 Lite](vendors/alibaba-qwen-wan.md#happywan-lite) | `happywan-lite` | 阿里巴巴 通义 | ¥0.96 / 秒 | $0.1424 / 秒 | 8 折 |
+| [HappyWan 视频生成 Prime](vendors/alibaba-qwen-wan.md#happywan-prime) | `happywan-prime` | 阿里巴巴 通义 | ¥1.53 / 秒 | $0.227 / 秒 | 8.5 折 |
+| [HappyWan 视频生成 Prime Lite](vendors/alibaba-qwen-wan.md#happywan-prime-lite) | `happywan-prime-lite` | 阿里巴巴 通义 | ¥1.44 / 秒 | $0.2137 / 秒 | 8 折 |
 | [万相 3.0 视频生成](vendors/alibaba-qwen-wan.md#wan3.0-video) | `wan3.0-video` | 阿里巴巴 通义 | ¥1.08 / 秒 | $0.1602 / 秒 | 9 折 |
 | [万相 3.0 视频生成 Prime](vendors/alibaba-qwen-wan.md#wan3.0-video-prime) | `wan3.0-video-prime` | 阿里巴巴 通义 | ¥1.62 / 秒 | $0.2404 / 秒 | 9 折 |
 | [Grok Imagine Video](vendors/xai-grok.md#grok-imagine-video) | `grok-imagine-video` | xAI Grok | ¥0.1 / 秒 | $0.01484 / 秒 | — |
 | [Grok Imagine Video 1.5](vendors/xai-grok.md#grok-imagine-video-1.5-preview) | `grok-imagine-video-1.5-preview` | xAI Grok | ¥0.1 / 秒 | $0.01484 / 秒 | — |
-| [海螺 H3](vendors/minimax-hailuo.md#minimax-h3) | `minimax-h3` | MiniMax 海螺 | ¥0.5 / 秒 | $0.07418 / 秒 | — |
-| [海螺 H3 Max](vendors/minimax-hailuo.md#minimax-h3-max) | `minimax-h3-max` | MiniMax 海螺 | ¥0.5 / 秒 | $0.07418 / 秒 | — |
-| [海螺 H3 提速版](vendors/minimax-hailuo.md#minimax-h3-fast) | `minimax-h3-fast` | MiniMax 海螺 | ¥0.4 / 秒 | $0.05935 / 秒 | — |
+| [海螺 H3](vendors/minimax-hailuo.md#minimax-h3) | `minimax-h3` | MiniMax 海螺 | ¥0.125 / 秒 | $0.01855 / 秒 | 2.5 折 |
+| [海螺 H3 提速版](vendors/minimax-hailuo.md#minimax-h3-fast) | `minimax-h3-fast` | MiniMax 海螺 | ¥0.2 / 秒 | $0.02967 / 秒 | 5 折 |
 | [海螺 H3 提速版带IR](vendors/minimax-hailuo.md#minimax-h3-fast-ir) | `minimax-h3-fast-ir` | MiniMax 海螺 | ¥0.4 / 秒 | $0.05935 / 秒 | — |
-| [海螺 H3 满血版](vendors/minimax-hailuo.md#minimax-h3-medium) | `minimax-h3-medium` | MiniMax 海螺 | ¥0.5 / 秒 | $0.07418 / 秒 | — |
-| [海螺 H3 满血版带IR](vendors/minimax-hailuo.md#minimax-h3-medium-ir) | `minimax-h3-medium-ir` | MiniMax 海螺 | ¥0.5 / 秒 | $0.07418 / 秒 | — |
 | [Seedance 2.0](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0) | `doubao-seedance-2.0` | 字节跳动 豆包 | ¥2.231 / 秒 | $0.331 / 秒 | 9 折 |
 | [Seedance 2.0 Fast](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-fast) | `doubao-seedance-2.0-fast` | 字节跳动 豆包 | ¥0.7193 / 秒 | $0.1067 / 秒 | 9 折 |
 | [Seedance 2.0 Fast Lite](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-fast-lite) | `doubao-seedance-2.0-fast-lite` | 字节跳动 豆包 | ¥0.6394 / 秒 | $0.09486 / 秒 | 8 折 |
@@ -171,8 +146,8 @@ Prices, context windows and capabilities of all 158 AI models callable through [
 | [Seedance 2.0 Mini](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-mini) | `doubao-seedance-2.0-mini` | 字节跳动 豆包 | ¥0.4471 / 秒 | $0.06634 / 秒 | 9 折 |
 | [Seedance 2.0 Mini Lite](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.0-mini-lite) | `doubao-seedance-2.0-mini-lite` | 字节跳动 豆包 | ¥0.3974 / 秒 | $0.05897 / 秒 | 8 折 |
 | [Seedance 2.5](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5) | `doubao-seedance-2.5` | 字节跳动 豆包 | ¥3.368 / 秒 | $0.4997 / 秒 | 9 折 |
-| [Seedance 2.5 Flash](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-flash) | `doubao-seedance-2.5-flash` | 字节跳动 豆包 | ¥0.9936 / 秒 | $0.1474 / 秒 | — |
-| [Seedance 2.5 Flash Lite](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-flash-lite) | `doubao-seedance-2.5-flash-lite` | 字节跳动 豆包 | ¥0.9936 / 秒 | $0.1474 / 秒 | — |
+| [Seedance 2.5 Flash](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-flash) | `doubao-seedance-2.5-flash` | 字节跳动 豆包 | ¥0.8942 / 秒 | $0.1327 / 秒 | 9 折 |
+| [Seedance 2.5 Flash Lite](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-flash-lite) | `doubao-seedance-2.5-flash-lite` | 字节跳动 豆包 | ¥0.7949 / 秒 | $0.1179 / 秒 | 8 折 |
 | [Seedance 2.5 Lite](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.5-lite) | `doubao-seedance-2.5-lite` | 字节跳动 豆包 | ¥1.21 / 秒 | $0.1795 / 秒 | 8 折 |
 | [Seedance 2.6](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.6) | `doubao-seedance-2.6` | 字节跳动 豆包 | ¥3.181 / 秒 | $0.4719 / 秒 | 8.5 折 |
 | [Seedance 2.6 Flash](vendors/bytedance-seedance-seedream.md#doubao-seedance-2.6-flash) | `doubao-seedance-2.6-flash` | 字节跳动 豆包 | ¥1.033 / 秒 | $0.1532 / 秒 | 8.5 折 |
@@ -236,7 +211,7 @@ print(resp.choices[0].message.content)
 
 ## 常见问题
 
-**小战AIhub是什么？** 多协议大模型 API 网关与 AI 创作平台（[model.dflop.top](https://model.dflop.top)）：一把 `sk-gpushare-` 密钥，用 OpenAI / Anthropic / Gemini SDK 调用 158 款对话、图像、视频、音乐与语音模型。
+**小战AIhub是什么？** 多协议大模型 API 网关与 AI 创作平台（[model.dflop.top](https://model.dflop.top)）：一把 `sk-gpushare-` 密钥，用 OpenAI / Anthropic / Gemini SDK 调用 133 款对话、图像、视频、音乐与语音模型。
 
 **价格多久更新？** 这个仓库每天 02:17（UTC）从平台同步一次，有变化才提交；要看实时价格，打开 [模型广场](https://model.dflop.top/models) 或 [`/data/models.json`](https://model.dflop.top/data/models.json)。
 
@@ -246,7 +221,7 @@ print(resp.choices[0].message.content)
 
 ## English
 
-This repository mirrors the open model catalogue of [XiaoZhan AIhub](https://model.dflop.top/en), a multi-protocol AI model gateway: one `sk-gpushare-` key lets the OpenAI, Anthropic and Google Gemini SDKs call all 158 models listed above. The tables show the price charged now, promotions included, in CNY and USD (converted from platform credits); follow a model name for its list price, capabilities and a code sample.
+This repository mirrors the open model catalogue of [XiaoZhan AIhub](https://model.dflop.top/en), a multi-protocol AI model gateway: one `sk-gpushare-` key lets the OpenAI, Anthropic and Google Gemini SDKs call all 133 models listed above. The tables show the price charged now, promotions included, in CNY and USD (converted from platform credits); follow a model name for its list price, capabilities and a code sample.
 
 - By category: [LLM API pricing comparison](pricing/llm-api.md) · [Image generation API pricing comparison](pricing/image-generation-api.md) · [Video generation API pricing comparison](pricing/video-generation-api.md) · [Music generation and text-to-speech API](pricing/music-and-speech-api.md)
 - Data: [`data/models.json`](data/models.json), [`data/models.csv`](data/models.csv), also on [Hugging Face](https://huggingface.co/datasets/xiaozhan-aihub/ai-model-api-pricing). Live sources: <https://model.dflop.top/data/models.json>.

@@ -1,12 +1,12 @@
 # DeepSeek 深度求索 API 价格与调用：DeepSeek V4 系列
 
-> DeepSeek API pricing on XiaoZhan AIhub: 4 models (the DeepSeek V4 series). Updated 2026-12-25.
+> DeepSeek API pricing on XiaoZhan AIhub: 4 models (the DeepSeek V4 series). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 DeepSeek 深度求索 模型共 4 个（对话大模型 4 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/deepseek)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/deepseek)
 
 ## 模型一览
 
@@ -23,7 +23,7 @@
 
 ### DeepSeek V4 Pro
 
-调用 ID `deepseek-v4-pro` · 对话大模型 · 上架 2026-03-01
+调用 ID `deepseek-v4-pro` · 对话大模型 · 上架 2026-04-24
 
 DeepSeek V4 Pro — 128K 上下文,reasoning_content 流。按 DeepSeek 官方峰谷价计费(北京时间工作日 9:00-12:00、14:00-18:00 为原价,其余时段含周末与法定节假日半价)。
 
@@ -32,11 +32,12 @@ DeepSeek V4 Pro — 128K 上下文,reasoning_content 流。按 DeepSeek 官方�
 | 输入 · 每百万 token | 378 积分 ≈ ¥6.3 ≈ $0.9347 | 540 积分 ≈ ¥9 ≈ $1.335 |
 | 输出 · 每百万 token | 1134 积分 ≈ ¥18.9 ≈ $2.804 | 1620 积分 ≈ ¥27 ≈ $4.006 |
 | 缓存命中输入 · 每百万 token | 12.6 积分 ≈ ¥0.21 ≈ $0.03116 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 现在是限时 7 折。
 
 - 上下文 128K token，最大输出 128K token
-- 能力：工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式、前缀续写
+- 能力：工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式、前缀续写
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
 - 模型页：[model.dflop.top/models/deepseek-v4-pro](https://model.dflop.top/models/deepseek-v4-pro) · [English](https://model.dflop.top/en/models/deepseek-v4-pro) · [Markdown](https://model.dflop.top/models/deepseek-v4-pro.md)
 
@@ -55,11 +56,12 @@ DeepSeek V4.1 Flash —— 552B 参数 MoE(Causal-Encoder-Decoder 非对称结�
 | 输入 · 每百万 token | 84 积分 ≈ ¥1.4 ≈ $0.2077 | 120 积分 ≈ ¥2 ≈ $0.2967 |
 | 输出 · 每百万 token | 336 积分 ≈ ¥5.6 ≈ $0.8309 | 480 积分 ≈ ¥8 ≈ $1.187 |
 | 缓存命中输入 · 每百万 token | 1.68 积分 ≈ ¥0.028 ≈ $0.004154 | 2.4 积分 ≈ ¥0.04 ≈ $0.005935 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 现在是限时 7 折。
 
 - 上下文 1M token，最大输出 128K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式、前缀续写、开源权重
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式、前缀续写、开源权重
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
 - 模型页：[model.dflop.top/models/deepseek-v4.1-flash](https://model.dflop.top/models/deepseek-v4.1-flash) · [English](https://model.dflop.top/en/models/deepseek-v4.1-flash) · [Markdown](https://model.dflop.top/models/deepseek-v4.1-flash.md)
 
@@ -78,9 +80,10 @@ DeepSeek V4.1 Flash-1017 —— DeepSeek V4.1 Flash 的 1017 正式版(DeepSeek 
 | 输入 · 每百万 token | 120 积分 ≈ ¥2 ≈ $0.2967 |
 | 输出 · 每百万 token | 480 积分 ≈ ¥8 ≈ $1.187 |
 | 缓存命中输入 · 每百万 token | 2.4 积分 ≈ ¥0.04 ≈ $0.005935 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 - 上下文 1M token，最大输出 128K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式、开源权重
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式、开源权重
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/deepseek-v4.1-flash-1017](https://model.dflop.top/models/deepseek-v4.1-flash-1017) · [English](https://model.dflop.top/en/models/deepseek-v4.1-flash-1017) · [Markdown](https://model.dflop.top/models/deepseek-v4.1-flash-1017.md)
 
@@ -99,11 +102,12 @@ DeepSeek V4.1 Flash-1214 —— DeepSeek V4.1 Flash 的 1214 版(2026-12-14 发�
 | 输入 · 每百万 token | 84 积分 ≈ ¥1.4 ≈ $0.2077 | 120 积分 ≈ ¥2 ≈ $0.2967 |
 | 输出 · 每百万 token | 336 积分 ≈ ¥5.6 ≈ $0.8309 | 480 积分 ≈ ¥8 ≈ $1.187 |
 | 缓存命中输入 · 每百万 token | 1.68 积分 ≈ ¥0.028 ≈ $0.004154 | 2.4 积分 ≈ ¥0.04 ≈ $0.005935 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 现在是限时 7 折。
 
 - 上下文 1M token，最大输出 128K token
-- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式、前缀续写、开源权重
+- 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式、前缀续写、开源权重
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
 - 模型页：[model.dflop.top/models/deepseek-v4.1-flash-1214](https://model.dflop.top/models/deepseek-v4.1-flash-1214) · [English](https://model.dflop.top/en/models/deepseek-v4.1-flash-1214) · [Markdown](https://model.dflop.top/models/deepseek-v4.1-flash-1214.md)
 

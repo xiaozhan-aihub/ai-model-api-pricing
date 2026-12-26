@@ -1,12 +1,12 @@
 # 快手 可灵 API 价格与调用：可灵 Kling 视频与图像
 
-> Kuaishou (Kling) API pricing on XiaoZhan AIhub: 1 models (Kling video and image). Updated 2026-12-25.
+> Kuaishou (Kling) API pricing on XiaoZhan AIhub: 1 models (Kling video and image). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 快手 可灵 模型共 1 个（图像生成 1 个），一把 `sk-gpushare-` 密钥全都能调：生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/kuaishou)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/kuaishou)
 
 ## 模型一览
 
@@ -20,7 +20,7 @@
 
 ### 可灵图像 3.0 Omni
 
-调用 ID `tvod-kling-image-3.0-omni` · 图像生成 · 上架 2026-06-26
+调用 ID `tvod-kling-image-3.0-omni` · 图像生成 · 上架 2026-02-05
 
 快手可灵图像 3.0 Omni(全能版)。
 

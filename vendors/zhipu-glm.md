@@ -1,12 +1,12 @@
 # 智谱 GLM API 价格与调用：GLM-5.3 系列
 
-> Zhipu AI (GLM) API pricing on XiaoZhan AIhub: 3 models (the GLM-5.3 series). Updated 2026-12-25.
+> Zhipu AI (GLM) API pricing on XiaoZhan AIhub: 3 models (the GLM-5.3 series). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 智谱 GLM 模型共 3 个（对话大模型 3 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/zhipu)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [官网厂商页](https://model.dflop.top/vendors/zhipu)
 
 ## 模型一览
 
@@ -22,7 +22,7 @@
 
 ### GLM-5.3
 
-调用 ID `glm-5.3` · 对话大模型 · 上架 2026-08-23
+调用 ID `glm-5.3` · 对话大模型 · 上架 2026-08-19
 
 智谱 GLM-5.3 —— 1000K 上下文,带思考链路。
 
@@ -31,11 +31,12 @@
 | 输入 · 每百万 token | 336 积分 ≈ ¥5.6 ≈ $0.8309 | 480 积分 ≈ ¥8 ≈ $1.187 |
 | 输出 · 每百万 token | 1176 积分 ≈ ¥19.6 ≈ $2.908 | 1680 积分 ≈ ¥28 ≈ $4.154 |
 | 缓存命中输入 · 每百万 token | 84 积分 ≈ ¥1.4 ≈ $0.2077 | 120 积分 ≈ ¥2 ≈ $0.2967 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 现在是限时 7 折。
 
 - 上下文 1M token，最大输出 32K token
-- 能力：工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式、开源权重
+- 能力：工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式、开源权重
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
 - 模型页：[model.dflop.top/models/glm-5.3](https://model.dflop.top/models/glm-5.3) · [English](https://model.dflop.top/en/models/glm-5.3) · [Markdown](https://model.dflop.top/models/glm-5.3.md)
 
@@ -54,11 +55,12 @@
 | 输入 · 每百万 token | 33.6 积分 ≈ ¥0.56 ≈ $0.08309 | 48 积分 ≈ ¥0.8 ≈ $0.1187 |
 | 输出 · 每百万 token | 117.6 积分 ≈ ¥1.96 ≈ $0.2908 | 168 积分 ≈ ¥2.8 ≈ $0.4154 |
 | 缓存命中输入 · 每百万 token | 9.66 积分 ≈ ¥0.161 ≈ $0.02389 | 13.8 积分 ≈ ¥0.23 ≈ $0.03413 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 现在是限时 7 折。
 
 - 上下文 1M token，最大输出 128K token
-- 能力：读图、工具调用、思考模式（推理强度 low / high / max）、JSON 模式、开源权重
+- 能力：读图、工具调用、思考模式（推理强度 low / high / max）、联网搜索、JSON 模式、开源权重
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
 - 模型页：[model.dflop.top/models/glm-5.3-flash](https://model.dflop.top/models/glm-5.3-flash) · [English](https://model.dflop.top/en/models/glm-5.3-flash) · [Markdown](https://model.dflop.top/models/glm-5.3-flash.md)
 
@@ -77,9 +79,10 @@
 | 输入 · 每百万 token | 480 积分 ≈ ¥8 ≈ $1.187 |
 | 输出 · 每百万 token | 1680 积分 ≈ ¥28 ≈ $4.154 |
 | 缓存命中输入 · 每百万 token | 120 积分 ≈ ¥2 ≈ $0.2967 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 - 上下文 1M token，最大输出 128K token
-- 能力：读图、工具调用、思考模式（推理强度 low / high / max）、JSON 模式
+- 能力：读图、工具调用、思考模式（推理强度 low / high / max）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
 - 模型页：[model.dflop.top/models/glm-5.4](https://model.dflop.top/models/glm-5.4) · [English](https://model.dflop.top/en/models/glm-5.4) · [Markdown](https://model.dflop.top/models/glm-5.4.md)
 

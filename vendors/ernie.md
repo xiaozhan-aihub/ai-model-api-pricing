@@ -1,12 +1,12 @@
 # ERNIE API 价格与调用：ERNIE 对话模型
 
-> ERNIE API pricing on XiaoZhan AIhub: 1 models (ERNIE chat models). Updated 2026-12-25.
+> ERNIE API pricing on XiaoZhan AIhub: 1 models (ERNIE chat models). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 ERNIE 模型共 1 个（对话大模型 1 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md)
 
 ## 模型一览
 
@@ -20,16 +20,17 @@
 
 ### ERNIE 5.5 Flash Preview
 
-调用 ID `ernie-5.5-flash-preview` · 对话大模型 · 上架 2026-11-10
+调用 ID `ernie-5.5-flash-preview` · 对话大模型 · 上架 2026-11-11
 
 | 计价项 | 价格 |
 |---|---|
 | 输入 · 每百万 token | 120 积分 ≈ ¥2 ≈ $0.2967 |
 | 输出 · 每百万 token | 480 积分 ≈ ¥8 ≈ $1.187 |
 | 缓存命中输入 · 每百万 token | 12 积分 ≈ ¥0.2 ≈ $0.02967 |
+| per_web_search | 1.2 积分 ≈ ¥0.02 ≈ $0.002967 |
 
 - 上下文 1.05M token，最大输出 64K token
-- 能力：工具调用、思考模式（推理强度 low / medium / high / xhigh）、JSON 模式
+- 能力：工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
 - 接口：OpenAI Chat Completions `POST /v1/chat/completions`
 - 模型页：[model.dflop.top/models/ernie-5.5-flash-preview](https://model.dflop.top/models/ernie-5.5-flash-preview) · [English](https://model.dflop.top/en/models/ernie-5.5-flash-preview) · [Markdown](https://model.dflop.top/models/ernie-5.5-flash-preview.md)
 

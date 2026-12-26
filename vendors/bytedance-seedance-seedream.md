@@ -1,18 +1,18 @@
 # 字节跳动 豆包 API 价格与调用：Seedance 视频、Seedream 生图
 
-> ByteDance (Doubao) API pricing on XiaoZhan AIhub: 13 models (Seedance video and Seedream image). Updated 2026-12-25.
+> ByteDance (Doubao) API pricing on XiaoZhan AIhub: 13 models (Seedance video and Seedream image). Updated 2026-12-26.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 字节跳动 豆包 模型共 13 个（图像生成 1 个，视频生成 12 个），一把 `sk-gpushare-` 密钥全都能调：生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-25 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/bytedance)
+数据更新于 2026-12-26 · [全部厂商](../README.md) · [AI 生图 API 价格对比](../pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/bytedance)
 
 ## 模型一览
 
 | 模型 | 调用 ID | 类别 | 现价 | 上下文 | 折扣 |
 |---|---|---|---|---|---|
-| [Seedream 5.0 Pro](#doubao-seedream-5-0-pro-260628) | `doubao-seedream-5-0-pro-260628` | 图像生成 | ¥0.27 / 张 | — | — |
+| [Seedream 5.0 Pro](#doubao-seedream-5-0-pro-260628) | `doubao-seedream-5-0-pro-260628` | 图像生成 | ¥0.3 / 张 | — | — |
 | [Seedance 2.0](#doubao-seedance-2.0) | `doubao-seedance-2.0` | 视频生成 | ¥2.231 / 秒 | — | 9 折 |
 | [Seedance 2.0 Fast](#doubao-seedance-2.0-fast) | `doubao-seedance-2.0-fast` | 视频生成 | ¥0.7193 / 秒 | — | 9 折 |
 | [Seedance 2.0 Fast Lite](#doubao-seedance-2.0-fast-lite) | `doubao-seedance-2.0-fast-lite` | 视频生成 | ¥0.6394 / 秒 | — | 8 折 |
@@ -20,8 +20,8 @@
 | [Seedance 2.0 Mini](#doubao-seedance-2.0-mini) | `doubao-seedance-2.0-mini` | 视频生成 | ¥0.4471 / 秒 | — | 9 折 |
 | [Seedance 2.0 Mini Lite](#doubao-seedance-2.0-mini-lite) | `doubao-seedance-2.0-mini-lite` | 视频生成 | ¥0.3974 / 秒 | — | 8 折 |
 | [Seedance 2.5](#doubao-seedance-2.5) | `doubao-seedance-2.5` | 视频生成 | ¥3.368 / 秒 | — | 9 折 |
-| [Seedance 2.5 Flash](#doubao-seedance-2.5-flash) | `doubao-seedance-2.5-flash` | 视频生成 | ¥0.9936 / 秒 | — | — |
-| [Seedance 2.5 Flash Lite](#doubao-seedance-2.5-flash-lite) | `doubao-seedance-2.5-flash-lite` | 视频生成 | ¥0.9936 / 秒 | — | — |
+| [Seedance 2.5 Flash](#doubao-seedance-2.5-flash) | `doubao-seedance-2.5-flash` | 视频生成 | ¥0.8942 / 秒 | — | 9 折 |
+| [Seedance 2.5 Flash Lite](#doubao-seedance-2.5-flash-lite) | `doubao-seedance-2.5-flash-lite` | 视频生成 | ¥0.7949 / 秒 | — | 8 折 |
 | [Seedance 2.5 Lite](#doubao-seedance-2.5-lite) | `doubao-seedance-2.5-lite` | 视频生成 | ¥1.21 / 秒 | — | 8 折 |
 | [Seedance 2.6](#doubao-seedance-2.6) | `doubao-seedance-2.6` | 视频生成 | ¥3.181 / 秒 | — | 8.5 折 |
 | [Seedance 2.6 Flash](#doubao-seedance-2.6-flash) | `doubao-seedance-2.6-flash` | 视频生成 | ¥1.033 / 秒 | — | 8.5 折 |
@@ -38,7 +38,7 @@
 
 | 计价项 | 价格 |
 |---|---|
-| 出图 · 每张 | 16.2 积分 ≈ ¥0.27 ≈ $0.04006 |
+| 出图 · 每张 | 18 积分 ≈ ¥0.3 ≈ $0.04451 |
 
 - 尺寸：尺寸档 1K / 2K，默认 `1536x1536`，尺寸下限约 960×960
 - 比例：1:1 / 2:3 / 3:2 / 9:16 / 16:9 / 3:4 / 4:3 / 21:9 / 自动
@@ -102,7 +102,7 @@
 
 ### Seedance 2.0 Fast Lite
 
-调用 ID `doubao-seedance-2.0-fast-lite` · 视频生成 · 上架 2026-08-12
+调用 ID `doubao-seedance-2.0-fast-lite` · 视频生成 · 上架 2026-01-28
 
 字节跳动 Seedance 2.0 极速轻量档,低延迟 + 高性价比(异步任务)。支持文生视频、图生视频与多模态参考;720p,4-15 秒,24fps。
 
@@ -127,7 +127,7 @@
 
 ### Seedance 2.0 Lite
 
-调用 ID `doubao-seedance-2.0-lite` · 视频生成 · 上架 2026-08-12
+调用 ID `doubao-seedance-2.0-lite` · 视频生成 · 上架 2026-01-28
 
 字节跳动 Seedance 2.0 轻量档,高性价比出片(异步任务)。支持文生视频、图生视频与多模态参考;720p/1080p,4-15 秒,24fps。
 
@@ -152,7 +152,7 @@
 
 ### Seedance 2.0 Mini
 
-调用 ID `doubao-seedance-2.0-mini` · 视频生成 · 上架 2026-06-16
+调用 ID `doubao-seedance-2.0-mini` · 视频生成 · 上架 2026-06-15
 
 字节跳动 Seedance 2.0 Mini,轻量高性价比视频生成档(异步任务)。支持文生视频、图生视频与多模态参考;480p/720p,4-15 秒,24fps。
 
@@ -177,7 +177,7 @@
 
 ### Seedance 2.0 Mini Lite
 
-调用 ID `doubao-seedance-2.0-mini-lite` · 视频生成 · 上架 2026-08-12
+调用 ID `doubao-seedance-2.0-mini-lite` · 视频生成 · 上架 2026-06-15
 
 字节跳动 Seedance 2.0 Mini 轻量档,轻量场景最低成本出片(异步任务)。支持文生视频、图生视频与多模态参考;720p,4-15 秒,24fps。
 
@@ -231,9 +231,11 @@
 
 字节跳动 Seedance 2.5 Flash,保留旗舰创作能力的提速档(异步任务)。支持文生视频、图生视频首帧/首尾帧,以及图片(≤10 张)/视频/音频的多模态参考与组合参考;可生成有声视频。480p/720p,4-30 秒,24fps,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16。
 
-| 计价项 | 价格 |
-|---|---|
-| 视频 · 每秒 | 59.62 积分 ≈ ¥0.9936 ≈ $0.1474 |
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 视频 · 每秒 | 53.65 积分 ≈ ¥0.8942 ≈ $0.1327 | 59.62 积分 ≈ ¥0.9936 ≈ $0.1474 |
+
+现在是限时 9 折。
 
 - 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
 - 分辨率：480p / 720p（默认）
@@ -254,9 +256,11 @@
 
 字节跳动 Seedance 2.5 Flash 轻量档,快速高性价比出片(异步任务)。支持文生视频、图生视频首帧/首尾帧,以及图片(≤10 张)/视频/音频的多模态参考与组合参考;可生成有声视频。720p,4-30 秒,24fps,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16。
 
-| 计价项 | 价格 |
-|---|---|
-| 视频 · 每秒 | 59.62 积分 ≈ ¥0.9936 ≈ $0.1474 |
+| 计价项 | 现价（实际扣费） | 原价 |
+|---|---|---|
+| 视频 · 每秒 | 47.69 积分 ≈ ¥0.7949 ≈ $0.1179 | 59.62 积分 ≈ ¥0.9936 ≈ $0.1474 |
+
+现在是限时 8 折。
 
 - 生成方式：文生视频、图生视频、首尾帧、参考图/视频生视频
 - 分辨率：720p（默认）
@@ -273,7 +277,7 @@
 
 ### Seedance 2.5 Lite
 
-调用 ID `doubao-seedance-2.5-lite` · 视频生成 · 上架 2026-08-12
+调用 ID `doubao-seedance-2.5-lite` · 视频生成 · 上架 2026-06-28
 
 字节跳动 Seedance 2.5 轻量档,高性价比出片(异步任务)。支持文生视频、图生视频首帧/首尾帧,以及图片(≤30 张)/视频/音频的多模态参考与组合参考;可生成有声视频。720p/1080p,4-30 秒,24fps,画幅 21:9 / 16:9 / 4:3 / 1:1 / 3:4 / 9:16。
 
