@@ -1,8 +1,8 @@
 # 阿里巴巴 通义 API 价格与调用：通义千问 Qwen、Qwen Image、通义万相 Wan 视频、快乐马视频
 
-> Alibaba (Qwen, Wan) API pricing on XiaoZhan AIhub: 11 models (Qwen, Qwen Image, Wan video and HappyHorse video). Updated 2026-12-26.
+> Alibaba (Qwen, Wan) API pricing on XiaoZhan AIhub: 14 models (Qwen, Qwen Image, Wan video and HappyHorse video). Updated 2026-12-26.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 阿里巴巴 通义 模型共 11 个（对话大模型 3 个，图像生成 2 个，视频生成 6 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 阿里巴巴 通义 模型共 14 个（对话大模型 3 个，图像生成 2 个，视频生成 6 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
@@ -23,6 +23,9 @@
 | [HappyWan 视频生成 Prime Lite](#happywan-prime-lite) | `happywan-prime-lite` | 视频生成 | ¥1.44 / 秒 | — | 8 折 |
 | [万相 3.0 视频生成](#wan3.0-video) | `wan3.0-video` | 视频生成 | ¥1.08 / 秒 | — | 9 折 |
 | [万相 3.0 视频生成 Prime](#wan3.0-video-prime) | `wan3.0-video-prime` | 视频生成 | ¥1.62 / 秒 | — | 9 折 |
+| [Qwen3.7 Text Embedding](#qwen3.7-text-embedding) | `qwen3.7-text-embedding` | embedding | 价格见模型页 | — | — |
+| [Qwen3.7 Text Embedding Flash](#qwen3.7-text-embedding-flash) | `qwen3.7-text-embedding-flash` | embedding | 价格见模型页 | — | — |
+| [Qwen3.7 Text Rerank](#qwen3.7-text-rerank) | `qwen3.7-text-rerank` | embedding | 价格见模型页 | — | — |
 
 ## 各模型详情
 
@@ -282,6 +285,48 @@ HappyWan Prime 轻量档(异步任务):与 Prime 同能力,高性价比出片。
 
 > Alibaba Wan 3.0 video generation, Prime accelerated version (asynchronous task): the same capabilities as the standard version with noticeably faster output. 2-30 seconds, 480P / 720P / 1080P, 30 fps, 16:9 / 9:16 / 1:1 / 4:3 / 3:4 / adaptive.
 
+<a id="qwen3.7-text-embedding"></a>
+
+### Qwen3.7 Text Embedding
+
+调用 ID `qwen3.7-text-embedding` · 向量嵌入 · 上架 2026-07-14
+
+通义千问的文本向量模型,把文字变成向量,用来做语义搜索、知识库检索、聚类和去重。支持 201 种语言,单条最长约 128K token;向量默认 1024 维,可选 256、512、768、1536、2048、2560 维。走 POST /v1/embeddings,只收输入 token。
+
+计费：价格见模型页。
+
+- 模型页：[model.dflop.top/models/qwen3.7-text-embedding](https://model.dflop.top/models/qwen3.7-text-embedding) · [English](https://model.dflop.top/en/models/qwen3.7-text-embedding) · [Markdown](https://model.dflop.top/models/qwen3.7-text-embedding.md)
+
+> Qwen's text embedding model: turns text into vectors for semantic search, knowledge-base retrieval, clustering and deduplication. 201 languages, about 128K tokens per text; 1024 dimensions by default, or 256, 512, 768, 1536, 2048 or 2560. POST /v1/embeddings, billed by input tokens only.
+
+<a id="qwen3.7-text-embedding-flash"></a>
+
+### Qwen3.7 Text Embedding Flash
+
+调用 ID `qwen3.7-text-embedding-flash` · 向量嵌入 · 上架 2026-09-01
+
+通义千问的轻量文本向量模型,价格是标准版的四分之一,适合大批量、对成本敏感的场景。支持 201 种语言,单条最长约 128K token;向量默认 1024 维,可选 256、512、768 维。走 POST /v1/embeddings,只收输入 token。
+
+计费：价格见模型页。
+
+- 模型页：[model.dflop.top/models/qwen3.7-text-embedding-flash](https://model.dflop.top/models/qwen3.7-text-embedding-flash) · [English](https://model.dflop.top/en/models/qwen3.7-text-embedding-flash) · [Markdown](https://model.dflop.top/models/qwen3.7-text-embedding-flash.md)
+
+> Qwen's light text embedding model at a quarter of the standard price, for large volumes. 201 languages, about 128K tokens per text; 1024 dimensions by default, or 256, 512 or 768. POST /v1/embeddings, billed by input tokens only.
+
+<a id="qwen3.7-text-rerank"></a>
+
+### Qwen3.7 Text Rerank
+
+调用 ID `qwen3.7-text-rerank` · 向量嵌入 · 上架 2026-09-01
+
+通义千问的文本重排模型:给一个问题和一批候选文字,按相关程度逐条打分、重新排序,接在向量检索或关键词检索后面,把真正有用的排到最前。支持 201 种语言,一次最多 500 条候选。走 POST /v1/rerank,只收输入 token。
+
+计费：价格见模型页。
+
+- 模型页：[model.dflop.top/models/qwen3.7-text-rerank](https://model.dflop.top/models/qwen3.7-text-rerank) · [English](https://model.dflop.top/en/models/qwen3.7-text-rerank) · [Markdown](https://model.dflop.top/models/qwen3.7-text-rerank.md)
+
+> Qwen's text reranking model: send a query and candidate texts, get a relevance score for each and a new order. Put it after vector or keyword search to bring the useful results to the top. 201 languages, up to 500 candidates per call. POST /v1/rerank, billed by input tokens only.
+
 ## 调用示例
 
 先在 [小战AIhub](https://model.dflop.top) 控制台创建 API Key（`sk-gpushare-` 开头），然后 `export PLATFORM_API_KEY=sk-gpushare-...`。更多示例：[api-examples](https://github.com/xiaozhan-aihub/api-examples)。
@@ -350,7 +395,7 @@ print(task.get("video_url") or task.get("error"))  # video_url 7 天有效，请
 
 ## English
 
-11 Alibaba (Qwen, Wan) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Qwen, Qwen Image, Wan video and HappyHorse video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
+14 Alibaba (Qwen, Wan) models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (Qwen, Qwen Image, Wan video and HappyHorse video). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`); video models as asynchronous tasks (`/v1/videos/generations`).
 
 ---
 

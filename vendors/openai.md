@@ -1,8 +1,8 @@
 # OpenAI API 价格与调用：GPT 对话模型、GPT-Image 生图
 
-> OpenAI API pricing on XiaoZhan AIhub: 23 models (GPT chat models and GPT-Image). Updated 2026-12-26.
+> OpenAI API pricing on XiaoZhan AIhub: 26 models (GPT chat models and GPT-Image). Updated 2026-12-26.
 
-[小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 23 个（对话大模型 18 个，图像生成 5 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
+[小战AIhub](https://model.dflop.top) 上可调用的 OpenAI 模型共 26 个（对话大模型 18 个，图像生成 5 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，生图走 OpenAI Images 接口。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
@@ -35,6 +35,9 @@
 | [GPT-Image 2.5 Sunburst](#gpt-image-2.5-sunburst) | `gpt-image-2.5-sunburst` | 图像生成 | ¥0.3 / 张 | — | — |
 | [GPT-Image 2.6 Flare](#gpt-image-2.6-flare) | `gpt-image-2.6-flare` | 图像生成 | ¥0.3 / 张 | — | — |
 | [GPT-Image 2.6 Sunburst](#gpt-image-2.6-sunburst) | `gpt-image-2.6-sunburst` | 图像生成 | ¥0.3 / 张 | — | — |
+| [Text Embedding 3 Large](#text-embedding-3-large) | `text-embedding-3-large` | embedding | 价格见模型页 | — | — |
+| [Text Embedding 3 Small](#text-embedding-3-small) | `text-embedding-3-small` | embedding | 价格见模型页 | — | — |
+| [Text Embedding V4](#text-embedding-v4) | `text-embedding-v4` | embedding | 价格见模型页 | — | — |
 
 ## 各模型详情
 
@@ -554,6 +557,48 @@ OpenAI GPT-Image 2.6 精修档。细节与参考图主体保持更强,支持 1K 
 
 > OpenAI GPT-Image 2.6, refinement tier. Better detail and subject consistency with reference images, with 1K, 2K and 4K tiers, and it can also make animated GIFs.
 
+<a id="text-embedding-3-large"></a>
+
+### Text Embedding 3 Large
+
+调用 ID `text-embedding-3-large` · 向量嵌入 · 上架 2024-01-25
+
+OpenAI 的大号文本向量模型,用来做语义搜索、聚类和推荐。单条最长约 8K token;向量默认 3072 维,可用 dimensions 缩短。走 POST /v1/embeddings,只收输入 token。
+
+计费：价格见模型页。
+
+- 模型页：[model.dflop.top/models/text-embedding-3-large](https://model.dflop.top/models/text-embedding-3-large) · [English](https://model.dflop.top/en/models/text-embedding-3-large) · [Markdown](https://model.dflop.top/models/text-embedding-3-large.md)
+
+> OpenAI's larger text embedding model for semantic search, clustering and recommendations. About 8K tokens per text; 3072 dimensions by default, shortened with `dimensions`. POST /v1/embeddings, billed by input tokens only.
+
+<a id="text-embedding-3-small"></a>
+
+### Text Embedding 3 Small
+
+调用 ID `text-embedding-3-small` · 向量嵌入 · 上架 2024-01-25
+
+OpenAI 的小号文本向量模型,价格低,很多开源工具默认用它。单条最长约 8K token;向量默认 1536 维,可用 dimensions 缩短。走 POST /v1/embeddings,只收输入 token。
+
+计费：价格见模型页。
+
+- 模型页：[model.dflop.top/models/text-embedding-3-small](https://model.dflop.top/models/text-embedding-3-small) · [English](https://model.dflop.top/en/models/text-embedding-3-small) · [Markdown](https://model.dflop.top/models/text-embedding-3-small.md)
+
+> OpenAI's small, low-priced text embedding model, the default of many open-source tools. About 8K tokens per text; 1536 dimensions by default, shortened with `dimensions`. POST /v1/embeddings, billed by input tokens only.
+
+<a id="text-embedding-v4"></a>
+
+### Text Embedding V4
+
+调用 ID `text-embedding-v4` · 向量嵌入 · 上架 2025-06-05
+
+通义千问上一代文本向量模型,适合已经用它建好索引、需要继续写入的项目;新项目建议用 Qwen3.7 Text Embedding。支持 100 多种语言,单条最长约 8K token;向量默认 1024 维,可选 64 到 2048 维。走 POST /v1/embeddings,只收输入 token。
+
+计费：价格见模型页。
+
+- 模型页：[model.dflop.top/models/text-embedding-v4](https://model.dflop.top/models/text-embedding-v4) · [English](https://model.dflop.top/en/models/text-embedding-v4) · [Markdown](https://model.dflop.top/models/text-embedding-v4.md)
+
+> Qwen's previous text embedding model, for projects whose index was built with it; new projects should take Qwen3.7 Text Embedding. Over 100 languages, about 8K tokens per text; 1024 dimensions by default, from 64 to 2048. POST /v1/embeddings, billed by input tokens only.
+
 ## 调用示例
 
 先在 [小战AIhub](https://model.dflop.top) 控制台创建 API Key（`sk-gpushare-` 开头），然后 `export PLATFORM_API_KEY=sk-gpushare-...`。更多示例：[api-examples](https://github.com/xiaozhan-aihub/api-examples)。
@@ -590,7 +635,7 @@ print(result.data[0].url)  # 临时链接（约 24 小时），请转存
 
 ## English
 
-23 OpenAI models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (GPT chat models and GPT-Image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`).
+26 OpenAI models are available through [XiaoZhan AIhub](https://model.dflop.top/en/models) (GPT chat models and GPT-Image). Each section above lists the call id, the price charged now in platform credits, CNY and USD, and the supported endpoints. One `sk-gpushare-` key covers them all: chat models through the OpenAI SDK at `https://api.dflop.top/v1`; image models through the OpenAI Images API (`/v1/images/generations`).
 
 ---
 

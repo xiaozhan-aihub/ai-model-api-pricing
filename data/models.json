@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-26T08:32:40Z",
+  "updated_at": "2026-12-26T21:30:08Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 133,
+  "count": 140,
   "models": [
     {
       "id": "gpt-6.3-astra",
@@ -2556,6 +2556,22 @@
       "promotion_factor": 0.7
     },
     {
+      "id": "fish-s3-pro",
+      "name": "Fish Audio S3 Pro",
+      "vendor": "fishaudio",
+      "category": "audio",
+      "category_label": "语音 / 音乐",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-12-02",
+      "updated_at": "2026-12-26T21:30:08Z",
+      "url": "https://model.dflop.top/models/fish-s3-pro",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "gemini-helium",
       "name": "Gemini Helium",
       "vendor": "google",
@@ -4131,6 +4147,54 @@
       "promotion_factor": null
     },
     {
+      "id": "text-embedding-v4",
+      "name": "Text Embedding V4",
+      "vendor": "openai",
+      "category": "embedding",
+      "category_label": "向量嵌入",
+      "context_window": 8192,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2025-06-05",
+      "updated_at": "2026-12-26T13:31:14Z",
+      "url": "https://model.dflop.top/models/text-embedding-v4",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "text-embedding-3-large",
+      "name": "Text Embedding 3 Large",
+      "vendor": "openai",
+      "category": "embedding",
+      "category_label": "向量嵌入",
+      "context_window": 8191,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2024-01-25",
+      "updated_at": "2026-12-26T13:31:14Z",
+      "url": "https://model.dflop.top/models/text-embedding-3-large",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "text-embedding-3-small",
+      "name": "Text Embedding 3 Small",
+      "vendor": "openai",
+      "category": "embedding",
+      "category_label": "向量嵌入",
+      "context_window": 8191,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2024-01-25",
+      "updated_at": "2026-12-26T13:31:14Z",
+      "url": "https://model.dflop.top/models/text-embedding-3-small",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "codex-auto-review",
       "name": "Codex Auto Review",
       "vendor": "openai",
@@ -4461,6 +4525,38 @@
       "promotion_factor": null
     },
     {
+      "id": "qwen3.7-text-rerank",
+      "name": "Qwen3.7 Text Rerank",
+      "vendor": "alibaba",
+      "category": "embedding",
+      "category_label": "向量嵌入",
+      "context_window": 128000,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-09-01",
+      "updated_at": "2026-12-26T13:31:14Z",
+      "url": "https://model.dflop.top/models/qwen3.7-text-rerank",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "qwen3.7-text-embedding-flash",
+      "name": "Qwen3.7 Text Embedding Flash",
+      "vendor": "alibaba",
+      "category": "embedding",
+      "category_label": "向量嵌入",
+      "context_window": 128000,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-09-01",
+      "updated_at": "2026-12-26T13:31:14Z",
+      "url": "https://model.dflop.top/models/qwen3.7-text-embedding-flash",
+      "price": {},
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "wan3.0-video-prime",
       "name": "万相 3.0 视频生成 Prime",
       "vendor": "alibaba",
@@ -4625,6 +4721,22 @@
           "usd": 0.037092
         }
       },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "qwen3.7-text-embedding",
+      "name": "Qwen3.7 Text Embedding",
+      "vendor": "alibaba",
+      "category": "embedding",
+      "category_label": "向量嵌入",
+      "context_window": 128000,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-07-14",
+      "updated_at": "2026-12-26T13:31:14Z",
+      "url": "https://model.dflop.top/models/qwen3.7-text-embedding",
+      "price": {},
       "list_price": null,
       "promotion_factor": null
     },

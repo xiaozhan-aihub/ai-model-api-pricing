@@ -1,13 +1,13 @@
 # AI 大模型 API 价格表（每日更新）· AI model API pricing
 
-[小战AIhub](https://model.dflop.top) 上全部 133 款可调用模型的 API 价格、上下文和能力：GPT、Claude、Gemini、DeepSeek、Kimi、GLM、通义千问 Qwen、Grok 等对话大模型，GPT-Image、Seedream、Nano Banana、可灵、Qwen Image 等生图模型，Seedance、Veo、可灵 Kling、Vidu、海螺、通义万相等视频模型，以及 Suno 音乐和语音合成。每天从平台自动同步，按 CC BY 4.0 开放，可以自由使用（包括商用和 AI 训练）。
+[小战AIhub](https://model.dflop.top) 上全部 140 款可调用模型的 API 价格、上下文和能力：GPT、Claude、Gemini、DeepSeek、Kimi、GLM、通义千问 Qwen、Grok 等对话大模型，GPT-Image、Seedream、Nano Banana、可灵、Qwen Image 等生图模型，Seedance、Veo、可灵 Kling、Vidu、海螺、通义万相等视频模型，以及 Suno 音乐和语音合成。每天从平台自动同步，按 CC BY 4.0 开放，可以自由使用（包括商用和 AI 训练）。
 
-Prices, context windows and capabilities of all 133 AI models callable through [XiaoZhan AIhub](https://model.dflop.top/en): chat models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok), image models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image), video models (Seedance, Veo, Kling, Vidu, Hailuo, Wan) and Suno music. Synced from the platform every day; open data under CC BY 4.0. [English](#english)
+Prices, context windows and capabilities of all 140 AI models callable through [XiaoZhan AIhub](https://model.dflop.top/en): chat models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok), image models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image), video models (Seedance, Veo, Kling, Vidu, Hailuo, Wan) and Suno music. Synced from the platform every day; open data under CC BY 4.0. [English](#english)
 
-共 133 个模型：对话大模型 70 个，图像生成 27 个，视频生成 29 个，音乐与语音 5 个；数据更新于 2026-12-26（UTC）。
+共 140 个模型：对话大模型 70 个，图像生成 27 个，视频生成 29 个，音乐与语音 6 个；数据更新于 2026-12-26（UTC）。
 
 - 按类别：[大模型 API 价格对比](pricing/llm-api.md) · [AI 生图 API 价格对比](pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](pricing/video-generation-api.md) · [AI 音乐生成与语音合成 API](pricing/music-and-speech-api.md)
-- 按厂商：[OpenAI](vendors/openai.md) · [Anthropic Claude](vendors/anthropic-claude.md) · [Google](vendors/google-gemini-veo-nano-banana.md) · [DeepSeek 深度求索](vendors/deepseek.md) · [月之暗面 Kimi](vendors/moonshot-kimi.md) · [智谱 GLM](vendors/zhipu-glm.md) · [阿里巴巴 通义](vendors/alibaba-qwen-wan.md) · [xAI Grok](vendors/xai-grok.md) · [MiniMax 海螺](vendors/minimax-hailuo.md) · [字节跳动 豆包](vendors/bytedance-seedance-seedream.md) · [快手 可灵](vendors/kuaishou-kling.md) · [Suno](vendors/suno-music.md) · [ERNIE](vendors/ernie.md) · [腾讯混元](vendors/tencent-hunyuan.md) · [小战AIhub 自有能力](vendors/xiaozhan-platform.md) · [midjourney](vendors/midjourney.md) · [pixverse](vendors/pixverse.md) · [typesafe](vendors/typesafe.md)
+- 按厂商：[OpenAI](vendors/openai.md) · [Anthropic Claude](vendors/anthropic-claude.md) · [Google](vendors/google-gemini-veo-nano-banana.md) · [DeepSeek 深度求索](vendors/deepseek.md) · [月之暗面 Kimi](vendors/moonshot-kimi.md) · [智谱 GLM](vendors/zhipu-glm.md) · [阿里巴巴 通义](vendors/alibaba-qwen-wan.md) · [xAI Grok](vendors/xai-grok.md) · [MiniMax 海螺](vendors/minimax-hailuo.md) · [字节跳动 豆包](vendors/bytedance-seedance-seedream.md) · [快手 可灵](vendors/kuaishou-kling.md) · [Suno](vendors/suno-music.md) · [ERNIE](vendors/ernie.md) · [腾讯混元](vendors/tencent-hunyuan.md) · [小战AIhub 自有能力](vendors/xiaozhan-platform.md) · [fishaudio](vendors/fishaudio.md) · [midjourney](vendors/midjourney.md) · [pixverse](vendors/pixverse.md) · [typesafe](vendors/typesafe.md)
 - 数据文件：[`data/models.json`](data/models.json) · [`data/models.csv`](data/models.csv) · [Hugging Face](https://huggingface.co/datasets/xiaozhan-aihub/ai-model-api-pricing)
 - 怎么调用：[接入示例](https://github.com/xiaozhan-aihub/api-examples) · [文档](https://model.dflop.top/docs)
 
@@ -158,7 +158,7 @@ Prices, context windows and capabilities of all 133 AI models callable through [
 | [PixVerse V6 Max 视频](vendors/pixverse.md#pixverse-v6-max) | `pixverse-v6-max` | pixverse | ¥0.5842 / 秒 | $0.08667 / 秒 | — |
 | [PixVerse V6 视频](vendors/pixverse.md#pixverse-v6) | `pixverse-v6` | pixverse | ¥0.4673 / 秒 | $0.06934 / 秒 | — |
 
-## 音乐与语音（5）
+## 音乐与语音（6）
 
 | 模型 | 调用 ID | 厂商 | 价格 ¥ | 价格 $ | 折扣 |
 |---|---|---|---|---|---|
@@ -167,6 +167,7 @@ Prices, context windows and capabilities of all 133 AI models callable through [
 | [Suno V6 Wild](vendors/suno-music.md#suno-v6-wild) | `suno-v6-wild` | Suno | 按次计费（一次生成 2 首） | — | — |
 | [声音克隆 · 创建音色](vendors/xiaozhan-platform.md#voice-clone-pro) | `voice-clone-pro` | 小战AIhub 自有能力 | 按次计费 | — | — |
 | [语音合成](vendors/xiaozhan-platform.md#voice-tts-pro) | `voice-tts-pro` | 小战AIhub 自有能力 | 按字符计费 | — | — |
+| [Fish Audio S3 Pro](vendors/fishaudio.md#fish-s3-pro) | `fish-s3-pro` | fishaudio | 按字符计费 | — | — |
 
 ## 数据文件
 
@@ -211,7 +212,7 @@ print(resp.choices[0].message.content)
 
 ## 常见问题
 
-**小战AIhub是什么？** 多协议大模型 API 网关与 AI 创作平台（[model.dflop.top](https://model.dflop.top)）：一把 `sk-gpushare-` 密钥，用 OpenAI / Anthropic / Gemini SDK 调用 133 款对话、图像、视频、音乐与语音模型。
+**小战AIhub是什么？** 多协议大模型 API 网关与 AI 创作平台（[model.dflop.top](https://model.dflop.top)）：一把 `sk-gpushare-` 密钥，用 OpenAI / Anthropic / Gemini SDK 调用 140 款对话、图像、视频、音乐与语音模型。
 
 **价格多久更新？** 这个仓库每天 02:17（UTC）从平台同步一次，有变化才提交；要看实时价格，打开 [模型广场](https://model.dflop.top/models) 或 [`/data/models.json`](https://model.dflop.top/data/models.json)。
 
@@ -221,7 +222,7 @@ print(resp.choices[0].message.content)
 
 ## English
 
-This repository mirrors the open model catalogue of [XiaoZhan AIhub](https://model.dflop.top/en), a multi-protocol AI model gateway: one `sk-gpushare-` key lets the OpenAI, Anthropic and Google Gemini SDKs call all 133 models listed above. The tables show the price charged now, promotions included, in CNY and USD (converted from platform credits); follow a model name for its list price, capabilities and a code sample.
+This repository mirrors the open model catalogue of [XiaoZhan AIhub](https://model.dflop.top/en), a multi-protocol AI model gateway: one `sk-gpushare-` key lets the OpenAI, Anthropic and Google Gemini SDKs call all 140 models listed above. The tables show the price charged now, promotions included, in CNY and USD (converted from platform credits); follow a model name for its list price, capabilities and a code sample.
 
 - By category: [LLM API pricing comparison](pricing/llm-api.md) · [Image generation API pricing comparison](pricing/image-generation-api.md) · [Video generation API pricing comparison](pricing/video-generation-api.md) · [Music generation and text-to-speech API](pricing/music-and-speech-api.md)
 - Data: [`data/models.json`](data/models.json), [`data/models.csv`](data/models.csv), also on [Hugging Face](https://huggingface.co/datasets/xiaozhan-aihub/ai-model-api-pricing). Live sources: <https://model.dflop.top/data/models.json>.

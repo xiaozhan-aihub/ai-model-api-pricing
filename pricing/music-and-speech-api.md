@@ -1,13 +1,14 @@
-# AI 音乐生成与语音合成 API：Suno 音乐、语音合成、声音克隆（5 个模型）
+# AI 音乐生成与语音合成 API：Suno 音乐、语音合成、声音克隆（6 个模型）
 
-> Music generation and text-to-speech API: 5 models (Suno music, text-to-speech, voice cloning) through one API. Updated 2026-12-26.
+> Music generation and text-to-speech API: 6 models (Suno music, text-to-speech, voice cloning) through one API. Updated 2026-12-26.
 
-[小战AIhub](https://model.dflop.top) 上的 5 个音频模型：Suno V6 (最新)、Suno V6 Mini、Suno V6 Wild、声音克隆 · 创建音色、语音合成。和对话、生图模型共用同一把 `sk-gpushare-` 密钥。
+[小战AIhub](https://model.dflop.top) 上的 6 个音频模型：Fish Audio S3 Pro、Suno V6 (最新)、Suno V6 Mini、Suno V6 Wild、声音克隆 · 创建音色、语音合成。和对话、生图模型共用同一把 `sk-gpushare-` 密钥。
 
 数据更新于 2026-12-26 · [全部类别](../README.md) · [`models.json`](../data/models.json)
 
 | 模型 | 调用 ID | 厂商 | 接口 | 计费 |
 |---|---|---|---|---|
+| [Fish Audio S3 Pro](../vendors/fishaudio.md#fish-s3-pro) | `fish-s3-pro` | fishaudio | `POST /v1/audio/speech`（OpenAI SDK 的 `audio.speech.create` 可直接用） | 按字符计费 |
 | [Suno V6 (最新)](../vendors/suno-music.md#suno-v6) | `suno-v6` | Suno | `POST /v1/music/generations`（异步任务，轮询 `GET /v1/music/generations/{id}`） | 按次计费（一次生成 2 首） |
 | [Suno V6 Mini](../vendors/suno-music.md#suno-v6-mini) | `suno-v6-mini` | Suno | `POST /v1/music/generations`（异步任务，轮询 `GET /v1/music/generations/{id}`） | 按次计费（一次生成 2 首） |
 | [Suno V6 Wild](../vendors/suno-music.md#suno-v6-wild) | `suno-v6-wild` | Suno | `POST /v1/music/generations`（异步任务，轮询 `GET /v1/music/generations/{id}`） | 按次计费（一次生成 2 首） |
@@ -56,7 +57,7 @@ from openai import OpenAI
 
 client = OpenAI(base_url="https://api.dflop.top/v1", api_key=os.environ["PLATFORM_API_KEY"])
 
-speech = client.audio.speech.create(model="voice-tts-pro", voice="alloy", input="你好，欢迎使用语音合成。")
+speech = client.audio.speech.create(model="fish-s3-pro", voice="alloy", input="你好，欢迎使用语音合成。")
 speech.write_to_file("hello.mp3")  # voice 可换成 GET /v1/audio/voices 里的音色 id
 ```
 
