@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-26T21:30:08Z",
+  "updated_at": "2026-12-28T06:20:44Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 140,
+  "count": 143,
   "models": [
     {
       "id": "gpt-6.3-astra",
@@ -2565,7 +2565,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-12-02",
-      "updated_at": "2026-12-26T21:30:08Z",
+      "updated_at": "2026-12-27T11:58:06Z",
       "url": "https://model.dflop.top/models/fish-s3-pro",
       "price": {},
       "list_price": null,
@@ -3530,6 +3530,54 @@
       "promotion_factor": null
     },
     {
+      "id": "midjourney-v9",
+      "name": "Midjourney V9",
+      "vendor": "midjourney",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image generation"
+      ],
+      "released_at": "2026-12-09",
+      "updated_at": "2026-12-28T05:09:04Z",
+      "url": "https://model.dflop.top/models/midjourney-v9",
+      "price": {
+        "per_image": {
+          "credits": 13.5,
+          "cny": 0.225,
+          "usd": 0.033383
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "midjourney-v8.2",
+      "name": "Midjourney V8.2",
+      "vendor": "midjourney",
+      "category": "image",
+      "category_label": "图像生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [
+        "Image generation"
+      ],
+      "released_at": "2026-07-24",
+      "updated_at": "2026-12-28T05:09:04Z",
+      "url": "https://model.dflop.top/models/midjourney-v8.2",
+      "price": {
+        "per_image": {
+          "credits": 13.5,
+          "cny": 0.225,
+          "usd": 0.033383
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "midjourney-v8.1",
       "name": "Midjourney V8.1",
       "vendor": "midjourney",
@@ -3541,7 +3589,7 @@
         "Image generation"
       ],
       "released_at": "2026-04-14",
-      "updated_at": "2026-12-26T08:32:40Z",
+      "updated_at": "2026-12-28T06:09:04Z",
       "url": "https://model.dflop.top/models/midjourney-v8.1",
       "price": {
         "per_image": {
@@ -3820,6 +3868,48 @@
           "credits": 24.264,
           "cny": 0.4044,
           "usd": 0.06
+        },
+        "per_web_search": {
+          "credits": 1.2,
+          "cny": 0.02,
+          "usd": 0.002967
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "vendor": "moonshot",
+      "category": "text",
+      "category_label": "文本对话",
+      "context_window": 1000000,
+      "max_output_tokens": 131072,
+      "capabilities": [
+        "Image input",
+        "Tool calling",
+        "Thinking mode",
+        "Web search"
+      ],
+      "released_at": "2026-12-22",
+      "updated_at": "2026-12-28T06:20:44Z",
+      "url": "https://model.dflop.top/models/kimi-k3.2-flash",
+      "price": {
+        "input_per_1m_tokens": {
+          "credits": 120,
+          "cny": 2,
+          "usd": 0.296736
+        },
+        "output_per_1m_tokens": {
+          "credits": 480,
+          "cny": 8,
+          "usd": 1.186944
+        },
+        "cached_input_per_1m_tokens": {
+          "credits": 2.4,
+          "cny": 0.04,
+          "usd": 0.005935
         },
         "per_web_search": {
           "credits": 1.2,
@@ -4140,7 +4230,7 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-07-24",
-      "updated_at": "2026-12-26T08:32:40Z",
+      "updated_at": "2026-12-27T11:58:06Z",
       "url": "https://model.dflop.top/models/voice-tts-pro",
       "price": {},
       "list_price": null,

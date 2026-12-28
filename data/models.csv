@@ -57,7 +57,7 @@ deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash-1214,deepseek,text,1000000,128000,1
 deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash-1017,deepseek,text,1000000,128000,2,8,0.04,0.296736,1.186944,,,,0.02,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode; Open weights,2026-10-17,2026-12-26T08:32:40Z,https://model.dflop.top/models/deepseek-v4.1-flash-1017
 deepseek-v4.1-flash,DeepSeek V4.1 Flash,deepseek,text,1000000,128000,1.4,5.6,0.028,0.207715,0.830861,,,,0.02,2,8,0.7,Image input; Tool calling; Thinking mode; Web search; JSON mode; Prefix completion; Open weights,2026-09-10,2026-12-26T08:32:40Z,https://model.dflop.top/models/deepseek-v4.1-flash
 deepseek-v4-pro,DeepSeek V4 Pro,deepseek,text,128000,128000,6.3,18.9,0.21,0.934718,2.804154,,,,0.02,9,27,0.7,Tool calling; Thinking mode; Web search; JSON mode; Prefix completion,2026-04-24,2026-12-26T08:32:40Z,https://model.dflop.top/models/deepseek-v4-pro
-fish-s3-pro,Fish Audio S3 Pro,fishaudio,audio,,0,,,,,,,,,,,,,,2026-12-02,2026-12-26T21:30:08Z,https://model.dflop.top/models/fish-s3-pro
+fish-s3-pro,Fish Audio S3 Pro,fishaudio,audio,,0,,,,,,,,,,,,,,2026-12-02,2026-12-27T11:58:06Z,https://model.dflop.top/models/fish-s3-pro
 gemini-helium,Gemini Helium,google,text,1000000,65536,10.11,50.55,0.5055,1.5,7.5,,,,0.02,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode,2026-12-18,2026-12-26T08:32:40Z,https://model.dflop.top/models/gemini-helium
 gemini-helium-gf,Gemini Helium-gf,google,text,1000000,65536,10.11,50.55,0.5055,1.5,7.5,,,,0.02,,,,Tool calling; Thinking mode; Web search; JSON mode,2026-12-18,2026-12-26T08:32:40Z,https://model.dflop.top/models/gemini-helium-gf
 gemini-nano-banana-3-gf,Gemini Nano Banana 3-gf,google,image,131072,65536,10.11,50.55,,1.5,7.5,,,,,,,,Image input; Image generation,2026-12-08,2026-12-26T08:32:40Z,https://model.dflop.top/models/gemini-nano-banana-3-gf
@@ -83,7 +83,9 @@ nano-banana-pro,Nano Banana Pro,google,image,,0,,,,,,0.3,,,,,,,Image generation,
 gemini-2.5-flash-image-gf,Gemini 2.5 Flash Image-gf,google,image,65536,32768,2.022,16.85,,0.3,2.5,,,,,,,,Image input; Image generation,2025-08-26,2026-12-26T08:32:40Z,https://model.dflop.top/models/gemini-2.5-flash-image-gf
 nano-banana,Nano Banana,google,image,,0,,,,,,0.3,,,,,,,Image generation,2025-08-26,2026-12-26T08:32:40Z,https://model.dflop.top/models/nano-banana
 tvod-kling-image-3.0-omni,可灵图像 3.0 Omni,kuaishou,image,,0,,,,,,0.4044,,,,,,,Image generation,2026-02-05,2026-12-26T08:32:40Z,https://model.dflop.top/models/tvod-kling-image-3.0-omni
-midjourney-v8.1,Midjourney V8.1,midjourney,image,,0,,,,,,0.6,,,,,,,Image generation,2026-04-14,2026-12-26T08:32:40Z,https://model.dflop.top/models/midjourney-v8.1
+midjourney-v9,Midjourney V9,midjourney,image,,0,,,,,,0.225,,,,,,,Image generation,2026-12-09,2026-12-28T05:09:04Z,https://model.dflop.top/models/midjourney-v9
+midjourney-v8.2,Midjourney V8.2,midjourney,image,,0,,,,,,0.225,,,,,,,Image generation,2026-07-24,2026-12-28T05:09:04Z,https://model.dflop.top/models/midjourney-v8.2
+midjourney-v8.1,Midjourney V8.1,midjourney,image,,0,,,,,,0.6,,,,,,,Image generation,2026-04-14,2026-12-28T06:09:04Z,https://model.dflop.top/models/midjourney-v8.1
 midjourney-v8,Midjourney V8,midjourney,image,,0,,,,,,0.6,,,,,,,Image generation,2026-03-17,2026-12-26T08:32:40Z,https://model.dflop.top/models/midjourney-v8
 midjourney-niji-7,Niji 7,midjourney,image,,0,,,,,,0.6,,,,,,,Image generation,2026-01-09,2026-12-26T08:32:40Z,https://model.dflop.top/models/midjourney-niji-7
 midjourney-v7,Midjourney V7,midjourney,image,,0,,,,,,0.6,,,,,,,Image generation,2025-04-03,2026-12-26T08:32:40Z,https://model.dflop.top/models/midjourney-v7
@@ -93,6 +95,7 @@ minimax-h3,海螺 H3,minimax,video,,0,,,,,,,0.125,,,,,0.25,,2026-07-31,2026-12-2
 minimax-h3-fast,海螺 H3 提速版,minimax,video,,0,,,,,,,0.2,,,,,0.5,,2026-07-31,2026-12-26T08:32:40Z,https://model.dflop.top/models/minimax-h3-fast
 minimax-h3-fast-ir,海螺 H3 提速版带IR,minimax,video,,0,,,,,,,0.4,,,,,,,2026-07-31,2026-12-26T08:32:40Z,https://model.dflop.top/models/minimax-h3-fast-ir
 MiniMax-M2.7,MiniMax M2.7,minimax,text,200000,196608,2.022,10.11,0.4044,0.3,1.5,,,,0.02,,,,Tool calling; Web search; JSON mode,2026-03-18,2026-12-26T08:32:40Z,https://model.dflop.top/models/MiniMax-M2.7
+kimi-k3.2-flash,Kimi K3.2 Flash,moonshot,text,1000000,131072,2,8,0.04,0.296736,1.186944,,,,0.02,,,,Image input; Tool calling; Thinking mode; Web search,2026-12-22,2026-12-28T06:20:44Z,https://model.dflop.top/models/kimi-k3.2-flash
 kimi-k3.1-pro,Kimi K3.1 Pro,moonshot,text,1048576,131072,9.75,51,0.975,1.446588,7.566766,,,,0.02,13,68,0.75,Image input; Tool calling; Thinking mode; Web search; JSON mode; Open weights,2026-10-24,2026-12-26T08:32:40Z,https://model.dflop.top/models/kimi-k3.1-pro
 kimi-k3,Kimi K3,moonshot,text,256000,256000,15,75,1.5,2.225519,11.127596,,,,0.02,20,100,0.75,Tool calling; Thinking mode; Web search; JSON mode; Open weights,2026-07-16,2026-12-26T08:32:40Z,https://model.dflop.top/models/kimi-k3
 image-upscale-4k,图片超分,other,image,,0,,,,,,0.2,,,,,,,,2026-12-08,2026-12-21T19:26:21Z,https://model.dflop.top/models/image-upscale-4k
@@ -102,7 +105,7 @@ clip-compose,智能剪辑,other,video,,0,,,,,,,,1.5,,,,,,2026-09-25,2026-12-26T0
 dh-avatar,数字人视频,other,video,,0,,,,,,,0.06,,,,,,,2026-07-24,2026-12-26T08:32:40Z,https://model.dflop.top/models/dh-avatar
 dh-avatar-create,创建数字人形象,other,video,,0,,,,,,,,,,,,,,2026-07-24,2026-12-26T08:32:40Z,https://model.dflop.top/models/dh-avatar-create
 voice-clone-pro,声音克隆 · 创建音色,other,audio,,0,,,,,,,,,,,,,,2026-07-24,2026-12-26T08:32:40Z,https://model.dflop.top/models/voice-clone-pro
-voice-tts-pro,语音合成,other,audio,,0,,,,,,,,,,,,,,2026-07-24,2026-12-26T08:32:40Z,https://model.dflop.top/models/voice-tts-pro
+voice-tts-pro,语音合成,other,audio,,0,,,,,,,,,,,,,,2026-07-24,2026-12-27T11:58:06Z,https://model.dflop.top/models/voice-tts-pro
 text-embedding-v4,Text Embedding V4,openai,embedding,8192,0,,,,,,,,,,,,,,2025-06-05,2026-12-26T13:31:14Z,https://model.dflop.top/models/text-embedding-v4
 text-embedding-3-large,Text Embedding 3 Large,openai,embedding,8191,0,,,,,,,,,,,,,,2024-01-25,2026-12-26T13:31:14Z,https://model.dflop.top/models/text-embedding-3-large
 text-embedding-3-small,Text Embedding 3 Small,openai,embedding,8191,0,,,,,,,,,,,,,,2024-01-25,2026-12-26T13:31:14Z,https://model.dflop.top/models/text-embedding-3-small
