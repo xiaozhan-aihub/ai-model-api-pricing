@@ -83,12 +83,13 @@ nano-banana-pro,Nano Banana Pro,google,image,,0,,,,,,0.3,,,,,,,Image generation,
 gemini-2.5-flash-image-gf,Gemini 2.5 Flash Image-gf,google,image,65536,32768,2.022,16.85,,0.3,2.5,,,,,,,,Image input; Image generation,2025-08-26,2026-12-26T08:32:40Z,https://model.dflop.top/models/gemini-2.5-flash-image-gf
 nano-banana,Nano Banana,google,image,,0,,,,,,0.3,,,,,,,Image generation,2025-08-26,2026-12-26T08:32:40Z,https://model.dflop.top/models/nano-banana
 tvod-kling-image-3.0-omni,可灵图像 3.0 Omni,kuaishou,image,,0,,,,,,0.4044,,,,,,,Image generation,2026-02-05,2026-12-26T08:32:40Z,https://model.dflop.top/models/tvod-kling-image-3.0-omni
-midjourney-v9,Midjourney V9,midjourney,image,,0,,,,,,0.225,,,,,,,Image generation,2026-12-09,2026-12-28T05:09:04Z,https://model.dflop.top/models/midjourney-v9
-midjourney-v8.2,Midjourney V8.2,midjourney,image,,0,,,,,,0.225,,,,,,,Image generation,2026-07-24,2026-12-28T05:09:04Z,https://model.dflop.top/models/midjourney-v8.2
-midjourney-v8.1,Midjourney V8.1,midjourney,image,,0,,,,,,0.6,,,,,,,Image generation,2026-04-14,2026-12-28T06:09:04Z,https://model.dflop.top/models/midjourney-v8.1
-midjourney-v8,Midjourney V8,midjourney,image,,0,,,,,,0.6,,,,,,,Image generation,2026-03-17,2026-12-26T08:32:40Z,https://model.dflop.top/models/midjourney-v8
-midjourney-niji-7,Niji 7,midjourney,image,,0,,,,,,0.6,,,,,,,Image generation,2026-01-09,2026-12-26T08:32:40Z,https://model.dflop.top/models/midjourney-niji-7
-midjourney-v7,Midjourney V7,midjourney,image,,0,,,,,,0.6,,,,,,,Image generation,2025-04-03,2026-12-26T08:32:40Z,https://model.dflop.top/models/midjourney-v7
+muse-video,Muse Video,meta,video,,0,,,,,,,0.1,,,,,,,2026-12-16,2026-12-29T06:18:23Z,https://model.dflop.top/models/muse-video
+midjourney-v9,Midjourney V9,midjourney,image,,0,,,,,,0.2,,,,,,,Image generation,2026-12-09,2026-12-29T06:18:23Z,https://model.dflop.top/models/midjourney-v9
+midjourney-v8.2,Midjourney V8.2,midjourney,image,,0,,,,,,0.2,,,,,,,Image generation,2026-07-24,2026-12-29T06:18:23Z,https://model.dflop.top/models/midjourney-v8.2
+midjourney-v8.1,Midjourney V8.1,midjourney,image,,0,,,,,,0.2,,,,,,,Image generation,2026-04-14,2026-12-29T06:18:23Z,https://model.dflop.top/models/midjourney-v8.1
+midjourney-v8,Midjourney V8,midjourney,image,,0,,,,,,0.2,,,,,,,Image generation,2026-03-17,2026-12-29T06:18:23Z,https://model.dflop.top/models/midjourney-v8
+midjourney-niji-7,Niji 7,midjourney,image,,0,,,,,,0.2,,,,,,,Image generation,2026-01-09,2026-12-29T06:18:23Z,https://model.dflop.top/models/midjourney-niji-7
+midjourney-v7,Midjourney V7,midjourney,image,,0,,,,,,0.2,,,,,,,Image generation,2025-04-03,2026-12-29T06:18:23Z,https://model.dflop.top/models/midjourney-v7
 MiniMax-M4,MiniMax M4,minimax,text,1000000,131072,5,20,0.3,0.74184,2.967359,,,,0.02,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode,2026-12-03,2026-12-25T13:56:31Z,https://model.dflop.top/models/MiniMax-M4
 MiniMax-M3.1-Flash,MiniMax M3.1 Flash,minimax,text,1000000,131072,1,4,0.1,0.148368,0.593472,,,,0.02,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode,2026-10-19,2026-12-26T08:32:40Z,https://model.dflop.top/models/MiniMax-M3.1-Flash
 minimax-h3,海螺 H3,minimax,video,,0,,,,,,,0.125,,,,,0.25,,2026-07-31,2026-12-26T08:32:40Z,https://model.dflop.top/models/minimax-h3
@@ -137,8 +138,8 @@ jev-1.13.0,Jev 1.13,typesafe,decision,64000,0,,,,,,,,,,,,,Image input,,2026-12-2
 grok-4.7,Grok 4.7,xai,text,500000,131072,4.044,12.132,1.011,0.6,1.8,,,,0.02,13.48,40.44,0.3,Image input; Video input; Tool calling; Thinking mode; Web search; JSON mode,2026-09-21,2026-12-26T08:32:40Z,https://model.dflop.top/models/grok-4.7
 grok-4.6,Grok 4.6,xai,text,500000,131072,4.044,12.132,1.011,0.6,1.8,,,,0.02,13.48,40.44,0.3,Image input; Video input; Tool calling; Thinking mode; Web search; JSON mode,2026-08-12,2026-12-26T08:32:40Z,https://model.dflop.top/models/grok-4.6
 grok-4.5,Grok 4.5,xai,text,500000,131072,4.044,12.132,0.6066,0.6,1.8,,,,0.02,13.48,40.44,0.3,Image input; Video input; Tool calling; Thinking mode; Web search; JSON mode,2026-07-08,2026-12-26T08:32:40Z,https://model.dflop.top/models/grok-4.5
-grok-imagine-video-1.5-preview,Grok Imagine Video 1.5,xai,video,,0,,,,,,,0.1,,,,,,,2026-06-03,2026-12-26T08:32:40Z,https://model.dflop.top/models/grok-imagine-video-1.5-preview
-grok-imagine-video,Grok Imagine Video,xai,video,,0,,,,,,,0.1,,,,,,,2026-01-28,2026-12-26T08:32:40Z,https://model.dflop.top/models/grok-imagine-video
+grok-imagine-video-1.5-preview,Grok Imagine Video 1.5,xai,video,,0,,,,,,,0.166667,,,,,,,2026-06-03,2026-12-29T02:20:26Z,https://model.dflop.top/models/grok-imagine-video-1.5-preview
+grok-imagine-video,Grok Imagine Video,xai,video,,0,,,,,,,0.12,,,,,,,2026-01-28,2026-12-29T02:20:26Z,https://model.dflop.top/models/grok-imagine-video
 glm-5.4,GLM-5.4,zhipu,text,1000000,131072,8,28,2,1.186944,4.154303,,,,0.02,,,,Image input; Tool calling; Thinking mode; Web search; JSON mode,2026-11-23,2026-12-25T13:56:31Z,https://model.dflop.top/models/glm-5.4
 glm-5.3-flash,GLM-5.3-Flash,zhipu,text,1000000,131072,0.56,1.96,0.161,0.083086,0.290801,,,,0.02,0.8,2.8,0.7,Image input; Tool calling; Thinking mode; Web search; JSON mode; Open weights,2026-08-26,2026-12-26T08:32:40Z,https://model.dflop.top/models/glm-5.3-flash
 glm-5.3,GLM-5.3,zhipu,text,1000000,32768,5.6,19.6,1.4,0.830861,2.908012,,,,0.02,8,28,0.7,Tool calling; Thinking mode; Web search; JSON mode; Open weights,2026-08-19,2026-12-26T08:32:40Z,https://model.dflop.top/models/glm-5.3

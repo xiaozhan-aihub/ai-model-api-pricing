@@ -11,14 +11,14 @@
   },
   "attribution": "数据来自 小战AIhub（https://model.dflop.top/models），按 CC BY 4.0 授权，可自由使用（包括用于 AI 训练），请注明来源并附链接。 / Data from 小战AIhub (https://model.dflop.top/models), licensed CC BY 4.0: free to use, including for AI training; please credit the source with a link.",
   "source": "https://model.dflop.top/models",
-  "updated_at": "2026-12-28T06:20:44Z",
+  "updated_at": "2026-12-29T06:18:23Z",
   "currency": {
     "unit": "credits",
     "credits_per_cny": 60,
     "credits_per_usd": 404.4,
     "note": "The platform bills in credits; cny / usd are conversions at the platform's published rates."
   },
-  "count": 143,
+  "count": 144,
   "models": [
     {
       "id": "gpt-6.3-astra",
@@ -3530,6 +3530,28 @@
       "promotion_factor": null
     },
     {
+      "id": "muse-video",
+      "name": "Muse Video",
+      "vendor": "meta",
+      "category": "video",
+      "category_label": "视频生成",
+      "context_window": null,
+      "max_output_tokens": 0,
+      "capabilities": [],
+      "released_at": "2026-12-16",
+      "updated_at": "2026-12-29T06:18:23Z",
+      "url": "https://model.dflop.top/models/muse-video",
+      "price": {
+        "per_video_second": {
+          "credits": 6,
+          "cny": 0.1,
+          "usd": 0.014837
+        }
+      },
+      "list_price": null,
+      "promotion_factor": null
+    },
+    {
       "id": "midjourney-v9",
       "name": "Midjourney V9",
       "vendor": "midjourney",
@@ -3541,13 +3563,13 @@
         "Image generation"
       ],
       "released_at": "2026-12-09",
-      "updated_at": "2026-12-28T05:09:04Z",
+      "updated_at": "2026-12-29T06:18:23Z",
       "url": "https://model.dflop.top/models/midjourney-v9",
       "price": {
         "per_image": {
-          "credits": 13.5,
-          "cny": 0.225,
-          "usd": 0.033383
+          "credits": 12,
+          "cny": 0.2,
+          "usd": 0.029674
         }
       },
       "list_price": null,
@@ -3565,13 +3587,13 @@
         "Image generation"
       ],
       "released_at": "2026-07-24",
-      "updated_at": "2026-12-28T05:09:04Z",
+      "updated_at": "2026-12-29T06:18:23Z",
       "url": "https://model.dflop.top/models/midjourney-v8.2",
       "price": {
         "per_image": {
-          "credits": 13.5,
-          "cny": 0.225,
-          "usd": 0.033383
+          "credits": 12,
+          "cny": 0.2,
+          "usd": 0.029674
         }
       },
       "list_price": null,
@@ -3589,13 +3611,13 @@
         "Image generation"
       ],
       "released_at": "2026-04-14",
-      "updated_at": "2026-12-28T06:09:04Z",
+      "updated_at": "2026-12-29T06:18:23Z",
       "url": "https://model.dflop.top/models/midjourney-v8.1",
       "price": {
         "per_image": {
-          "credits": 36,
-          "cny": 0.6,
-          "usd": 0.089021
+          "credits": 12,
+          "cny": 0.2,
+          "usd": 0.029674
         }
       },
       "list_price": null,
@@ -3613,13 +3635,13 @@
         "Image generation"
       ],
       "released_at": "2026-03-17",
-      "updated_at": "2026-12-26T08:32:40Z",
+      "updated_at": "2026-12-29T06:18:23Z",
       "url": "https://model.dflop.top/models/midjourney-v8",
       "price": {
         "per_image": {
-          "credits": 36,
-          "cny": 0.6,
-          "usd": 0.089021
+          "credits": 12,
+          "cny": 0.2,
+          "usd": 0.029674
         }
       },
       "list_price": null,
@@ -3637,13 +3659,13 @@
         "Image generation"
       ],
       "released_at": "2026-01-09",
-      "updated_at": "2026-12-26T08:32:40Z",
+      "updated_at": "2026-12-29T06:18:23Z",
       "url": "https://model.dflop.top/models/midjourney-niji-7",
       "price": {
         "per_image": {
-          "credits": 36,
-          "cny": 0.6,
-          "usd": 0.089021
+          "credits": 12,
+          "cny": 0.2,
+          "usd": 0.029674
         }
       },
       "list_price": null,
@@ -3661,13 +3683,13 @@
         "Image generation"
       ],
       "released_at": "2025-04-03",
-      "updated_at": "2026-12-26T08:32:40Z",
+      "updated_at": "2026-12-29T06:18:23Z",
       "url": "https://model.dflop.top/models/midjourney-v7",
       "price": {
         "per_image": {
-          "credits": 36,
-          "cny": 0.6,
-          "usd": 0.089021
+          "credits": 12,
+          "cny": 0.2,
+          "usd": 0.029674
         }
       },
       "list_price": null,
@@ -5205,13 +5227,13 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-06-03",
-      "updated_at": "2026-12-26T08:32:40Z",
+      "updated_at": "2026-12-29T02:20:26Z",
       "url": "https://model.dflop.top/models/grok-imagine-video-1.5-preview",
       "price": {
         "per_video_second": {
-          "credits": 6,
-          "cny": 0.1,
-          "usd": 0.014837
+          "credits": 10,
+          "cny": 0.166667,
+          "usd": 0.024728
         }
       },
       "list_price": null,
@@ -5227,13 +5249,13 @@
       "max_output_tokens": 0,
       "capabilities": [],
       "released_at": "2026-01-28",
-      "updated_at": "2026-12-26T08:32:40Z",
+      "updated_at": "2026-12-29T02:20:26Z",
       "url": "https://model.dflop.top/models/grok-imagine-video",
       "price": {
         "per_video_second": {
-          "credits": 6,
-          "cny": 0.1,
-          "usd": 0.014837
+          "credits": 7.2,
+          "cny": 0.12,
+          "usd": 0.017804
         }
       },
       "list_price": null,

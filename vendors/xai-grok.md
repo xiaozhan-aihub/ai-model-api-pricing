@@ -1,12 +1,12 @@
 # xAI Grok API 价格与调用：Grok 对话、Grok Imagine 图像与视频
 
-> xAI (Grok) API pricing on XiaoZhan AIhub: 5 models (Grok chat and Grok Imagine image and video). Updated 2026-12-28.
+> xAI (Grok) API pricing on XiaoZhan AIhub: 5 models (Grok chat and Grok Imagine image and video). Updated 2026-12-29.
 
 [小战AIhub](https://model.dflop.top) 上可调用的 xAI Grok 模型共 5 个（对话大模型 3 个，视频生成 2 个），一把 `sk-gpushare-` 密钥全都能调：对话模型用 OpenAI SDK 改个 `base_url` 即可，视频是提交任务再轮询结果。下面是每个模型的价格、参数和接口。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-数据更新于 2026-12-28 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/xai)
+数据更新于 2026-12-29 · [全部厂商](../README.md) · [大模型 API 价格对比](../pricing/llm-api.md) · [AI 视频生成 API 价格对比](../pricing/video-generation-api.md) · [官网厂商页](https://model.dflop.top/vendors/xai)
 
 ## 模型一览
 
@@ -15,8 +15,8 @@
 | [Grok 4.5](#grok-4.5) | `grok-4.5` | 对话大模型 | 输入 ¥4.044 / 输出 ¥12.13 每百万 token | 500K | 3 折 |
 | [Grok 4.6](#grok-4.6) | `grok-4.6` | 对话大模型 | 输入 ¥4.044 / 输出 ¥12.13 每百万 token | 500K | 3 折 |
 | [Grok 4.7](#grok-4.7) | `grok-4.7` | 对话大模型 | 输入 ¥4.044 / 输出 ¥12.13 每百万 token | 500K | 3 折 |
-| [Grok Imagine Video](#grok-imagine-video) | `grok-imagine-video` | 视频生成 | ¥0.1 / 秒 | — | — |
-| [Grok Imagine Video 1.5](#grok-imagine-video-1.5-preview) | `grok-imagine-video-1.5-preview` | 视频生成 | ¥0.1 / 秒 | — | — |
+| [Grok Imagine Video](#grok-imagine-video) | `grok-imagine-video` | 视频生成 | ¥0.12 / 秒 | — | — |
+| [Grok Imagine Video 1.5](#grok-imagine-video-1.5-preview) | `grok-imagine-video-1.5-preview` | 视频生成 | ¥0.1667 / 秒 | — | — |
 
 ## 各模型详情
 
@@ -102,7 +102,7 @@ xAI Grok Imagine 文生视频 (异步任务).
 
 | 计价项 | 价格 |
 |---|---|
-| 视频 · 每秒 | 6 积分 ≈ ¥0.1 ≈ $0.01484 |
+| 视频 · 每秒 | 7.2 积分 ≈ ¥0.12 ≈ $0.0178 |
 
 - 生成方式：文生视频、图生视频、参考图/视频生视频
 - 分辨率：720p（默认） / 1080p
@@ -124,7 +124,7 @@ xAI Grok Imagine 1.5 视频生成 (异步任务, 支持文生 / 图生 / 多图�
 
 | 计价项 | 价格 |
 |---|---|
-| 视频 · 每秒 | 6 积分 ≈ ¥0.1 ≈ $0.01484 |
+| 视频 · 每秒 | 10 积分 ≈ ¥0.1667 ≈ $0.02473 |
 
 - 生成方式：文生视频、图生视频、参考图/视频生视频
 - 分辨率：720p（默认） / 1080p
