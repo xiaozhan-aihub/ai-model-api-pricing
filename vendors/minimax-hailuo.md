@@ -71,7 +71,7 @@ MiniMax M3.1 Flash,1M 上下文,支持思考、图片输入、工具调用与 JS
 
 调用 ID `MiniMax-M4` · 对话大模型 · 上架 2026-12-03
 
-MiniMax M4,MiniMax 新一代原生多模态旗舰模型,1M 上下文,默认思考,支持读图、工具调用与 JSON 输出,按 MiniMax 开放平台官方价计费。OpenAI Chat 协议。
+MiniMax M4,MiniMax 新一代原生多模态旗舰模型,1M 上下文,默认思考,支持读图、工具调用与 JSON 输出,按 MiniMax 开放平台官方价计费。OpenAI Chat / Responses 双协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -82,10 +82,10 @@ MiniMax M4,MiniMax 新一代原生多模态旗舰模型,1M 上下文,默认思�
 
 - 上下文 1M token，最大输出 128K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions`
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses`
 - 模型页：[model.dflop.top/models/MiniMax-M4](https://model.dflop.top/models/MiniMax-M4) · [English](https://model.dflop.top/en/models/MiniMax-M4) · [Markdown](https://model.dflop.top/models/MiniMax-M4.md)
 
-> MiniMax M4, MiniMax's natively multimodal flagship. 1M context, thinking on by default, image input, tool calling and JSON output, billed at the MiniMax Open Platform list price. OpenAI Chat protocol.
+> MiniMax M4, MiniMax's natively multimodal flagship. 1M context, thinking on by default, image input, tool calling and JSON output, billed at the MiniMax Open Platform list price. OpenAI Chat and Responses protocols.
 
 <a id="minimax-h3"></a>
 

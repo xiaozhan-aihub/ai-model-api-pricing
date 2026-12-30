@@ -4,16 +4,16 @@
 
 Prices, context windows and capabilities of all 144 AI models callable through [XiaoZhan AIhub](https://model.dflop.top/en): chat models (GPT, Claude, Gemini, DeepSeek, Kimi, GLM, Qwen, Grok), image models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image), video models (Seedance, Veo, Kling, Vidu, Hailuo, Wan) and Suno music. Synced from the platform every day; open data under CC BY 4.0. [English](#english)
 
-共 144 个模型：对话大模型 71 个，图像生成 29 个，视频生成 30 个，音乐与语音 6 个；数据更新于 2026-12-29（UTC）。
+共 144 个模型：对话大模型 72 个，图像生成 28 个，视频生成 30 个，音乐与语音 6 个；数据更新于 2026-12-29（UTC）。
 
 - 按类别：[大模型 API 价格对比](pricing/llm-api.md) · [AI 生图 API 价格对比](pricing/image-generation-api.md) · [AI 视频生成 API 价格对比](pricing/video-generation-api.md) · [AI 音乐生成与语音合成 API](pricing/music-and-speech-api.md)
-- 按厂商：[OpenAI](vendors/openai.md) · [Anthropic Claude](vendors/anthropic-claude.md) · [Google](vendors/google-gemini-veo-nano-banana.md) · [DeepSeek 深度求索](vendors/deepseek.md) · [月之暗面 Kimi](vendors/moonshot-kimi.md) · [智谱 GLM](vendors/zhipu-glm.md) · [阿里巴巴 通义](vendors/alibaba-qwen-wan.md) · [xAI Grok](vendors/xai-grok.md) · [MiniMax 海螺](vendors/minimax-hailuo.md) · [字节跳动 豆包](vendors/bytedance-seedance-seedream.md) · [快手 可灵](vendors/kuaishou-kling.md) · [Suno](vendors/suno-music.md) · [ERNIE](vendors/ernie.md) · [腾讯混元](vendors/tencent-hunyuan.md) · [小战AIhub 自有能力](vendors/xiaozhan-platform.md) · [fishaudio](vendors/fishaudio.md) · [meta](vendors/meta.md) · [midjourney](vendors/midjourney.md) · [pixverse](vendors/pixverse.md) · [typesafe](vendors/typesafe.md)
+- 按厂商：[OpenAI](vendors/openai.md) · [Anthropic Claude](vendors/anthropic-claude.md) · [Google](vendors/google-gemini-veo-nano-banana.md) · [DeepSeek 深度求索](vendors/deepseek.md) · [月之暗面 Kimi](vendors/moonshot-kimi.md) · [智谱 GLM](vendors/zhipu-glm.md) · [阿里巴巴 通义](vendors/alibaba-qwen-wan.md) · [xAI Grok](vendors/xai-grok.md) · [MiniMax 海螺](vendors/minimax-hailuo.md) · [字节跳动 豆包](vendors/bytedance-seedance-seedream.md) · [Suno](vendors/suno-music.md) · [ERNIE](vendors/ernie.md) · [腾讯混元](vendors/tencent-hunyuan.md) · [小战AIhub 自有能力](vendors/xiaozhan-platform.md) · [fishaudio](vendors/fishaudio.md) · [meta](vendors/meta.md) · [midjourney](vendors/midjourney.md) · [pixverse](vendors/pixverse.md) · [typesafe](vendors/typesafe.md) · [xiaomi](vendors/xiaomi.md)
 - 数据文件：[`data/models.json`](data/models.json) · [`data/models.csv`](data/models.csv) · [Hugging Face](https://huggingface.co/datasets/xiaozhan-aihub/ai-model-api-pricing)
 - 怎么调用：[接入示例](https://github.com/xiaozhan-aihub/api-examples) · [文档](https://model.dflop.top/docs)
 
 价格是实际扣费的**现价**（含限时折扣），点模型名看原价、能力和调用示例。平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
-## 对话大模型（71）
+## 对话大模型（72）
 
 价格单位：每百万 token。
 
@@ -69,7 +69,6 @@ Prices, context windows and capabilities of all 144 AI models callable through [
 | [Gemini Helium-gf](vendors/google-gemini-veo-nano-banana.md#gemini-helium-gf) | `gemini-helium-gf` | Google | 1M | ¥10.11 | ¥50.55 | $1.5 | $7.5 | — |
 | [DeepSeek V4 Pro](vendors/deepseek.md#deepseek-v4-pro) | `deepseek-v4-pro` | DeepSeek 深度求索 | 128K | ¥6.3 | ¥18.9 | $0.9347 | $2.804 | 7 折 |
 | [DeepSeek V4.1 Flash](vendors/deepseek.md#deepseek-v4.1-flash) | `deepseek-v4.1-flash` | DeepSeek 深度求索 | 1M | ¥1.4 | ¥5.6 | $0.2077 | $0.8309 | 7 折 |
-| [DeepSeek V4.1 Flash-1017](vendors/deepseek.md#deepseek-v4.1-flash-1017) | `deepseek-v4.1-flash-1017` | DeepSeek 深度求索 | 1M | ¥2 | ¥8 | $0.2967 | $1.187 | — |
 | [DeepSeek V4.1 Flash-1214](vendors/deepseek.md#deepseek-v4.1-flash-1214) | `deepseek-v4.1-flash-1214` | DeepSeek 深度求索 | 1M | ¥1.4 | ¥5.6 | $0.2077 | $0.8309 | 7 折 |
 | [Kimi K3](vendors/moonshot-kimi.md#kimi-k3) | `kimi-k3` | 月之暗面 Kimi | 256K | ¥15 | ¥75 | $2.226 | $11.13 | 7.5 折 |
 | [Kimi K3.1 Pro](vendors/moonshot-kimi.md#kimi-k3.1-pro) | `kimi-k3.1-pro` | 月之暗面 Kimi | 1.05M | ¥9.75 | ¥51 | $1.447 | $7.567 | 7.5 折 |
@@ -88,10 +87,12 @@ Prices, context windows and capabilities of all 144 AI models callable through [
 | [MiniMax M4](vendors/minimax-hailuo.md#MiniMax-M4) | `MiniMax-M4` | MiniMax 海螺 | 1M | ¥5 | ¥20 | $0.7418 | $2.967 | — |
 | [ERNIE 5.5 Flash Preview](vendors/ernie.md#ernie-5.5-flash-preview) | `ernie-5.5-flash-preview` | ERNIE | 1.05M | ¥2 | ¥8 | $0.2967 | $1.187 | — |
 | [混元 Hy4](vendors/tencent-hunyuan.md#hy4) | `hy4` | 腾讯混元 | 1M | ¥6 | ¥18 | $0.8902 | $2.671 | — |
-| [混元 Hy4 Flash](vendors/tencent-hunyuan.md#hy4-flash) | `hy4-flash` | 腾讯混元 | 1M | ¥0.5 | ¥2 | $0.07418 | $0.2967 | — |
+| [混元 Hy4.1 Flash](vendors/tencent-hunyuan.md#hy4-flash) | `hy4-flash` | 腾讯混元 | 1M | ¥0.5 | ¥2 | $0.07418 | $0.2967 | — |
 | [xiaozhanAI](vendors/xiaozhan-platform.md#xiaozhanAI) | `xiaozhanAI` | 小战AIhub 自有能力 | 1.05M | ¥2.022 | ¥10.11 | $0.3 | $1.5 | — |
+| [MiMo-V2.6-Flash](vendors/xiaomi.md#mimo-v2.6-flash) | `mimo-v2.6-flash` | xiaomi | 1M | ¥1 | ¥2 | $0.1484 | $0.2967 | — |
+| [MiMo-V2.6-Pro](vendors/xiaomi.md#mimo-v2.6-pro) | `mimo-v2.6-pro` | xiaomi | 1M | ¥3 | ¥6 | $0.4451 | $0.8902 | — |
 
-## 图像生成（29）
+## 图像生成（28）
 
 | 模型 | 调用 ID | 厂商 | 价格 ¥ | 价格 $ | 折扣 |
 |---|---|---|---|---|---|
@@ -115,7 +116,6 @@ Prices, context windows and capabilities of all 144 AI models callable through [
 | [Qwen Image 3.0](vendors/alibaba-qwen-wan.md#qwen-image-3.0) | `qwen-image-3.0` | 阿里巴巴 通义 | ¥0.18 / 张 | $0.02671 / 张 | — |
 | [Qwen Image 3.0 Pro](vendors/alibaba-qwen-wan.md#qwen-image-3.0-pro) | `qwen-image-3.0-pro` | 阿里巴巴 通义 | ¥0.25 / 张 | $0.03709 / 张 | — |
 | [Seedream 5.0 Pro](vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-pro-260628) | `doubao-seedream-5-0-pro-260628` | 字节跳动 豆包 | ¥0.3 / 张 | $0.04451 / 张 | — |
-| [可灵图像 3.0 Omni](vendors/kuaishou-kling.md#tvod-kling-image-3.0-omni) | `tvod-kling-image-3.0-omni` | 快手 可灵 | ¥0.4044 / 张 | $0.06 / 张 | — |
 | [xiaozhanimage](vendors/xiaozhan-platform.md#xiaozhanimage) | `xiaozhanimage` | 小战AIhub 自有能力 | ¥0.5 / 张 | $0.07418 / 张 | — |
 | [图片超分](vendors/xiaozhan-platform.md#image-upscale-4k) | `image-upscale-4k` | 小战AIhub 自有能力 | ¥0.2 / 张 | $0.02967 / 张 | — |
 | [Midjourney V7](vendors/midjourney.md#midjourney-v7) | `midjourney-v7` | midjourney | ¥0.2 / 张 | $0.02967 / 张 | — |

@@ -1,8 +1,8 @@
-# AI 生图 API 价格对比：GPT-Image、Seedream、Nano Banana、可灵、Qwen Image、Grok Imagine（29 个模型）
+# AI 生图 API 价格对比：GPT-Image、Seedream、Nano Banana、可灵、Qwen Image、Grok Imagine（28 个模型）
 
-> Image generation API pricing comparison: 29 models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image, Grok Imagine) through one API. Updated 2026-12-29.
+> Image generation API pricing comparison: 28 models (GPT-Image, Seedream, Nano Banana, Kling, Qwen Image, Grok Imagine) through one API. Updated 2026-12-29.
 
-[小战AIhub](https://model.dflop.top) 上全部 29 个图像生成模型的 API 价格，按每张价格从低到高排列。文生图和图生图（参考图改图）都走 OpenAI Images 形状的接口 `POST /v1/images/generations`，按张计费。
+[小战AIhub](https://model.dflop.top) 上全部 28 个图像生成模型的 API 价格，按每张价格从低到高排列。文生图和图生图（参考图改图）都走 OpenAI Images 形状的接口 `POST /v1/images/generations`，按张计费。
 
 平台按积分计费，60 积分 = ¥1，约 404.4 积分 = $1；表里的 ¥ / $ 是按这个比例换算的参考价。
 
@@ -33,14 +33,13 @@
 | 19 | [Nano Banana 3](../vendors/google-gemini-veo-nano-banana.md#nano-banana-3) | `nano-banana-3` | Google | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 14 | 最小约 1920² |
 | 20 | [Nano Banana Pro](../vendors/google-gemini-veo-nano-banana.md#nano-banana-pro) | `nano-banana-pro` | Google | ¥0.3 | $0.04451 | 1K / 2K / 4K | 9 | 14 | 最小约 1920² |
 | 21 | [Seedream 5.0 Pro](../vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-pro-260628) | `doubao-seedream-5-0-pro-260628` | 字节跳动 豆包 | ¥0.3 | $0.04451 | 1K / 2K | 1 | 10 | — |
-| 22 | [可灵图像 3.0 Omni](../vendors/kuaishou-kling.md#tvod-kling-image-3.0-omni) | `tvod-kling-image-3.0-omni` | 快手 可灵 | ¥0.4044 | $0.06 | 1K | 9 | 50 | 最小约 1920² |
-| 23 | [xiaozhanimage](../vendors/xiaozhan-platform.md#xiaozhanimage) | `xiaozhanimage` | 小战AIhub 自有能力 | ¥0.5 | $0.07418 | 1K | 1 | 9 | — |
-| 24 | [Gemini 2.5 Flash Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-2.5-flash-image-gf) | `gemini-2.5-flash-image-gf` | Google | — | — | — | — | — | — |
-| 25 | [Gemini 3 Pro Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3-pro-image-gf) | `gemini-3-pro-image-gf` | Google | — | — | — | — | — | — |
-| 26 | [Gemini 3.1 Flash Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-image-gf) | `gemini-3.1-flash-image-gf` | Google | — | — | — | — | — | — |
-| 27 | [Gemini 3.1 Flash-Lite Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-lite-image-gf) | `gemini-3.1-flash-lite-image-gf` | Google | — | — | — | — | — | — |
-| 28 | [Gemini Nano Banana 2.1-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-2.1-gf) | `gemini-nano-banana-2.1-gf` | Google | — | — | — | — | — | — |
-| 29 | [Gemini Nano Banana 3-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-3-gf) | `gemini-nano-banana-3-gf` | Google | — | — | — | — | — | — |
+| 22 | [xiaozhanimage](../vendors/xiaozhan-platform.md#xiaozhanimage) | `xiaozhanimage` | 小战AIhub 自有能力 | ¥0.5 | $0.07418 | 1K | 1 | 9 | — |
+| 23 | [Gemini 2.5 Flash Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-2.5-flash-image-gf) | `gemini-2.5-flash-image-gf` | Google | — | — | — | — | — | — |
+| 24 | [Gemini 3 Pro Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3-pro-image-gf) | `gemini-3-pro-image-gf` | Google | — | — | — | — | — | — |
+| 25 | [Gemini 3.1 Flash Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-image-gf) | `gemini-3.1-flash-image-gf` | Google | — | — | — | — | — | — |
+| 26 | [Gemini 3.1 Flash-Lite Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-lite-image-gf) | `gemini-3.1-flash-lite-image-gf` | Google | — | — | — | — | — | — |
+| 27 | [Gemini Nano Banana 2.1-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-2.1-gf) | `gemini-nano-banana-2.1-gf` | Google | — | — | — | — | — | — |
+| 28 | [Gemini Nano Banana 3-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-3-gf) | `gemini-nano-banana-3-gf` | Google | — | — | — | — | — | — |
 
 部分模型按 token 计费（如 GPT-Image 2.6），表里是平台目录上的每张参考价，实际按尺寸和画质结算。
 
@@ -93,7 +92,7 @@ curl https://api.dflop.top/v1/images/generations \
 
 **哪个生图 API 最便宜？** 按每张价格，这份目录里最便宜的三个：[Qwen Image 3.0](../vendors/alibaba-qwen-wan.md#qwen-image-3.0)，¥0.18 / 张；[Midjourney V7](../vendors/midjourney.md#midjourney-v7)，¥0.2 / 张；[Midjourney V8](../vendors/midjourney.md#midjourney-v8)，¥0.2 / 张。
 
-**都能出 4K 吗？** 29 个里有 10 个支持 4K；不支持的是 [Gemini 2.5 Flash Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-2.5-flash-image-gf)、[Gemini 3 Pro Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3-pro-image-gf)、[Gemini 3.1 Flash Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-image-gf)、[Gemini 3.1 Flash-Lite Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-lite-image-gf)、[Gemini Nano Banana 2.1-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-2.1-gf)、[Gemini Nano Banana 3-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-3-gf)、[Nano Banana](../vendors/google-gemini-veo-nano-banana.md#nano-banana)、[Nano Banana 2 Lite](../vendors/google-gemini-veo-nano-banana.md#nano-banana-2-lite)、[Qwen Image 3.0](../vendors/alibaba-qwen-wan.md#qwen-image-3.0)、[Qwen Image 3.0 Pro](../vendors/alibaba-qwen-wan.md#qwen-image-3.0-pro)、[Seedream 5.0 Pro](../vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-pro-260628)、[可灵图像 3.0 Omni](../vendors/kuaishou-kling.md#tvod-kling-image-3.0-omni)、[xiaozhanimage](../vendors/xiaozhan-platform.md#xiaozhanimage)、[Midjourney V7](../vendors/midjourney.md#midjourney-v7)、[Midjourney V8](../vendors/midjourney.md#midjourney-v8)、[Midjourney V8.1](../vendors/midjourney.md#midjourney-v8.1)、[Midjourney V8.2](../vendors/midjourney.md#midjourney-v8.2)、[Midjourney V9](../vendors/midjourney.md#midjourney-v9)、[Niji 7](../vendors/midjourney.md#midjourney-niji-7)。
+**都能出 4K 吗？** 28 个里有 10 个支持 4K；不支持的是 [Gemini 2.5 Flash Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-2.5-flash-image-gf)、[Gemini 3 Pro Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3-pro-image-gf)、[Gemini 3.1 Flash Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-image-gf)、[Gemini 3.1 Flash-Lite Image-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-3.1-flash-lite-image-gf)、[Gemini Nano Banana 2.1-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-2.1-gf)、[Gemini Nano Banana 3-gf](../vendors/google-gemini-veo-nano-banana.md#gemini-nano-banana-3-gf)、[Nano Banana](../vendors/google-gemini-veo-nano-banana.md#nano-banana)、[Nano Banana 2 Lite](../vendors/google-gemini-veo-nano-banana.md#nano-banana-2-lite)、[Qwen Image 3.0](../vendors/alibaba-qwen-wan.md#qwen-image-3.0)、[Qwen Image 3.0 Pro](../vendors/alibaba-qwen-wan.md#qwen-image-3.0-pro)、[Seedream 5.0 Pro](../vendors/bytedance-seedance-seedream.md#doubao-seedream-5-0-pro-260628)、[xiaozhanimage](../vendors/xiaozhan-platform.md#xiaozhanimage)、[Midjourney V7](../vendors/midjourney.md#midjourney-v7)、[Midjourney V8](../vendors/midjourney.md#midjourney-v8)、[Midjourney V8.1](../vendors/midjourney.md#midjourney-v8.1)、[Midjourney V8.2](../vendors/midjourney.md#midjourney-v8.2)、[Midjourney V9](../vendors/midjourney.md#midjourney-v9)、[Niji 7](../vendors/midjourney.md#midjourney-niji-7)。
 
 **能生成 GIF 动图吗？** 能，[GPT-Image 2.6 Flare](../vendors/openai.md#gpt-image-2.6-flare)、[GPT-Image 2.6 Sunburst](../vendors/openai.md#gpt-image-2.6-sunburst) 支持，见上面的示例。
 
@@ -105,7 +104,7 @@ curl https://api.dflop.top/v1/images/generations \
 
 ## English
 
-Per-image API prices of all 29 image generation models on [XiaoZhan AIhub](https://model.dflop.top/en/models), cheapest first. Text-to-image and image editing use the OpenAI Images API shape (`POST https://api.dflop.top/v1/images/generations`, or `/v1/images/edits` for file uploads), billed per image. Cheapest: Qwen Image 3.0, Midjourney V7 and Midjourney V8. Animated GIF output: GPT-Image 2.6 Flare and GPT-Image 2.6 Sunburst.
+Per-image API prices of all 28 image generation models on [XiaoZhan AIhub](https://model.dflop.top/en/models), cheapest first. Text-to-image and image editing use the OpenAI Images API shape (`POST https://api.dflop.top/v1/images/generations`, or `/v1/images/edits` for file uploads), billed per image. Cheapest: Qwen Image 3.0, Midjourney V7 and Midjourney V8. Animated GIF output: GPT-Image 2.6 Flare and GPT-Image 2.6 Sunburst.
 
 ---
 

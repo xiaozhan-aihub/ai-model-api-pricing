@@ -13,7 +13,7 @@
 | 模型 | 调用 ID | 类别 | 现价 | 上下文 | 折扣 |
 |---|---|---|---|---|---|
 | [混元 Hy4](#hy4) | `hy4` | 对话大模型 | 输入 ¥6 / 输出 ¥18 每百万 token | 1M | — |
-| [混元 Hy4 Flash](#hy4-flash) | `hy4-flash` | 对话大模型 | 输入 ¥0.5 / 输出 ¥2 每百万 token | 1M | — |
+| [混元 Hy4.1 Flash](#hy4-flash) | `hy4-flash` | 对话大模型 | 输入 ¥0.5 / 输出 ¥2 每百万 token | 1M | — |
 
 ## 各模型详情
 
@@ -23,7 +23,7 @@
 
 调用 ID `hy4` · 对话大模型 · 上架 2026-11-04
 
-腾讯混元 Hy4,1M 上下文 / 64K 最大输出,默认思考,支持图片输入、工具调用与 JSON 输出,按腾讯云官方价计费。OpenAI Chat 协议。
+腾讯混元 Hy4,1M 上下文 / 64K 最大输出,默认思考,支持图片输入、工具调用与 JSON 输出,按腾讯云官方价计费。OpenAI Chat / Responses / Anthropic Messages 三协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -34,18 +34,18 @@
 
 - 上下文 1M token，最大输出 64K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions`
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
 - 模型页：[model.dflop.top/models/hy4](https://model.dflop.top/models/hy4) · [English](https://model.dflop.top/en/models/hy4) · [Markdown](https://model.dflop.top/models/hy4.md)
 
-> Tencent Hunyuan Hy4: 1M context, 64K max output, thinking, image input, function calling and JSON output, billed at Tencent Cloud's list price. OpenAI Chat only.
+> Tencent Hunyuan Hy4: 1M context, 64K max output, thinking, image input, function calling and JSON output, billed at Tencent Cloud's list price. OpenAI Chat, Responses and Anthropic Messages protocols.
 
 <a id="hy4-flash"></a>
 
-### 混元 Hy4 Flash
+### 混元 Hy4.1 Flash
 
-调用 ID `hy4-flash` · 对话大模型 · 上架 2026-11-16
+调用 ID `hy4-flash` · 对话大模型 · 上架 2026-12-24
 
-腾讯混元 Hy4 Flash,1M 上下文 / 64K 最大输出,默认思考,支持图片输入、工具调用与 JSON 输出,按腾讯云官方价计费。OpenAI Chat 协议。
+腾讯混元 Hy4.1 Flash,1M 上下文 / 64K 最大输出,默认思考,支持图片输入、工具调用与 JSON 输出,按腾讯云官方价计费。OpenAI Chat / Responses / Anthropic Messages 三协议。
 
 | 计价项 | 价格 |
 |---|---|
@@ -56,10 +56,10 @@
 
 - 上下文 1M token，最大输出 64K token
 - 能力：读图、工具调用、思考模式（推理强度 low / medium / high / xhigh）、联网搜索、JSON 模式
-- 接口：OpenAI Chat Completions `POST /v1/chat/completions`
+- 接口：OpenAI Chat Completions `POST /v1/chat/completions` · OpenAI Responses `POST /v1/responses` · Anthropic Messages `POST /v1/messages`
 - 模型页：[model.dflop.top/models/hy4-flash](https://model.dflop.top/models/hy4-flash) · [English](https://model.dflop.top/en/models/hy4-flash) · [Markdown](https://model.dflop.top/models/hy4-flash.md)
 
-> Tencent Hunyuan Hy4 Flash: 1M context, 64K max output, thinking, image input, function calling and JSON output, billed at Tencent Cloud's list price. OpenAI Chat only.
+> Tencent Hunyuan Hy4.1 Flash: 1M context, 64K max output, thinking, image input, function calling and JSON output, billed at Tencent Cloud's list price. OpenAI Chat, Responses and Anthropic Messages protocols.
 
 ## 调用示例
 
